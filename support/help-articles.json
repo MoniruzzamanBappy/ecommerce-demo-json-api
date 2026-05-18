@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "message": "Help articles fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "title": "How to place an order",
+        "slug": "how-to-place-an-order",
+        "category": "order",
+        "short_description": "Learn how to place an order from the app.",
+        "content": "Browse products, add items to your cart, select your address and payment method, then confirm your order.",
+        "created_at": "2026-05-18T08:00:00.000Z"
+      },
+      {
+        "id": 2,
+        "title": "How to make online payment",
+        "slug": "how-to-make-online-payment",
+        "category": "payment",
+        "short_description": "Learn how to pay using online payment methods.",
+        "content": "At checkout, select SSLCommerz, bKash, or Nagad and follow the payment instructions.",
+        "created_at": "2026-05-18T08:10:00.000Z"
+      },
+      {
+        "id": 3,
+        "title": "Return and refund policy",
+        "slug": "return-and-refund-policy",
+        "category": "return",
+        "short_description": "Understand how return and refund requests work.",
+        "content": "You can request a return from the order details screen. Refunds are processed after product verification.",
+        "created_at": "2026-05-18T08:20:00.000Z"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total_items": 3,
+      "total_pages": 1
+    }
+  }
+}

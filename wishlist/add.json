@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product added to wishlist",
+  "data": {
+    "id": 3,
+    "user_id": 1,
+    "product_id": 101,
+    "product": {
+      "id": 101,
+      "name": "Men Casual T-Shirt",
+      "slug": "men-casual-t-shirt",
+      "price": 799,
+      "discount_price": 599,
+      "thumbnail": "https://picsum.photos/400/400?random=11",
+      "stock_status": "in_stock"
+    },
+    "wishlist_count": 3,
+    "created_at": "2026-05-18T10:10:00.000Z"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "success": true,
+  "message": "Home data fetched successfully",
+  "data": {
+    "banners": [
+      {
+        "id": 1,
+        "title": "Summer Sale",
+        "subtitle": "Up to 50% off on selected items",
+        "image_url": "https://picsum.photos/800/300?random=1",
+        "redirect_type": "category",
+        "redirect_id": 1,
+        "status": "active"
+      },
+      {
+        "id": 2,
+        "title": "New Electronics",
+        "subtitle": "Latest gadgets are here",
+        "image_url": "https://picsum.photos/800/300?random=2",
+        "redirect_type": "category",
+        "redirect_id": 2,
+        "status": "active"
+      }
+    ],
+    "categories": [
+      {
+        "id": 1,
+        "name": "Fashion",
+        "slug": "fashion",
+        "image_url": "https://picsum.photos/300/300?random=3"
+      },
+      {
+        "id": 2,
+        "name": "Electronics",
+        "slug": "electronics",
+        "image_url": "https://picsum.photos/300/300?random=4"
+      },
+      {
+        "id": 3,
+        "name": "Shoes",
+        "slug": "shoes",
+        "image_url": "https://picsum.photos/300/300?random=5"
+      },
+      {
+        "id": 4,
+        "name": "Accessories",
+        "slug": "accessories",
+        "image_url": "https://picsum.photos/300/300?random=6"
+      }
+    ],
+    "featured_products": [
+      {
+        "id": 101,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "price": 799,
+        "discount_price": 599,
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "rating": 4.5,
+        "total_reviews": 120,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 102,
+        "name": "Women Running Shoes",
+        "slug": "women-running-shoes",
+        "price": 2499,
+        "discount_price": 2199,
+        "thumbnail": "https://picsum.photos/400/400?random=12",
+        "rating": 4.7,
+        "total_reviews": 90,
+        "stock_status": "in_stock"
+      }
+    ],
+    "new_arrivals": [
+      {
+        "id": 103,
+        "name": "Smart Watch Pro",
+        "slug": "smart-watch-pro",
+        "price": 3999,
+        "discount_price": 3499,
+        "thumbnail": "https://picsum.photos/400/400?random=13",
+        "rating": 4.8,
+        "total_reviews": 75,
+        "stock_status": "in_stock"
+      }
+    ],
+    "best_selling": [
+      {
+        "id": 104,
+        "name": "Leather Wallet",
+        "slug": "leather-wallet",
+        "price": 1299,
+        "discount_price": 999,
+        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "rating": 4.4,
+        "total_reviews": 65,
+        "stock_status": "low_stock"
+      }
+    ]
+  }
+}

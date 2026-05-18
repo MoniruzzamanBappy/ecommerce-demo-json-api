@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "User status updated successfully",
+  "data": {
+    "user_id": 1,
+    "previous_status": "active",
+    "status": "blocked",
+    "reason": "Suspicious activity",
+    "updated_at": "2026-05-18T12:35:00.000Z"
+  }
+}

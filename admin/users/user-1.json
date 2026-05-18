@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "message": "User details fetched successfully",
+  "data": {
+    "id": 1,
+    "username": "rahim123",
+    "email": "rahim@example.com",
+    "first_name": "Rahim",
+    "last_name": "Uddin",
+    "display_name": "Rahim Uddin",
+    "avatar_url": "https://picsum.photos/200/200?random=201",
+    "phone_number": "+8801712345678",
+    "role": "customer",
+    "status": "active",
+    "email_verified": true,
+    "last_login_at": "2026-05-18T09:00:00.000Z",
+    "total_orders": 12,
+    "total_spent": 25000,
+    "addresses": [
+      {
+        "id": 1,
+        "name": "Rahim Uddin",
+        "phone": "+8801712345678",
+        "division": "Dhaka",
+        "city": "Dhaka",
+        "area": "Mirpur",
+        "address_line": "House 10, Road 5, Mirpur 10",
+        "is_default": true
+      }
+    ],
+    "recent_orders": [
+      {
+        "id": 1001,
+        "order_number": "ORD-20260518-1001",
+        "status": "pending",
+        "payment_status": "unpaid",
+        "total": 2037,
+        "created_at": "2026-05-18T09:30:00.000Z"
+      }
+    ],
+    "created_at": "2026-05-18T08:30:00.000Z",
+    "updated_at": "2026-05-18T09:00:00.000Z"
+  }
+}

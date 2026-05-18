@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "message": "Payment verified successfully",
+  "data": {
+    "payment_id": 501,
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "transaction_id": "TXN-20260518-501",
+    "gateway_transaction_id": "BANKTXN123456",
+    "payment_method": "sslcommerz",
+    "payment_status": "paid",
+    "paid_amount": 2037,
+    "currency": "BDT",
+    "paid_at": "2026-05-18T10:30:00.000Z",
+    "order": {
+      "id": 1001,
+      "status": "confirmed",
+      "payment_status": "paid"
+    }
+  }
+}

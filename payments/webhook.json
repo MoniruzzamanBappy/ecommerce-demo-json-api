@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Webhook received successfully",
+  "data": {
+    "transaction_id": "TXN-20260518-501",
+    "order_id": 1001,
+    "status": "VALID",
+    "amount": 2037,
+    "currency": "BDT",
+    "gateway_response": {
+      "card_type": "BKASH",
+      "bank_tran_id": "BANKTXN123456",
+      "tran_date": "2026-05-18 10:30:00",
+      "val_id": "dummy_validation_id_123456"
+    },
+    "processed": true,
+    "processed_at": "2026-05-18T10:30:05.000Z"
+  }
+}

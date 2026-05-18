@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Payment initiated successfully",
+  "data": {
+    "payment_id": 501,
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "payment_method": "sslcommerz",
+    "amount": 2037,
+    "currency": "BDT",
+    "transaction_id": "TXN-20260518-501",
+    "payment_status": "pending",
+    "payment_url": "https://sandbox.sslcommerz.com/payment/dummy-session-id",
+    "callback_url": "https://yourdomain.com/api/payments/verify",
+    "cancel_url": "https://yourdomain.com/payment/cancel",
+    "failed_url": "https://yourdomain.com/payment/failed",
+    "created_at": "2026-05-18T10:25:00.000Z"
+  }
+}

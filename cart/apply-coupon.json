@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "message": "Coupon applied successfully",
+  "data": {
+    "coupon": {
+      "code": "WELCOME10",
+      "type": "percentage",
+      "value": 10,
+      "discount_amount": 220,
+      "minimum_order_amount": 500,
+      "expires_at": "2026-12-31T23:59:59.000Z"
+    },
+    "summary": {
+      "subtotal": 2197,
+      "discount": 220,
+      "shipping_charge": 60,
+      "tax": 0,
+      "total": 2037,
+      "total_items": 3
+    }
+  }
+}

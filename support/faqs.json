@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "message": "FAQs fetched successfully",
+  "data": [
+    {
+      "id": 1,
+      "category": "order",
+      "question": "How can I track my order?",
+      "answer": "You can track your order from the My Orders section inside the app.",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "category": "order",
+      "question": "Can I cancel my order?",
+      "answer": "You can cancel your order before it is shipped.",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "category": "payment",
+      "question": "Which payment methods are available?",
+      "answer": "You can pay using Cash on Delivery, SSLCommerz, bKash, or Nagad.",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "category": "return",
+      "question": "How do I request a return?",
+      "answer": "Go to My Orders, open the order details, and submit a return request for the selected item.",
+      "sort_order": 4
+    }
+  ]
+}

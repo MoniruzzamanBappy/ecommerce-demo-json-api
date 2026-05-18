@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "message": "Banners fetched successfully",
+  "data": [
+    {
+      "id": 1,
+      "title": "Summer Sale",
+      "subtitle": "Up to 50% off on selected items",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=1",
+      "redirect_type": "category",
+      "redirect_id": 1,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "title": "New Electronics",
+      "subtitle": "Latest gadgets are here",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=2",
+      "redirect_type": "category",
+      "redirect_id": 2,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "title": "Flash Deal",
+      "subtitle": "Limited time offer",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=7",
+      "redirect_type": "product",
+      "redirect_id": 101,
+      "status": "active"
+    }
+  ]
+}

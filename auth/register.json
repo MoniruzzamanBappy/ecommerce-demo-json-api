@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "message": "Registration successful",
+  "data": {
+    "user": {
+      "id": 1,
+      "username": "rahim123",
+      "email": "rahim@example.com",
+      "first_name": "Rahim",
+      "last_name": "Uddin",
+      "display_name": "Rahim Uddin",
+      "avatar_url": null,
+      "phone_number": "+8801712345678",
+      "role": "customer",
+      "status": "active",
+      "email_verified": false,
+      "last_login_at": null,
+      "created_at": "2026-05-18T08:30:00.000Z",
+      "updated_at": "2026-05-18T08:30:00.000Z"
+    },
+    "access_token": "dummy_customer_access_token_123456",
+    "refresh_token": "dummy_customer_refresh_token_123456",
+    "token_type": "Bearer",
+    "expires_in": 86400
+  }
+}

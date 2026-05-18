@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Featured products fetched successfully",
+  "data": [
+    {
+      "id": 101,
+      "name": "Men Casual T-Shirt",
+      "slug": "men-casual-t-shirt",
+      "price": 799,
+      "discount_price": 599,
+      "discount_percentage": 25,
+      "thumbnail": "https://picsum.photos/400/400?random=11",
+      "rating": 4.5,
+      "total_reviews": 120,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 102,
+      "name": "Women Running Shoes",
+      "slug": "women-running-shoes",
+      "price": 2499,
+      "discount_price": 2199,
+      "discount_percentage": 12,
+      "thumbnail": "https://picsum.photos/400/400?random=12",
+      "rating": 4.7,
+      "total_reviews": 90,
+      "stock_status": "in_stock"
+    }
+  ]
+}

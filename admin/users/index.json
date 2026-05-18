@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "message": "Users fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "username": "rahim123",
+        "email": "rahim@example.com",
+        "first_name": "Rahim",
+        "last_name": "Uddin",
+        "display_name": "Rahim Uddin",
+        "avatar_url": "https://picsum.photos/200/200?random=201",
+        "phone_number": "+8801712345678",
+        "role": "customer",
+        "status": "active",
+        "email_verified": true,
+        "total_orders": 12,
+        "total_spent": 25000,
+        "created_at": "2026-05-18T08:30:00.000Z"
+      },
+      {
+        "id": 2,
+        "username": "nusrat456",
+        "email": "nusrat@example.com",
+        "first_name": "Nusrat",
+        "last_name": "Jahan",
+        "display_name": "Nusrat Jahan",
+        "avatar_url": "https://picsum.photos/200/200?random=202",
+        "phone_number": "+8801812345678",
+        "role": "customer",
+        "status": "active",
+        "email_verified": true,
+        "total_orders": 8,
+        "total_spent": 18000,
+        "created_at": "2026-05-17T08:30:00.000Z"
+      },
+      {
+        "id": 3,
+        "username": "admin",
+        "email": "admin@example.com",
+        "first_name": "Admin",
+        "last_name": "User",
+        "display_name": "Admin User",
+        "avatar_url": "https://picsum.photos/200/200?random=901",
+        "phone_number": "+8801912345678",
+        "role": "admin",
+        "status": "active",
+        "email_verified": true,
+        "total_orders": 0,
+        "total_spent": 0,
+        "created_at": "2026-05-16T08:30:00.000Z"
+      }
+    ],
+    "filters": {
+      "search": "",
+      "role": null,
+      "status": null
+    },
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 3,
+      "total_pages": 1
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 105,
+      "name": "Women Summer Kurti",
+      "slug": "women-summer-kurti",
+      "price": 1499,
+      "discount_price": 1199,
+      "discount_percentage": 20,
+      "thumbnail": "https://picsum.photos/400/400?random=15",
+      "rating": 4.6,
+      "total_reviews": 45,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 106,
+      "name": "Men Formal Shirt",
+      "slug": "men-formal-shirt",
+      "price": 1599,
+      "discount_price": 1299,
+      "discount_percentage": 19,
+      "thumbnail": "https://picsum.photos/400/400?random=16",
+      "rating": 4.3,
+      "total_reviews": 38,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 104,
+      "name": "Leather Wallet",
+      "slug": "leather-wallet",
+      "price": 1299,
+      "discount_price": 999,
+      "discount_percentage": 23,
+      "thumbnail": "https://picsum.photos/400/400?random=14",
+      "rating": 4.4,
+      "total_reviews": 65,
+      "stock_status": "low_stock"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Address added successfully",
+  "data": {
+    "id": 3,
+    "user_id": 1,
+    "name": "Rahim Uddin",
+    "phone": "+8801712345678",
+    "division": "Dhaka",
+    "city": "Dhaka",
+    "area": "Dhanmondi",
+    "address_line": "House 22, Road 7, Dhanmondi",
+    "postal_code": "1209",
+    "type": "home",
+    "is_default": false,
+    "created_at": "2026-05-18T10:35:00.000Z",
+    "updated_at": "2026-05-18T10:35:00.000Z"
+  }
+}

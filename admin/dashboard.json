@@ -1,0 +1,71 @@
+{
+  "success": true,
+  "message": "Dashboard data fetched successfully",
+  "data": {
+    "summary": {
+      "total_sales": 250000,
+      "total_orders": 350,
+      "total_customers": 1200,
+      "total_products": 500,
+      "pending_orders": 25,
+      "completed_orders": 280,
+      "cancelled_orders": 45,
+      "low_stock_products": 12
+    },
+    "today": {
+      "sales": 15000,
+      "orders": 20,
+      "new_customers": 8,
+      "pending_orders": 5
+    },
+    "recent_orders": [
+      {
+        "id": 1001,
+        "order_number": "ORD-20260518-1001",
+        "customer_name": "Rahim Uddin",
+        "customer_phone": "+8801712345678",
+        "total": 2037,
+        "status": "pending",
+        "payment_status": "unpaid",
+        "created_at": "2026-05-18T09:30:00.000Z"
+      },
+      {
+        "id": 1002,
+        "order_number": "ORD-20260518-1002",
+        "customer_name": "Nusrat Jahan",
+        "customer_phone": "+8801812345678",
+        "total": 2199,
+        "status": "delivered",
+        "payment_status": "paid",
+        "created_at": "2026-05-17T11:20:00.000Z"
+      }
+    ],
+    "sales_chart": [
+      {
+        "date": "2026-05-14",
+        "sales": 12000,
+        "orders": 14
+      },
+      {
+        "date": "2026-05-15",
+        "sales": 18000,
+        "orders": 22
+      },
+      {
+        "date": "2026-05-16",
+        "sales": 10000,
+        "orders": 12
+      },
+      {
+        "date": "2026-05-17",
+        "sales": 22000,
+        "orders": 28
+      },
+      {
+        "date": "2026-05-18",
+        "sales": 15000,
+        "orders": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "message": "Product removed from wishlist",
+  "data": {
+    "removed_product_id": 102,
+    "wishlist_count": 1,
+    "removed_at": "2026-05-18T10:15:00.000Z"
+  }
+}

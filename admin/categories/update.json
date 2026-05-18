@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "message": "Category updated successfully",
+  "data": {
+    "id": 1,
+    "parent_id": null,
+    "name": "Fashion Updated",
+    "slug": "fashion-updated",
+    "description": "Updated fashion products",
+    "image_url": "https://picsum.photos/300/300?random=909",
+    "status": "active",
+    "sort_order": 1,
+    "updated_at": "2026-05-18T12:10:00.000Z"
+  }
+}

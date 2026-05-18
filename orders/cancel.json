@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "Order cancelled successfully",
+  "data": {
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "status": "cancelled",
+    "cancel_reason": "I ordered by mistake",
+    "cancelled_at": "2026-05-18T10:30:00.000Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "message": "Refund request submitted successfully",
+  "data": {
+    "refund_request_id": 1,
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "amount": 2037,
+    "currency": "BDT",
+    "reason": "Product damaged",
+    "description": "The product was damaged during delivery",
+    "refund_method": "original_payment_method",
+    "status": "pending",
+    "created_at": "2026-05-18T10:35:00.000Z"
+  }
+}

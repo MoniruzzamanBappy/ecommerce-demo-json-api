@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "message": "Shipping methods fetched successfully",
+  "data": [
+    {
+      "id": 1,
+      "name": "Standard Delivery",
+      "code": "standard",
+      "charge": 60,
+      "estimated_days": "2-4 days",
+      "description": "Regular delivery inside Dhaka",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "is_available": true
+    },
+    {
+      "id": 2,
+      "name": "Express Delivery",
+      "code": "express",
+      "charge": 120,
+      "estimated_days": "1-2 days",
+      "description": "Fast delivery inside selected areas",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "is_available": true
+    },
+    {
+      "id": 3,
+      "name": "Outside Dhaka Delivery",
+      "code": "outside_dhaka",
+      "charge": 150,
+      "estimated_days": "3-5 days",
+      "description": "Delivery outside Dhaka city",
+      "city": "Outside Dhaka",
+      "area": null,
+      "is_available": true
+    }
+  ]
+}

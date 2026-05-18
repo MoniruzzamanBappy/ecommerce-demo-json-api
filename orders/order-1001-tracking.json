@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "message": "Order tracking fetched successfully",
+  "data": {
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "current_status": "processing",
+    "tracking_number": "TRK123456789",
+    "courier_name": "Pathao Courier",
+    "tracking_url": "https://courier.example.com/track/TRK123456789",
+    "estimated_delivery_date": "2026-05-22",
+    "events": [
+      {
+        "status": "pending",
+        "title": "Order Placed",
+        "description": "Your order has been placed successfully",
+        "date": "2026-05-18T09:30:00.000Z",
+        "is_completed": true
+      },
+      {
+        "status": "confirmed",
+        "title": "Order Confirmed",
+        "description": "Your order has been confirmed",
+        "date": "2026-05-18T09:45:00.000Z",
+        "is_completed": true
+      },
+      {
+        "status": "processing",
+        "title": "Order Processing",
+        "description": "Your order is being prepared",
+        "date": "2026-05-18T10:00:00.000Z",
+        "is_completed": true
+      },
+      {
+        "status": "shipped",
+        "title": "Order Shipped",
+        "description": "Your order will be shipped soon",
+        "date": null,
+        "is_completed": false
+      },
+      {
+        "status": "delivered",
+        "title": "Order Delivered",
+        "description": "Your order has been delivered",
+        "date": null,
+        "is_completed": false
+      }
+    ]
+  }
+}

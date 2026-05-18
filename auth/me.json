@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "User fetched successfully",
+  "data": {
+    "id": 1,
+    "username": "rahim123",
+    "email": "rahim@example.com",
+    "first_name": "Rahim",
+    "last_name": "Uddin",
+    "display_name": "Rahim Uddin",
+    "avatar_url": "https://picsum.photos/200/200?random=201",
+    "phone_number": "+8801712345678",
+    "role": "customer",
+    "status": "active",
+    "email_verified": true,
+    "last_login_at": "2026-05-18T09:00:00.000Z",
+    "created_at": "2026-05-18T08:30:00.000Z",
+    "updated_at": "2026-05-18T09:00:00.000Z"
+  }
+}

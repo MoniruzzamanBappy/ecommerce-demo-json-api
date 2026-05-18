@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "message": "Product analytics fetched successfully",
+  "data": {
+    "top_selling_products": [
+      {
+        "product_id": 101,
+        "name": "Men Casual T-Shirt",
+        "sku": "TSHIRT-001",
+        "sold_quantity": 250,
+        "revenue": 149750,
+        "thumbnail": "https://picsum.photos/400/400?random=11"
+      },
+      {
+        "product_id": 103,
+        "name": "Smart Watch Pro",
+        "sku": "WATCH-001",
+        "sold_quantity": 120,
+        "revenue": 419880,
+        "thumbnail": "https://picsum.photos/400/400?random=13"
+      }
+    ],
+    "low_stock_products": [
+      {
+        "product_id": 104,
+        "name": "Leather Wallet",
+        "sku": "WALLET-001",
+        "stock": 5,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=14"
+      },
+      {
+        "product_id": 108,
+        "name": "Wireless Earbuds",
+        "sku": "EARBUD-001",
+        "stock": 3,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=108"
+      }
+    ],
+    "out_of_stock_products": [
+      {
+        "product_id": 109,
+        "name": "Bluetooth Speaker",
+        "sku": "SPEAKER-001",
+        "stock": 0,
+        "stock_status": "out_of_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=109"
+      }
+    ]
+  }
+}

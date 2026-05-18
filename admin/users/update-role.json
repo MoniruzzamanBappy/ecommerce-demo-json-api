@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "message": "User role updated successfully",
+  "data": {
+    "user_id": 1,
+    "previous_role": "customer",
+    "role": "admin",
+    "updated_at": "2026-05-18T12:40:00.000Z"
+  }
+}

@@ -1,0 +1,2134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce Demo JSON API Documentation</title>
+    <style>
+      :root {
+        --bg-main: #0b0f19;
+        --bg-card: #111827;
+        --bg-panel: #0f172a;
+        --border: #243044;
+        --text: #f9fafb;
+        --muted: #9ca3af;
+        --muted2: #6b7280;
+        --accent: #3b82f6;
+        --get: #10b981;
+        --post: #3b82f6;
+        --put: #f59e0b;
+        --delete: #ef4444;
+        --code: #050816;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        color: var(--text);
+        background:
+          radial-gradient(
+            circle at top left,
+            rgba(59, 130, 246, 0.16),
+            transparent 35%
+          ),
+          var(--bg-main);
+        font-family:
+          Inter,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Arial,
+          sans-serif;
+      }
+      aside {
+        width: 300px;
+        height: 100vh;
+        position: fixed;
+        overflow-y: auto;
+        padding: 28px 22px;
+        background: rgba(13, 18, 31, 0.95);
+        border-right: 1px solid var(--border);
+      }
+      main {
+        margin-left: 300px;
+        width: calc(100% - 300px);
+        padding: 38px 48px 60px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 800;
+        margin-bottom: 16px;
+      }
+      .brand-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 18px var(--accent);
+      }
+      .side-note {
+        color: var(--muted);
+        font-size: 0.86rem;
+        line-height: 1.55;
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.025);
+      }
+      .nav-title {
+        color: var(--muted2);
+        text-transform: uppercase;
+        font-size: 0.72rem;
+        letter-spacing: 0.08em;
+        font-weight: 800;
+        margin: 22px 0 10px;
+      }
+      .nav-links {
+        list-style: none;
+        display: grid;
+        gap: 3px;
+      }
+      .nav-links a {
+        display: block;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.9rem;
+        padding: 8px 10px;
+        border-radius: 8px;
+      }
+      .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.045);
+        color: var(--text);
+      }
+      .hero {
+        max-width: 1120px;
+        padding-bottom: 28px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 24px;
+      }
+      .kicker {
+        display: inline-flex;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(59, 130, 246, 0.14);
+        color: #bfdbfe;
+        font-size: 0.82rem;
+        font-weight: 800;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        letter-spacing: -0.045em;
+        line-height: 1.04;
+        margin-bottom: 14px;
+      }
+      .hero p {
+        color: var(--muted);
+        max-width: 900px;
+        line-height: 1.7;
+        font-size: 1.05rem;
+      }
+      .notice {
+        margin-top: 18px;
+        max-width: 980px;
+        line-height: 1.6;
+        padding: 14px 16px;
+        border-radius: 12px;
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        background: rgba(245, 158, 11, 0.08);
+        color: #fde68a;
+      }
+      .base-row {
+        margin-top: 22px;
+        max-width: 980px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px;
+      }
+      .base-url,
+      pre {
+        background: var(--code);
+        border: 1px solid var(--border);
+        color: #d1d5db;
+        border-radius: 12px;
+        padding: 14px;
+        overflow: auto;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.86rem;
+        line-height: 1.5;
+      }
+      .base-url {
+        color: #93c5fd;
+      }
+      button {
+        border: 1px solid var(--border);
+        background: #172033;
+        color: var(--text);
+        border-radius: 10px;
+        padding: 10px 13px;
+        cursor: pointer;
+        font-weight: 800;
+      }
+      button:hover {
+        border-color: #4b5563;
+        background: #1f2a44;
+      }
+      .quick-stats,
+      .docs {
+        max-width: 980px;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        margin: 24px 0;
+      }
+      .docs {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .stat,
+      .doc-card {
+        background: rgba(17, 24, 39, 0.88);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+      }
+      .stat strong {
+        display: block;
+        font-size: 1.55rem;
+        letter-spacing: -0.03em;
+      }
+      .stat span,
+      .doc-card p,
+      .doc-card li {
+        color: var(--muted);
+        line-height: 1.6;
+        font-size: 0.9rem;
+      }
+      .doc-card h3 {
+        margin-bottom: 8px;
+        font-size: 1rem;
+      }
+      .doc-card ul {
+        padding-left: 18px;
+      }
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: rgba(11, 15, 25, 0.88);
+        backdrop-filter: blur(12px);
+        padding: 16px 0;
+        margin-bottom: 18px;
+        border-bottom: 1px solid rgba(36, 48, 68, 0.7);
+      }
+      .toolbar-inner {
+        max-width: 1120px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 180px 180px;
+        gap: 12px;
+      }
+      input,
+      select {
+        width: 100%;
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        color: var(--text);
+        border-radius: 10px;
+        padding: 12px 13px;
+        outline: none;
+      }
+      input:focus,
+      select:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+      }
+      section {
+        max-width: 1120px;
+        margin: 0 0 42px;
+        scroll-margin-top: 92px;
+      }
+      section h2 {
+        font-size: 1.35rem;
+        margin-bottom: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .count-pill {
+        font-size: 0.78rem;
+        color: var(--muted);
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 4px 8px;
+      }
+      .api-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+        gap: 14px;
+      }
+      .api-card {
+        background: rgba(17, 24, 39, 0.88);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+        min-height: 230px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        transition: 0.2s;
+      }
+      .api-card:hover {
+        border-color: #3b4860;
+        transform: translateY(-2px);
+      }
+      .api-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .method {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.72rem;
+        font-weight: 900;
+        padding: 4px 8px;
+        border-radius: 7px;
+      }
+      .GET {
+        color: var(--get);
+        background: rgba(16, 185, 129, 0.1);
+      }
+      .POST {
+        color: var(--post);
+        background: rgba(59, 130, 246, 0.1);
+      }
+      .PUT {
+        color: var(--put);
+        background: rgba(245, 158, 11, 0.11);
+      }
+      .DELETE {
+        color: var(--delete);
+        background: rgba(239, 68, 68, 0.11);
+      }
+      .group-label {
+        color: var(--muted2);
+        font-size: 0.78rem;
+      }
+      .api-card h3 {
+        font-size: 1rem;
+        line-height: 1.35;
+      }
+      .api-card p {
+        color: var(--muted);
+        line-height: 1.55;
+        font-size: 0.9rem;
+      }
+      .path {
+        display: block;
+        color: #bfdbfe;
+        background: var(--code);
+        border: 1px solid var(--border);
+        border-radius: 9px;
+        padding: 10px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.82rem;
+        text-decoration: none;
+        word-break: break-all;
+      }
+      .path:hover {
+        border-color: var(--accent);
+      }
+      .card-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: auto;
+      }
+      .mini {
+        padding: 8px 10px;
+        font-size: 0.82rem;
+      }
+      dialog {
+        width: min(920px, calc(100vw - 32px));
+        max-height: 88vh;
+        border: 1px solid var(--border);
+        background: var(--bg-panel);
+        color: var(--text);
+        border-radius: 16px;
+        padding: 0;
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.5);
+      }
+      dialog::backdrop {
+        background: rgba(0, 0, 0, 0.72);
+      }
+      .modal-head {
+        padding: 18px 20px;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: center;
+      }
+      .modal-body {
+        padding: 18px 20px;
+        overflow: auto;
+        max-height: calc(88vh - 75px);
+      }
+      .modal-meta {
+        color: var(--muted);
+        line-height: 1.6;
+        margin: 8px 0 14px;
+      }
+      footer {
+        max-width: 1120px;
+        border-top: 1px solid var(--border);
+        padding-top: 20px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-top: 50px;
+      }
+      code {
+        color: #93c5fd;
+      }
+      @media (max-width: 980px) {
+        aside {
+          display: none;
+        }
+        main {
+          margin-left: 0;
+          width: 100%;
+          padding: 24px;
+        }
+        .toolbar-inner,
+        .base-row,
+        .quick-stats,
+        .docs {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <span class="brand-dot"></span> E-commerce API Docs
+      </div>
+      <div class="side-note">
+        Static GitHub Pages JSON API for frontend demos. Use links as
+        <strong>GET</strong> URLs. Mutation endpoints are demo response files
+        only.
+      </div>
+      <div class="nav-title">Sections</div>
+      <ul class="nav-links">
+        <li><a href="#database">Database</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#banners">Banners</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#wishlist">Wishlist</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+        <li><a href="#shipping">Shipping</a></li>
+        <li><a href="#payments">Payments</a></li>
+        <li><a href="#addresses">Addresses</a></li>
+        <li><a href="#orders">Orders</a></li>
+        <li><a href="#users">Users</a></li>
+        <li><a href="#notifications">Notifications</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#authentication">Authentication</a></li>
+        <li><a href="#admin-auth">Admin Auth</a></li>
+        <li><a href="#admin-dashboard">Admin Dashboard</a></li>
+        <li><a href="#admin-analytics">Admin Analytics</a></li>
+        <li><a href="#admin-products">Admin Products</a></li>
+        <li><a href="#admin-categories">Admin Categories</a></li>
+        <li><a href="#admin-orders">Admin Orders</a></li>
+        <li><a href="#admin-users">Admin Users</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <header class="hero">
+        <div class="kicker">Static JSON API Hub</div>
+        <h1>E-commerce Demo API Documentation</h1>
+        <p>
+          This documentation page lists every demo endpoint, method, static JSON
+          file path, request parameter/payload example, and a live response
+          preview. It is designed for Flutter or frontend UI development before
+          connecting a real backend.
+        </p>
+        <div class="notice">
+          <strong>Important:</strong> GitHub Pages only serves static files. All
+          endpoints are accessed as normal file URLs. Real
+          <strong>POST</strong>, <strong>PUT</strong>, and
+          <strong>DELETE</strong> logic is not executed. Those files only show
+          the response your real backend should return.
+        </div>
+        <div class="base-row">
+          <code class="base-url" id="baseUrl"
+            >https://your-username.github.io/ecommerce-demo-json-api/</code
+          >
+          <button
+            onclick="copyText(document.getElementById('baseUrl').innerText)"
+          >
+            Copy Base URL
+          </button>
+        </div>
+        <div class="quick-stats">
+          <div class="stat">
+            <strong>103</strong><span>Total documented files</span>
+          </div>
+          <div class="stat">
+            <strong>48</strong><span>Read/demo GET files</span>
+          </div>
+          <div class="stat">
+            <strong>55</strong><span>Action response demos</span>
+          </div>
+          <div class="stat">
+            <strong>JSON</strong><span>Response format</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="docs">
+        <div class="doc-card">
+          <h3>How to use</h3>
+          <p>Deploy this folder with GitHub Pages, then call files like:</p>
+          <pre>
+GET https://your-username.github.io/ecommerce-demo-json-api/products/index.json</pre
+          >
+        </div>
+        <div class="doc-card">
+          <h3>Flutter usage</h3>
+          <pre>
+final response = await http.get(
+  Uri.parse('$baseUrl/products/index.json'),
+);
+
+final data = jsonDecode(response.body);</pre
+          >
+        </div>
+        <div class="doc-card">
+          <h3>Limitations</h3>
+          <ul>
+            <li>No real authentication or database writes.</li>
+            <li>POST/PUT/DELETE files are response examples.</li>
+            <li>Use Express/MySQL later for real dynamic APIs.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-inner">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search endpoint, path, method, or description..."
+            oninput="renderEndpoints()"
+          />
+          <select id="groupFilter" onchange="renderEndpoints()">
+            <option value="">All groups</option>
+            <option value="Database">Database</option>
+            <option value="Home">Home</option>
+            <option value="Banners">Banners</option>
+            <option value="Categories">Categories</option>
+            <option value="Products">Products</option>
+            <option value="Cart">Cart</option>
+            <option value="Wishlist">Wishlist</option>
+            <option value="Checkout">Checkout</option>
+            <option value="Shipping">Shipping</option>
+            <option value="Payments">Payments</option>
+            <option value="Addresses">Addresses</option>
+            <option value="Orders">Orders</option>
+            <option value="Users">Users</option>
+            <option value="Notifications">Notifications</option>
+            <option value="Support">Support</option>
+            <option value="Authentication">Authentication</option>
+            <option value="Admin Auth">Admin Auth</option>
+            <option value="Admin Dashboard">Admin Dashboard</option>
+            <option value="Admin Analytics">Admin Analytics</option>
+            <option value="Admin Products">Admin Products</option>
+            <option value="Admin Categories">Admin Categories</option>
+            <option value="Admin Orders">Admin Orders</option>
+            <option value="Admin Users">Admin Users</option>
+          </select>
+          <select id="methodFilter" onchange="renderEndpoints()">
+            <option value="">All methods</option>
+            <option value="GET">GET</option>
+            <option value="POST">POST</option>
+            <option value="PUT">PUT</option>
+            <option value="DELETE">DELETE</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="endpointRoot"></div>
+
+      <footer>
+        <p>
+          Generated for your static e-commerce JSON API project. Replace
+          <code>your-username</code> with your GitHub username after deployment.
+        </p>
+      </footer>
+    </main>
+
+    <dialog id="demoModal">
+      <div class="modal-head">
+        <div>
+          <strong id="modalTitle">Endpoint Demo</strong>
+          <div class="modal-meta" id="modalPath"></div>
+        </div>
+        <button onclick="document.getElementById('demoModal').close()">
+          Close
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </dialog>
+
+    <script>
+      const endpoints = [
+        {
+          group: "Database",
+          method: "GET",
+          title: "Full Structural Mapping Monolith",
+          path: "./db.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Home",
+          method: "GET",
+          title: "Home Layout Blueprint Configuration",
+          path: "./home/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Banners",
+          method: "GET",
+          title: "Active Global Banner Assets",
+          path: "./banners/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            position: "home_top",
+            status: "active",
+          },
+        },
+        {
+          group: "Categories",
+          method: "GET",
+          title: "All Categories Scheme Matrix",
+          path: "./categories/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Categories",
+          method: "GET",
+          title: "Category Node Instance Details",
+          path: "./categories/category-1.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Categories",
+          method: "GET",
+          title: "Isolated Category Products Payload",
+          path: "./categories/category-1-products.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+            page: 1,
+            limit: 20,
+            sort: "latest",
+            min_price: 100,
+            max_price: 5000,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Paginated Core Products Masterlist",
+          path: "./products/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 20,
+            category_id: 1,
+            search: "shirt",
+            sort: "latest",
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Unique Product Node Target Matrix",
+          path: "./products/product-101.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Filtered Search Query Payload Response",
+          path: "./products/search.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            q: "shirt",
+            page: 1,
+            limit: 20,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Global Featured Product Matrix Array",
+          path: "./products/featured.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "New Arrivals Section Payload Set",
+          path: "./products/new-arrivals.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Best Selling Flagged Collection Array",
+          path: "./products/best-selling.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Product Image Association Set Array",
+          path: "./products/product-101-images.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Product Verified Customer Reviews List",
+          path: "./products/product-101-reviews.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+            page: 1,
+            limit: 10,
+            rating: 5,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Related Recommendations Vector Array",
+          path: "./products/product-101-related.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+            limit: 8,
+          },
+        },
+        {
+          group: "Products",
+          method: "GET",
+          title: "Stock Status Variant Inventory Allocation",
+          path: "./products/product-101-stock.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+            variant_id: 1,
+            quantity: 2,
+          },
+        },
+        {
+          group: "Cart",
+          method: "GET",
+          title: "Active User Shopping Session Cart State",
+          path: "./cart/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "GET",
+          title: "Pricing Subtotal Fee Balance Summary",
+          path: "./cart/summary.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "POST",
+          title: "Add Target Variant Line-Item Action",
+          path: "./cart/add-item.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            product_id: 103,
+            variant_id: 6,
+            quantity: 1,
+          },
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "PUT",
+          title: "Modify Variant Unit Quantity Target",
+          path: "./cart/update-item.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            quantity: 3,
+          },
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "DELETE",
+          title: "Drop Selected Line-Item Entry Target",
+          path: "./cart/remove-item.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "DELETE",
+          title: "Flush Active Session Cart Elements",
+          path: "./cart/clear-cart.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "POST",
+          title: "Apply Promotional Voucher Code Validation",
+          path: "./cart/apply-coupon.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            coupon_code: "WELCOME10",
+          },
+          params: null,
+        },
+        {
+          group: "Cart",
+          method: "DELETE",
+          title: "Void Active Coupon Voucher Entry Deductions",
+          path: "./cart/remove-coupon.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Wishlist",
+          method: "GET",
+          title: "User Wishlist Collection Storage Nodes",
+          path: "./wishlist/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Wishlist",
+          method: "POST",
+          title: "Append Target Node onto User Wishlist",
+          path: "./wishlist/add.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            product_id: 101,
+          },
+          params: null,
+        },
+        {
+          group: "Wishlist",
+          method: "DELETE",
+          title: "Evict Product Node off Wishlist Array",
+          path: "./wishlist/remove.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            product_id: 102,
+          },
+        },
+        {
+          group: "Wishlist",
+          method: "POST",
+          title: "Migrate Item to Shopping Session Cart",
+          path: "./wishlist/move-to-cart.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            variant_id: 4,
+            quantity: 1,
+          },
+          params: {
+            product_id: 102,
+          },
+        },
+        {
+          group: "Checkout",
+          method: "GET",
+          title: "Checkout Pipeline Current State Context",
+          path: "./checkout/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Checkout",
+          method: "POST",
+          title: "Validate Checkout Constraints Pipeline Status",
+          path: "./checkout/validate.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            address_id: 1,
+            shipping_method_id: 1,
+            payment_method: "cod",
+          },
+          params: null,
+        },
+        {
+          group: "Shipping",
+          method: "GET",
+          title: "Active Freight Carrier Shipping Strategies",
+          path: "./shipping-methods/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            city: "Dhaka",
+            area: "Mirpur",
+          },
+        },
+        {
+          group: "Payments",
+          method: "GET",
+          title: "Enabled Merchant Gateway Payment Options",
+          path: "./payment-methods/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Payments",
+          method: "POST",
+          title: "Initiate Secure Intent Gateway Handshake",
+          path: "./payments/initiate.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            order_id: 1001,
+            payment_method: "sslcommerz",
+          },
+          params: null,
+        },
+        {
+          group: "Payments",
+          method: "POST",
+          title: "Verify Transaction Hash Post-Authentication",
+          path: "./payments/verify.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            transaction_id: "TXN-20260518-501",
+            order_id: 1001,
+          },
+          params: null,
+        },
+        {
+          group: "Payments",
+          method: "POST",
+          title: "Asynchronous Merchant Gateway Status Webhook",
+          path: "./payments/webhook.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            transaction_id: "TXN-20260518-501",
+            order_id: 1001,
+            status: "VALID",
+            amount: 2037,
+            currency: "BDT",
+          },
+          params: null,
+        },
+        {
+          group: "Addresses",
+          method: "GET",
+          title: "User Stored Delivery Location Address Indexes",
+          path: "./addresses/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Addresses",
+          method: "GET",
+          title: "Get Detailed Address Location Object Spec",
+          path: "./addresses/address-1.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Addresses",
+          method: "POST",
+          title: "Store New Shipping Destination Data Record",
+          path: "./addresses/add.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            name: "Rahim Uddin",
+            phone: "+8801712345678",
+            division: "Dhaka",
+            city: "Dhaka",
+            area: "Dhanmondi",
+            address_line: "House 22, Road 7, Dhanmondi",
+            postal_code: "1209",
+            type: "home",
+            is_default: false,
+          },
+          params: null,
+        },
+        {
+          group: "Addresses",
+          method: "PUT",
+          title: "Patch Field Changes on Stored Address",
+          path: "./addresses/update.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            area: "Dhanmondi",
+            address_line: "House 22, Road 7, Dhanmondi",
+            postal_code: "1209",
+          },
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Addresses",
+          method: "DELETE",
+          title: "Purge Saved Delivery Address Instance Block",
+          path: "./addresses/delete.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 2,
+          },
+        },
+        {
+          group: "Addresses",
+          method: "PUT",
+          title: "Set Target Primary Shipping Profile Flag",
+          path: "./addresses/set-default.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Orders",
+          method: "GET",
+          title: "Historical Order Lifecycle Archive Logs",
+          path: "./orders/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 10,
+            status: "pending",
+          },
+        },
+        {
+          group: "Orders",
+          method: "GET",
+          title: "Detailed Individual Fulfilled Order Context",
+          path: "./orders/order-1001.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Orders",
+          method: "GET",
+          title: "Realtime Freight Tracking Logistics Stepper",
+          path: "./orders/order-1001-tracking.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Orders",
+          method: "POST",
+          title: "Compile Fee Calculations Checkout Totals Preview",
+          path: "./orders/preview.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            address_id: 1,
+            shipping_method_id: 1,
+            coupon_code: "WELCOME10",
+          },
+          params: null,
+        },
+        {
+          group: "Orders",
+          method: "POST",
+          title: "Submit Order Placement Operational Call",
+          path: "./orders/place-order.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            address_id: 1,
+            shipping_method_id: 1,
+            payment_method: "cod",
+            coupon_code: "WELCOME10",
+            note: "Please call before delivery",
+          },
+          params: null,
+        },
+        {
+          group: "Orders",
+          method: "POST",
+          title: "Initiate Cancellation Pipeline Before Shipment",
+          path: "./orders/cancel.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            reason: "I ordered by mistake",
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Orders",
+          method: "POST",
+          title: "File RMA Cargo Product Return Intent Request",
+          path: "./orders/return-request.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            order_item_id: 1,
+            reason: "Product size is not correct",
+            description: "I ordered M size but need L size",
+            images: ["https://picsum.photos/400/400?random=501"],
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Orders",
+          method: "POST",
+          title: "Submit Accounting Refund Transaction File Dispute",
+          path: "./orders/refund-request.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            reason: "Product damaged",
+            description: "The product was damaged during delivery",
+            refund_method: "original_payment_method",
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Orders",
+          method: "GET",
+          title: "Fetch Ledger Accounting Order Bill Invoice Document",
+          path: "./orders/invoice.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Users",
+          method: "GET",
+          title: "Fetch Authorized User Account Identity Details",
+          path: "./users/profile.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "PUT",
+          title: "Modify Account Profile Demographic Meta",
+          path: "./users/update-profile.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            first_name: "Rahim",
+            last_name: "Uddin",
+            display_name: "Rahim Uddin",
+            phone_number: "+8801712345678",
+          },
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "POST",
+          title: "Upload CDN Account Avatar Profile Image Binary",
+          path: "./users/avatar.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            avatar: "profile.png",
+          },
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "PUT",
+          title: "Change Account Access Passphrase Security Keys",
+          path: "./users/change-password.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            current_password: "Password@123",
+            new_password: "NewPassword@123",
+            new_password_confirmation: "NewPassword@123",
+          },
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "GET",
+          title: "Fetch Notification Channel Preference Routing Flags",
+          path: "./users/notification-settings.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "PUT",
+          title: "Update Messaging Push Notification Properties",
+          path: "./users/update-notification-settings.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            push_notification: true,
+            email_notification: true,
+            sms_notification: false,
+            order_updates: true,
+            promotional_offers: false,
+          },
+          params: null,
+        },
+        {
+          group: "Users",
+          method: "DELETE",
+          title: "Trigger Safe User Profile Deletion Pipeline",
+          path: "./users/delete-account.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            password: "Password@123",
+            reason: "I no longer want to use this account",
+          },
+          params: null,
+        },
+        {
+          group: "Notifications",
+          method: "GET",
+          title: "In-App Live Alert Center Notification Index Log",
+          path: "./notifications/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Notifications",
+          method: "GET",
+          title: "Target Notification Log Segment Structural Context",
+          path: "./notifications/notification-1.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Notifications",
+          method: "PUT",
+          title: "Toggle Read Metric Status Mark on Single Alert",
+          path: "./notifications/mark-read.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Notifications",
+          method: "PUT",
+          title: "Flush Read Metric Status Settings on All Alerts",
+          path: "./notifications/read-all.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Notifications",
+          method: "DELETE",
+          title: "Purge Selected App Notification Entity Entry Record",
+          path: "./notifications/delete.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Support",
+          method: "GET",
+          title: "Fetch Managed Customer Knowledge FAQs Manifest",
+          path: "./support/faqs.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            category: "order",
+          },
+        },
+        {
+          group: "Support",
+          method: "GET",
+          title: "Fetch Customer Support Knowledge Base Articles",
+          path: "./support/help-articles.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 10,
+            category: "payment",
+          },
+        },
+        {
+          group: "Support",
+          method: "POST",
+          title: "Submit Asynchronous Customer Inbound Email Contact Form",
+          path: "./support/contact.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            name: "Rahim Uddin",
+            email: "rahim@example.com",
+            phone: "+8801712345678",
+            subject: "Order issue",
+            message: "I need help with my order.",
+          },
+          params: null,
+        },
+        {
+          group: "Support",
+          method: "GET",
+          title: "User Filed Helpdesk Support Ticket Logs Index",
+          path: "./support/tickets/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 10,
+            status: "open",
+          },
+        },
+        {
+          group: "Support",
+          method: "GET",
+          title: "Fetch Chat Thread Activity for Specified Support Ticket",
+          path: "./support/tickets/ticket-1.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Support",
+          method: "POST",
+          title: "Open New Helpdesk Case Support Ticket Form Entry",
+          path: "./support/tickets/create.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            subject: "Order issue",
+            message: "I received the wrong product.",
+            order_id: 1001,
+            priority: "medium",
+            attachments: ["https://picsum.photos/400/400?random=803"],
+          },
+          params: null,
+        },
+        {
+          group: "Support",
+          method: "POST",
+          title: "Append Customer Message Response Reply onto Ticket Thread",
+          path: "./support/tickets/reply.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            message: "Please check this issue as soon as possible.",
+            attachments: [],
+          },
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Account Authorization Verification Session Login",
+          path: "./auth/login.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            email: "rahim@example.com",
+            password: "Password@123",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Create New Customer Account Registration Profile",
+          path: "./auth/register.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            username: "rahim123",
+            email: "rahim@example.com",
+            password: "Password@123",
+            first_name: "Rahim",
+            last_name: "Uddin",
+            phone_number: "+8801712345678",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "GET",
+          title: "Validate Bearer Identity Token Session Context Check",
+          path: "./auth/me.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Invalidate Bearer Authorization Tokens Logout Call",
+          path: "./auth/logout.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            refresh_token: "dummy_customer_refresh_token_123456",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Refresh Expired Session Access JWT Token Pairs",
+          path: "./auth/refresh-token.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            refresh_token: "dummy_customer_refresh_token_123456",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Initiate Account Lost Passphrase OTP Recovery Mail",
+          path: "./auth/forgot-password.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            email: "rahim@example.com",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title:
+            "Verify Received Multi-Factor Authentication Verification\n                Code",
+          path: "./auth/verify-otp.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            email: "rahim@example.com",
+            otp: "123456",
+            type: "password_reset",
+          },
+          params: null,
+        },
+        {
+          group: "Authentication",
+          method: "POST",
+          title: "Set New Account Access Passphrase Key with Token Check",
+          path: "./auth/reset-password.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            reset_token: "dummy_password_reset_token_123456",
+            password: "NewPassword@123",
+            password_confirmation: "NewPassword@123",
+          },
+          params: null,
+        },
+        {
+          group: "Admin Auth",
+          method: "POST",
+          title: "Admin Account Backoffice Dashboard Authentication",
+          path: "./admin/auth/login.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            email: "admin@example.com",
+            password: "Admin@123",
+          },
+          params: null,
+        },
+        {
+          group: "Admin Dashboard",
+          method: "GET",
+          title: "Fetch High-Level Backoffice Operations Matrix Dashboard",
+          path: "./admin/dashboard.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            from: "2026-05-01",
+            to: "2026-05-18",
+          },
+        },
+        {
+          group: "Admin Analytics",
+          method: "GET",
+          title: "Fetch Ledger Business Metrics Analytics Dashboard Reports",
+          path: "./admin/analytics/sales.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            from: "2026-05-01",
+            to: "2026-05-18",
+            group_by: "day",
+          },
+        },
+        {
+          group: "Admin Analytics",
+          method: "GET",
+          title: "Catalog Inventory Product Conversion Analytics Logs",
+          path: "./admin/analytics/products.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            from: "2026-05-01",
+            to: "2026-05-18",
+            limit: 10,
+          },
+        },
+        {
+          group: "Admin Analytics",
+          method: "GET",
+          title: "Customer Demographic Target Value Acquisition Reports",
+          path: "./admin/analytics/customers.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Admin Products",
+          method: "GET",
+          title: "Complete Backoffice Unfiltered Products Core List",
+          path: "./admin/products/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 20,
+            search: "t-shirt",
+            status: "active",
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "GET",
+          title: "Admin Granular Product Target Instance Details Meta",
+          path: "./admin/products/product-101.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "POST",
+          title: "Inject New Catalog Product SKU Data Entity Block",
+          path: "./admin/products/create.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            category_id: 1,
+            brand_id: 2,
+            name: "Men Premium Casual T-Shirt",
+            slug: "men-premium-casual-t-shirt",
+            sku: "TSHIRT-110",
+            price: 899,
+            discount_price: 699,
+            stock: 60,
+            status: "active",
+            is_featured: true,
+          },
+          params: null,
+        },
+        {
+          group: "Admin Products",
+          method: "PUT",
+          title: "Modify Field Parameters on Stored Catalog SKU Record",
+          path: "./admin/products/update.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            name: "Men Premium Casual T-Shirt",
+            price: 899,
+            discount_price: 699,
+            stock: 60,
+          },
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "DELETE",
+          title: "Hard Delete Product Node Entry and Variants from Index",
+          path: "./admin/products/delete.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "POST",
+          title: "Stream Binary Img File Uploads to CDN Assets Storage",
+          path: "./admin/products/upload-images.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            images: ["image1.jpg", "image2.jpg"],
+            is_primary: true,
+          },
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "DELETE",
+          title: "Purge Selected Product Photo Asset from Media Storages",
+          path: "./admin/products/delete-image.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 101,
+            image_id: 10,
+          },
+        },
+        {
+          group: "Admin Products",
+          method: "PUT",
+          title:
+            "Patch Catalog Physical Warehouse Base Inventory Unit\n                Allocations",
+          path: "./admin/products/update-stock.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            stock: 100,
+            variant_stocks: [
+              {
+                variant_id: 1,
+                stock: 40,
+              },
+              {
+                variant_id: 2,
+                stock: 60,
+              },
+            ],
+          },
+          params: {
+            id: 101,
+          },
+        },
+        {
+          group: "Admin Categories",
+          method: "GET",
+          title:
+            "Admin Management Unfiltered Categories Struct Schema\n                Matrix",
+          path: "./admin/categories/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: null,
+        },
+        {
+          group: "Admin Categories",
+          method: "POST",
+          title: "Create New Store Management Category Placement Node Tag",
+          path: "./admin/categories/create.json",
+          description:
+            "Static demo success response for a create/action request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            parent_id: null,
+            name: "Beauty",
+            slug: "beauty",
+            description: "Beauty and personal care products",
+            status: "active",
+            sort_order: 5,
+          },
+          params: null,
+        },
+        {
+          group: "Admin Categories",
+          method: "PUT",
+          title: "Update Identity Details Struct Data on Category Entry",
+          path: "./admin/categories/update.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            name: "Fashion Updated",
+            slug: "fashion-updated",
+            status: "active",
+          },
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Admin Categories",
+          method: "DELETE",
+          title:
+            "Purge Selected Product Category Taxonomy Entry Structural\n                Node",
+          path: "./admin/categories/delete.json",
+          description:
+            "Static demo success response for a delete/remove request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 8,
+          },
+        },
+        {
+          group: "Admin Orders",
+          method: "GET",
+          title: "Fetch Enterprise Order Fulfillment Pipeline Log Indexes",
+          path: "./admin/orders/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 20,
+            status: "pending",
+          },
+        },
+        {
+          group: "Admin Orders",
+          method: "GET",
+          title:
+            "Admin Deep Order Data Field Parameter Specifications\n                Context",
+          path: "./admin/orders/order-1001.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Admin Orders",
+          method: "PUT",
+          title: "Patch Order Pipeline State Machine Status Metric Flag",
+          path: "./admin/orders/update-status.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            status: "processing",
+            note: "Order is now processing",
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Admin Orders",
+          method: "PUT",
+          title:
+            "Modify Ledger Account Transaction Settlement Balance State\n                Status",
+          path: "./admin/orders/update-payment-status.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            payment_status: "paid",
+            transaction_id: "TXN-20260518-501",
+            note: "Payment received manually",
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Admin Orders",
+          method: "PUT",
+          title:
+            "Patch Carrier Waybill Tracking Strings and Metadata\n                Vectors",
+          path: "./admin/orders/update-tracking.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            courier_name: "Pathao Courier",
+            tracking_number: "TRK123456789",
+            tracking_url: "https://courier.example.com/track/TRK123456789",
+            estimated_delivery_date: "2026-05-22",
+          },
+          params: {
+            id: 1001,
+          },
+        },
+        {
+          group: "Admin Users",
+          method: "GET",
+          title:
+            "Fetch Total Platform Registered Users Profiles Dataset\n                Ledger",
+          path: "./admin/users/index.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            page: 1,
+            limit: 20,
+            role: "customer",
+            status: "active",
+          },
+        },
+        {
+          group: "Admin Users",
+          method: "GET",
+          title:
+            "Fetch Single Platform Registered User Full Identity Context\n                Object",
+          path: "./admin/users/user-1.json",
+          description:
+            "Static read response for frontend UI display. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: null,
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Admin Users",
+          method: "PUT",
+          title:
+            "Modify Account Sanction Ban Status Metric Operational\n                Flag",
+          path: "./admin/users/update-status.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            status: "blocked",
+            reason: "Suspicious activity",
+          },
+          params: {
+            id: 1,
+          },
+        },
+        {
+          group: "Admin Users",
+          method: "PUT",
+          title:
+            "Patch RBAC System Access Permissions Hierarchy Role\n                Assignments",
+          path: "./admin/users/update-role.json",
+          description:
+            "Static demo success response for an update request. Use this file path in GitHub Pages as the demo endpoint.",
+          payload: {
+            role: "admin",
+          },
+          params: {
+            id: 1,
+          },
+        },
+      ];
+
+      function sectionId(group) {
+        return group
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "");
+      }
+
+      function escapeHtml(text) {
+        return String(text).replace(
+          /[&<>"']/g,
+          (char) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#039;",
+            })[char],
+        );
+      }
+
+      function copyText(text) {
+        navigator.clipboard.writeText(text);
+      }
+
+      function pretty(value) {
+        if (value === null || value === undefined)
+          return "No request body required.";
+        return JSON.stringify(value, null, 2);
+      }
+
+      function endpointCard(endpoint, index) {
+        return `
+        <article class="api-card">
+          <div class="api-top">
+            <span class="method ${endpoint.method}">${endpoint.method}</span>
+            <span class="group-label">${endpoint.group}</span>
+          </div>
+          <h3>${escapeHtml(endpoint.title)}</h3>
+          <p>${escapeHtml(endpoint.description)}</p>
+          <a class="path" href="${endpoint.path}" target="_blank" rel="noopener">${endpoint.path}</a>
+          <div class="card-actions">
+            <button class="mini" onclick="showRequestDemo(${index})">Request demo</button>
+            <button class="mini" onclick="showResponseDemo(${index})">Response demo</button>
+          </div>
+        </article>
+      `;
+      }
+
+      function renderEndpoints() {
+        const root = document.getElementById("endpointRoot");
+        const q = document
+          .getElementById("searchInput")
+          .value.trim()
+          .toLowerCase();
+        const selectedGroup = document.getElementById("groupFilter").value;
+        const selectedMethod = document.getElementById("methodFilter").value;
+
+        const filtered = endpoints
+          .map((endpoint, index) => ({ endpoint, index }))
+          .filter(({ endpoint }) => {
+            const haystack = [
+              endpoint.group,
+              endpoint.method,
+              endpoint.title,
+              endpoint.path,
+              endpoint.description,
+            ]
+              .join(" ")
+              .toLowerCase();
+            return (
+              (!q || haystack.includes(q)) &&
+              (!selectedGroup || endpoint.group === selectedGroup) &&
+              (!selectedMethod || endpoint.method === selectedMethod)
+            );
+          });
+
+        const grouped = {};
+        filtered.forEach(({ endpoint, index }) => {
+          if (!grouped[endpoint.group]) grouped[endpoint.group] = [];
+          grouped[endpoint.group].push({ endpoint, index });
+        });
+
+        root.innerHTML =
+          Object.entries(grouped)
+            .map(
+              ([group, items]) => `
+        <section id="${sectionId(group)}">
+          <h2>${escapeHtml(group)} <span class="count-pill">${items.length} endpoints</span></h2>
+          <div class="api-grid">${items.map(({ endpoint, index }) => endpointCard(endpoint, index)).join("")}</div>
+        </section>
+      `,
+            )
+            .join("") ||
+          '<p class="modal-meta">No endpoints matched your search.</p>';
+      }
+
+      function showRequestDemo(index) {
+        const endpoint = endpoints[index];
+        const modal = document.getElementById("demoModal");
+        document.getElementById("modalTitle").innerText =
+          `${endpoint.method} ${endpoint.title}`;
+        document.getElementById("modalPath").innerText = endpoint.path;
+
+        const staticUrl = `https://your-username.github.io/ecommerce-demo-json-api/${endpoint.path.replace("./", "")}`;
+        const params = endpoint.params
+          ? pretty(endpoint.params)
+          : "No params required.";
+        const payload = endpoint.payload
+          ? pretty(endpoint.payload)
+          : "No request body required.";
+
+        const curlMethod =
+          endpoint.method === "GET" ? "" : ` -X ${endpoint.method}`;
+        const curlBody = endpoint.payload
+          ? ` \\\n  -H "Content-Type: application/json" \\\n  -d '${JSON.stringify(endpoint.payload)}'`
+          : "";
+        const curl = `curl${curlMethod} "${staticUrl}"${curlBody}`;
+
+        document.getElementById("modalBody").innerHTML = `
+        <p class="modal-meta">${escapeHtml(endpoint.description)}</p>
+        <h3>Static URL</h3>
+        <pre>${escapeHtml(staticUrl)}</pre>
+        <h3>Params / query example</h3>
+        <pre>${escapeHtml(params)}</pre>
+        <h3>Request body example</h3>
+        <pre>${escapeHtml(payload)}</pre>
+        <h3>cURL demo</h3>
+        <pre>${escapeHtml(curl)}</pre>
+      `;
+        modal.showModal();
+      }
+
+      async function showResponseDemo(index) {
+        const endpoint = endpoints[index];
+        const modal = document.getElementById("demoModal");
+        document.getElementById("modalTitle").innerText =
+          `${endpoint.method} ${endpoint.title}`;
+        document.getElementById("modalPath").innerText = endpoint.path;
+        document.getElementById("modalBody").innerHTML =
+          '<p class="modal-meta">Loading JSON response...</p>';
+        modal.showModal();
+
+        try {
+          const response = await fetch(endpoint.path);
+          const data = await response.json();
+          document.getElementById("modalBody").innerHTML = `
+          <p class="modal-meta">${escapeHtml(endpoint.description)}</p>
+          <h3>Response demo</h3>
+          <pre>${escapeHtml(JSON.stringify(data, null, 2))}</pre>
+        `;
+        } catch (error) {
+          document.getElementById("modalBody").innerHTML = `
+          <p class="modal-meta">Could not fetch the JSON file. Make sure this page and the JSON files are in the correct GitHub Pages folder.</p>
+          <pre>${escapeHtml(String(error))}</pre>
+        `;
+        }
+      }
+
+      renderEndpoints();
+    </script>
+  </body>
+</html>

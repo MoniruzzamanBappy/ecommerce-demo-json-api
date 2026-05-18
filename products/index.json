@@ -1,0 +1,108 @@
+{
+  "success": true,
+  "message": "Products fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 101,
+        "category_id": 1,
+        "brand_id": 2,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "short_description": "Comfortable cotton t-shirt",
+        "price": 799,
+        "discount_price": 599,
+        "discount_percentage": 25,
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "rating": 4.5,
+        "total_reviews": 120,
+        "stock": 50,
+        "stock_status": "in_stock",
+        "is_wishlist": false
+      },
+      {
+        "id": 102,
+        "category_id": 3,
+        "brand_id": 3,
+        "name": "Women Running Shoes",
+        "slug": "women-running-shoes",
+        "short_description": "Lightweight running shoes",
+        "price": 2499,
+        "discount_price": 2199,
+        "discount_percentage": 12,
+        "thumbnail": "https://picsum.photos/400/400?random=12",
+        "rating": 4.7,
+        "total_reviews": 90,
+        "stock": 35,
+        "stock_status": "in_stock",
+        "is_wishlist": true
+      },
+      {
+        "id": 103,
+        "category_id": 2,
+        "brand_id": 4,
+        "name": "Smart Watch Pro",
+        "slug": "smart-watch-pro",
+        "short_description": "Smart watch with fitness tracking",
+        "price": 3999,
+        "discount_price": 3499,
+        "discount_percentage": 13,
+        "thumbnail": "https://picsum.photos/400/400?random=13",
+        "rating": 4.8,
+        "total_reviews": 75,
+        "stock": 25,
+        "stock_status": "in_stock",
+        "is_wishlist": false
+      },
+      {
+        "id": 104,
+        "category_id": 4,
+        "brand_id": 5,
+        "name": "Leather Wallet",
+        "slug": "leather-wallet",
+        "short_description": "Premium leather wallet",
+        "price": 1299,
+        "discount_price": 999,
+        "discount_percentage": 23,
+        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "rating": 4.4,
+        "total_reviews": 65,
+        "stock": 5,
+        "stock_status": "low_stock",
+        "is_wishlist": false
+      },
+      {
+        "id": 105,
+        "category_id": 1,
+        "brand_id": 2,
+        "name": "Women Summer Kurti",
+        "slug": "women-summer-kurti",
+        "short_description": "Comfortable printed summer kurti",
+        "price": 1499,
+        "discount_price": 1199,
+        "discount_percentage": 20,
+        "thumbnail": "https://picsum.photos/400/400?random=15",
+        "rating": 4.6,
+        "total_reviews": 45,
+        "stock": 30,
+        "stock_status": "in_stock",
+        "is_wishlist": false
+      }
+    ],
+    "filters": {
+      "search": "",
+      "category_id": null,
+      "brand_id": null,
+      "min_price": 100,
+      "max_price": 5000,
+      "rating": null,
+      "sort": "latest"
+    },
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 5,
+      "total_pages": 1
+    }
+  }
+}

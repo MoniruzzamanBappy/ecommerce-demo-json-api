@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product images uploaded successfully",
+  "data": [
+    {
+      "id": 10,
+      "product_id": 101,
+      "image_url": "https://picsum.photos/600/600?random=910",
+      "is_primary": true,
+      "sort_order": 1
+    },
+    {
+      "id": 11,
+      "product_id": 101,
+      "image_url": "https://picsum.photos/600/600?random=911",
+      "is_primary": false,
+      "sort_order": 2
+    }
+  ]
+}

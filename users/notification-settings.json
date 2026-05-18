@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Notification settings fetched successfully",
+  "data": {
+    "push_notification": true,
+    "email_notification": true,
+    "sms_notification": false,
+    "order_updates": true,
+    "promotional_offers": true,
+    "wishlist_updates": true,
+    "support_updates": true
+  }
+}

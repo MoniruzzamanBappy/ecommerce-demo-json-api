@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "message": "Category products fetched successfully",
+  "data": {
+    "category": {
+      "id": 1,
+      "name": "Fashion",
+      "slug": "fashion"
+    },
+    "items": [
+      {
+        "id": 101,
+        "category_id": 1,
+        "brand_id": 2,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "short_description": "Comfortable cotton t-shirt",
+        "price": 799,
+        "discount_price": 599,
+        "discount_percentage": 25,
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "rating": 4.5,
+        "total_reviews": 120,
+        "stock": 50,
+        "stock_status": "in_stock",
+        "is_wishlist": false
+      },
+      {
+        "id": 105,
+        "category_id": 1,
+        "brand_id": 2,
+        "name": "Women Summer Kurti",
+        "slug": "women-summer-kurti",
+        "short_description": "Comfortable printed summer kurti",
+        "price": 1499,
+        "discount_price": 1199,
+        "discount_percentage": 20,
+        "thumbnail": "https://picsum.photos/400/400?random=15",
+        "rating": 4.6,
+        "total_reviews": 45,
+        "stock": 30,
+        "stock_status": "in_stock",
+        "is_wishlist": false
+      }
+    ],
+    "filters": {
+      "sort": "latest",
+      "min_price": 100,
+      "max_price": 5000,
+      "brands": [
+        {
+          "id": 2,
+          "name": "Easy Wear"
+        }
+      ],
+      "ratings": [5, 4, 3, 2, 1]
+    },
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  }
+}

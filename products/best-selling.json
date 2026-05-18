@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "message": "Best selling products fetched successfully",
+  "data": [
+    {
+      "id": 103,
+      "name": "Smart Watch Pro",
+      "slug": "smart-watch-pro",
+      "price": 3999,
+      "discount_price": 3499,
+      "discount_percentage": 13,
+      "thumbnail": "https://picsum.photos/400/400?random=13",
+      "sold_count": 560,
+      "rating": 4.8,
+      "total_reviews": 75,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 101,
+      "name": "Men Casual T-Shirt",
+      "slug": "men-casual-t-shirt",
+      "price": 799,
+      "discount_price": 599,
+      "discount_percentage": 25,
+      "thumbnail": "https://picsum.photos/400/400?random=11",
+      "sold_count": 420,
+      "rating": 4.5,
+      "total_reviews": 120,
+      "stock_status": "in_stock"
+    }
+  ]
+}

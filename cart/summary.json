@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "message": "Cart summary fetched successfully",
+  "data": {
+    "subtotal": 2197,
+    "discount": 220,
+    "shipping_charge": 60,
+    "tax": 0,
+    "total": 2037,
+    "total_items": 3,
+    "currency": "BDT",
+    "coupon_code": "WELCOME10"
+  }
+}

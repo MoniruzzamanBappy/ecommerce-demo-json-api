@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "message": "Category created successfully",
+  "data": {
+    "id": 8,
+    "parent_id": null,
+    "name": "Beauty",
+    "slug": "beauty",
+    "description": "Beauty and personal care products",
+    "image_url": "https://picsum.photos/300/300?random=908",
+    "status": "active",
+    "sort_order": 5,
+    "created_at": "2026-05-18T12:05:00.000Z"
+  }
+}

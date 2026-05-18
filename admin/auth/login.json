@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Admin login successful",
+  "data": {
+    "admin": {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin",
+      "status": "active",
+      "avatar_url": "https://picsum.photos/200/200?random=901",
+      "last_login_at": "2026-05-18T09:00:00.000Z"
+    },
+    "access_token": "dummy_admin_access_token_123456",
+    "refresh_token": "dummy_admin_refresh_token_123456",
+    "token_type": "Bearer",
+    "expires_in": 86400
+  }
+}

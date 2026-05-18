@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "Invoice generated successfully",
+  "data": {
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "invoice_number": "INV-20260518-1001",
+    "invoice_url": "https://your-username.github.io/ecommerce-demo-json-api/invoices/invoice-1001.pdf",
+    "generated_at": "2026-05-18T10:40:00.000Z"
+  }
+}

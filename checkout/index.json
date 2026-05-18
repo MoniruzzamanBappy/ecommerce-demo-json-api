@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "message": "Checkout data fetched successfully",
+  "data": {
+    "cart": {
+      "id": 1,
+      "items": [
+        {
+          "id": 1,
+          "product_id": 101,
+          "variant_id": 1,
+          "name": "Men Casual T-Shirt",
+          "slug": "men-casual-t-shirt",
+          "thumbnail": "https://picsum.photos/400/400?random=11",
+          "size": "M",
+          "color": "Black",
+          "price": 599,
+          "quantity": 2,
+          "subtotal": 1198,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 2,
+          "product_id": 104,
+          "variant_id": null,
+          "name": "Leather Wallet",
+          "slug": "leather-wallet",
+          "thumbnail": "https://picsum.photos/400/400?random=14",
+          "size": null,
+          "color": "Brown",
+          "price": 999,
+          "quantity": 1,
+          "subtotal": 999,
+          "stock_status": "low_stock"
+        }
+      ]
+    },
+    "default_address": {
+      "id": 1,
+      "user_id": 1,
+      "name": "Rahim Uddin",
+      "phone": "+8801712345678",
+      "division": "Dhaka",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "address_line": "House 10, Road 5, Mirpur 10",
+      "postal_code": "1216",
+      "type": "home",
+      "is_default": true
+    },
+    "addresses": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "name": "Rahim Uddin",
+        "phone": "+8801712345678",
+        "division": "Dhaka",
+        "city": "Dhaka",
+        "area": "Mirpur",
+        "address_line": "House 10, Road 5, Mirpur 10",
+        "postal_code": "1216",
+        "type": "home",
+        "is_default": true
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "name": "Rahim Office",
+        "phone": "+8801712345678",
+        "division": "Dhaka",
+        "city": "Dhaka",
+        "area": "Gulshan",
+        "address_line": "Gulshan Avenue, Dhaka",
+        "postal_code": "1212",
+        "type": "office",
+        "is_default": false
+      }
+    ],
+    "shipping_methods": [
+      {
+        "id": 1,
+        "name": "Standard Delivery",
+        "code": "standard",
+        "charge": 60,
+        "estimated_days": "2-4 days",
+        "description": "Regular delivery inside Dhaka",
+        "is_available": true
+      },
+      {
+        "id": 2,
+        "name": "Express Delivery",
+        "code": "express",
+        "charge": 120,
+        "estimated_days": "1-2 days",
+        "description": "Fast delivery inside selected areas",
+        "is_available": true
+      }
+    ],
+    "payment_methods": [
+      {
+        "id": 1,
+        "code": "cod",
+        "name": "Cash on Delivery",
+        "description": "Pay with cash after receiving your order",
+        "is_online": false,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "code": "sslcommerz",
+        "name": "SSLCommerz",
+        "description": "Pay using card, mobile banking, or internet banking",
+        "is_online": true,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "code": "bkash",
+        "name": "bKash",
+        "description": "Pay securely using bKash",
+        "is_online": true,
+        "is_active": true
+      }
+    ],
+    "coupon": {
+      "code": "WELCOME10",
+      "type": "percentage",
+      "value": 10,
+      "discount_amount": 220
+    },
+    "summary": {
+      "subtotal": 2197,
+      "discount": 220,
+      "shipping_charge": 60,
+      "tax": 0,
+      "total": 2037,
+      "total_items": 3,
+      "currency": "BDT"
+    }
+  }
+}

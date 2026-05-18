@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Product updated successfully",
+  "data": {
+    "id": 101,
+    "category_id": 1,
+    "brand_id": 2,
+    "name": "Men Premium Casual T-Shirt",
+    "slug": "men-premium-casual-t-shirt",
+    "sku": "TSHIRT-001",
+    "price": 899,
+    "discount_price": 699,
+    "stock": 60,
+    "stock_status": "in_stock",
+    "status": "active",
+    "is_featured": true,
+    "updated_at": "2026-05-18T11:45:00.000Z"
+  }
+}

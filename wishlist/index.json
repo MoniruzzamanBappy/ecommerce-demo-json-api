@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "message": "Wishlist fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "product_id": 102,
+        "name": "Women Running Shoes",
+        "slug": "women-running-shoes",
+        "price": 2499,
+        "discount_price": 2199,
+        "discount_percentage": 12,
+        "thumbnail": "https://picsum.photos/400/400?random=12",
+        "rating": 4.7,
+        "total_reviews": 90,
+        "stock_status": "in_stock",
+        "available_stock": 35,
+        "added_at": "2026-05-18T09:20:00.000Z"
+      },
+      {
+        "id": 2,
+        "product_id": 103,
+        "name": "Smart Watch Pro",
+        "slug": "smart-watch-pro",
+        "price": 3999,
+        "discount_price": 3499,
+        "discount_percentage": 13,
+        "thumbnail": "https://picsum.photos/400/400?random=13",
+        "rating": 4.8,
+        "total_reviews": 75,
+        "stock_status": "in_stock",
+        "available_stock": 25,
+        "added_at": "2026-05-18T09:25:00.000Z"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  }
+}

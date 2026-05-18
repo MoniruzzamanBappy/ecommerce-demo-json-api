@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "message": "Support tickets fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "ticket_number": "TKT-1001",
+        "subject": "Order issue",
+        "status": "open",
+        "priority": "medium",
+        "order_id": 1001,
+        "last_message": "I received the wrong product.",
+        "created_at": "2026-05-18T09:30:00.000Z",
+        "updated_at": "2026-05-18T09:30:00.000Z"
+      },
+      {
+        "id": 2,
+        "ticket_number": "TKT-1002",
+        "subject": "Payment issue",
+        "status": "in_progress",
+        "priority": "high",
+        "order_id": 1002,
+        "last_message": "Payment was deducted but order is not confirmed.",
+        "created_at": "2026-05-17T12:00:00.000Z",
+        "updated_at": "2026-05-17T12:30:00.000Z"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  }
+}

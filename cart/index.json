@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "message": "Cart fetched successfully",
+  "data": {
+    "id": 1,
+    "user_id": 1,
+    "items": [
+      {
+        "id": 1,
+        "product_id": 101,
+        "variant_id": 1,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "size": "M",
+        "color": "Black",
+        "price": 599,
+        "regular_price": 799,
+        "quantity": 2,
+        "subtotal": 1198,
+        "stock_status": "in_stock",
+        "available_stock": 20
+      },
+      {
+        "id": 2,
+        "product_id": 104,
+        "variant_id": null,
+        "name": "Leather Wallet",
+        "slug": "leather-wallet",
+        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "size": null,
+        "color": "Brown",
+        "price": 999,
+        "regular_price": 1299,
+        "quantity": 1,
+        "subtotal": 999,
+        "stock_status": "low_stock",
+        "available_stock": 5
+      }
+    ],
+    "coupon": {
+      "code": "WELCOME10",
+      "type": "percentage",
+      "value": 10,
+      "discount_amount": 220
+    },
+    "summary": {
+      "subtotal": 2197,
+      "discount": 220,
+      "shipping_charge": 60,
+      "tax": 0,
+      "total": 2037,
+      "total_items": 3
+    },
+    "updated_at": "2026-05-18T10:00:00.000Z"
+  }
+}

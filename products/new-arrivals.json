@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "message": "New arrival products fetched successfully",
+  "data": [
+    {
+      "id": 103,
+      "name": "Smart Watch Pro",
+      "slug": "smart-watch-pro",
+      "price": 3999,
+      "discount_price": 3499,
+      "discount_percentage": 13,
+      "thumbnail": "https://picsum.photos/400/400?random=13",
+      "rating": 4.8,
+      "total_reviews": 75,
+      "stock_status": "in_stock",
+      "created_at": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "id": 105,
+      "name": "Women Summer Kurti",
+      "slug": "women-summer-kurti",
+      "price": 1499,
+      "discount_price": 1199,
+      "discount_percentage": 20,
+      "thumbnail": "https://picsum.photos/400/400?random=15",
+      "rating": 4.6,
+      "total_reviews": 45,
+      "stock_status": "in_stock",
+      "created_at": "2026-05-17T07:00:00.000Z"
+    }
+  ]
+}

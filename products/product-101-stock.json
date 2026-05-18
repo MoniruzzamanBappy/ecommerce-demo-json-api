@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "message": "Stock checked successfully",
+  "data": {
+    "product_id": 101,
+    "product_name": "Men Casual T-Shirt",
+    "variant_id": 1,
+    "variant_name": "M",
+    "requested_quantity": 2,
+    "available_stock": 20,
+    "stock_status": "in_stock",
+    "is_available": true,
+    "max_order_quantity": 5
+  }
+}

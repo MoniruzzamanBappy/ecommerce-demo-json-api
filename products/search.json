@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "message": "Search results fetched successfully",
+  "data": {
+    "query": "shirt",
+    "items": [
+      {
+        "id": 101,
+        "category_id": 1,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "price": 799,
+        "discount_price": 599,
+        "discount_percentage": 25,
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "rating": 4.5,
+        "total_reviews": 120,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 106,
+        "category_id": 1,
+        "name": "Men Formal Shirt",
+        "slug": "men-formal-shirt",
+        "price": 1599,
+        "discount_price": 1299,
+        "discount_percentage": 19,
+        "thumbnail": "https://picsum.photos/400/400?random=16",
+        "rating": 4.3,
+        "total_reviews": 38,
+        "stock_status": "in_stock"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 2,
+      "total_pages": 1
+    }
+  }
+}

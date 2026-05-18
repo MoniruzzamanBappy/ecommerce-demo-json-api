@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Payment status updated successfully",
+  "data": {
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "previous_payment_status": "unpaid",
+    "payment_status": "paid",
+    "transaction_id": "TXN-20260518-501",
+    "note": "Payment received manually",
+    "updated_at": "2026-05-18T12:25:00.000Z"
+  }
+}

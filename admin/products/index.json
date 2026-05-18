@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "message": "Products fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 101,
+        "name": "Men Casual T-Shirt",
+        "slug": "men-casual-t-shirt",
+        "sku": "TSHIRT-001",
+        "category_id": 1,
+        "category_name": "Fashion",
+        "brand_id": 2,
+        "brand_name": "Easy Wear",
+        "price": 799,
+        "discount_price": 599,
+        "stock": 50,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "created_at": "2026-05-18T08:30:00.000Z"
+      },
+      {
+        "id": 102,
+        "name": "Women Running Shoes",
+        "slug": "women-running-shoes",
+        "sku": "SHOE-001",
+        "category_id": 3,
+        "category_name": "Shoes",
+        "brand_id": 3,
+        "brand_name": "Run Max",
+        "price": 2499,
+        "discount_price": 2199,
+        "stock": 35,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "thumbnail": "https://picsum.photos/400/400?random=12",
+        "created_at": "2026-05-18T08:40:00.000Z"
+      },
+      {
+        "id": 104,
+        "name": "Leather Wallet",
+        "slug": "leather-wallet",
+        "sku": "WALLET-001",
+        "category_id": 4,
+        "category_name": "Accessories",
+        "brand_id": 5,
+        "brand_name": "Classic Leather",
+        "price": 1299,
+        "discount_price": 999,
+        "stock": 5,
+        "stock_status": "low_stock",
+        "status": "active",
+        "is_featured": false,
+        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "created_at": "2026-05-18T08:50:00.000Z"
+      }
+    ],
+    "filters": {
+      "search": "",
+      "category_id": null,
+      "status": "active",
+      "stock_status": null
+    },
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 3,
+      "total_pages": 1
+    }
+  }
+}

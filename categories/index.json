@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "message": "Categories fetched successfully",
+  "data": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "name": "Fashion",
+      "slug": "fashion",
+      "description": "Latest fashion products",
+      "image_url": "https://picsum.photos/300/300?random=3",
+      "status": "active",
+      "children": [
+        {
+          "id": 5,
+          "parent_id": 1,
+          "name": "Men",
+          "slug": "men",
+          "image_url": "https://picsum.photos/300/300?random=31",
+          "status": "active"
+        },
+        {
+          "id": 6,
+          "parent_id": 1,
+          "name": "Women",
+          "slug": "women",
+          "image_url": "https://picsum.photos/300/300?random=32",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_id": null,
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Mobile, gadgets, and electronics",
+      "image_url": "https://picsum.photos/300/300?random=4",
+      "status": "active",
+      "children": [
+        {
+          "id": 7,
+          "parent_id": 2,
+          "name": "Smart Watches",
+          "slug": "smart-watches",
+          "image_url": "https://picsum.photos/300/300?random=33",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "parent_id": null,
+      "name": "Shoes",
+      "slug": "shoes",
+      "description": "Comfortable shoes for everyone",
+      "image_url": "https://picsum.photos/300/300?random=5",
+      "status": "active",
+      "children": []
+    },
+    {
+      "id": 4,
+      "parent_id": null,
+      "name": "Accessories",
+      "slug": "accessories",
+      "description": "Daily accessories and lifestyle items",
+      "image_url": "https://picsum.photos/300/300?random=6",
+      "status": "active",
+      "children": []
+    }
+  ]
+}

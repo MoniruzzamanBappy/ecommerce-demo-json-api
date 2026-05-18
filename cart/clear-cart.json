@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "message": "Cart cleared successfully",
+  "data": {
+    "cart_id": 1,
+    "items": [],
+    "summary": {
+      "subtotal": 0,
+      "discount": 0,
+      "shipping_charge": 0,
+      "tax": 0,
+      "total": 0,
+      "total_items": 0
+    }
+  }
+}

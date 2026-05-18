@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "message": "Categories fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "parent_id": null,
+        "name": "Fashion",
+        "slug": "fashion",
+        "description": "Latest fashion products",
+        "image_url": "https://picsum.photos/300/300?random=3",
+        "status": "active",
+        "sort_order": 1,
+        "products_count": 25
+      },
+      {
+        "id": 2,
+        "parent_id": null,
+        "name": "Electronics",
+        "slug": "electronics",
+        "description": "Mobile, gadgets, and electronics",
+        "image_url": "https://picsum.photos/300/300?random=4",
+        "status": "active",
+        "sort_order": 2,
+        "products_count": 40
+      },
+      {
+        "id": 3,
+        "parent_id": null,
+        "name": "Shoes",
+        "slug": "shoes",
+        "description": "Comfortable shoes for everyone",
+        "image_url": "https://picsum.photos/300/300?random=5",
+        "status": "active",
+        "sort_order": 3,
+        "products_count": 18
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total_items": 3,
+      "total_pages": 1
+    }
+  }
+}

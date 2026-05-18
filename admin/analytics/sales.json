@@ -1,0 +1,60 @@
+{
+  "success": true,
+  "message": "Sales analytics fetched successfully",
+  "data": {
+    "filter": {
+      "from": "2026-05-01",
+      "to": "2026-05-18",
+      "group_by": "day"
+    },
+    "total_sales": 250000,
+    "total_orders": 350,
+    "average_order_value": 714.28,
+    "total_discount": 18500,
+    "total_shipping_charge": 12000,
+    "chart": [
+      {
+        "date": "2026-05-14",
+        "sales": 12000,
+        "orders": 14
+      },
+      {
+        "date": "2026-05-15",
+        "sales": 18000,
+        "orders": 22
+      },
+      {
+        "date": "2026-05-16",
+        "sales": 10000,
+        "orders": 12
+      },
+      {
+        "date": "2026-05-17",
+        "sales": 22000,
+        "orders": 28
+      },
+      {
+        "date": "2026-05-18",
+        "sales": 15000,
+        "orders": 20
+      }
+    ],
+    "payment_breakdown": [
+      {
+        "payment_method": "cod",
+        "orders": 180,
+        "amount": 120000
+      },
+      {
+        "payment_method": "bkash",
+        "orders": 100,
+        "amount": 75000
+      },
+      {
+        "payment_method": "sslcommerz",
+        "orders": 70,
+        "amount": 55000
+      }
+    ]
+  }
+}

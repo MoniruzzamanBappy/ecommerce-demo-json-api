@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product moved to cart successfully",
+  "data": {
+    "cart_item": {
+      "id": 3,
+      "product_id": 102,
+      "variant_id": 4,
+      "name": "Women Running Shoes",
+      "thumbnail": "https://picsum.photos/400/400?random=12",
+      "variant_name": "38",
+      "price": 2199,
+      "quantity": 1,
+      "subtotal": 2199,
+      "stock_status": "in_stock"
+    },
+    "removed_from_wishlist": true,
+    "wishlist_count": 1,
+    "cart_count": 3,
+    "summary": {
+      "subtotal": 4396,
+      "discount": 440,
+      "shipping_charge": 60,
+      "tax": 0,
+      "total": 4016,
+      "total_items": 4
+    }
+  }
+}

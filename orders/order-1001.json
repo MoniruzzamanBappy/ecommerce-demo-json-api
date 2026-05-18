@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "message": "Order details fetched successfully",
+  "data": {
+    "id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "user_id": 1,
+    "status": "pending",
+    "payment_status": "unpaid",
+    "payment_method": "cod",
+    "subtotal": 2197,
+    "discount": 220,
+    "shipping_charge": 60,
+    "tax": 0,
+    "total": 2037,
+    "currency": "BDT",
+    "note": "Please call before delivery",
+    "address": {
+      "name": "Rahim Uddin",
+      "phone": "+8801712345678",
+      "division": "Dhaka",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "address_line": "House 10, Road 5, Mirpur 10",
+      "postal_code": "1216"
+    },
+    "items": [
+      {
+        "id": 1,
+        "product_id": 101,
+        "variant_id": 1,
+        "name": "Men Casual T-Shirt",
+        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "size": "M",
+        "color": "Black",
+        "quantity": 2,
+        "price": 599,
+        "subtotal": 1198
+      },
+      {
+        "id": 2,
+        "product_id": 104,
+        "variant_id": null,
+        "name": "Leather Wallet",
+        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "size": null,
+        "color": "Brown",
+        "quantity": 1,
+        "price": 999,
+        "subtotal": 999
+      }
+    ],
+    "created_at": "2026-05-18T09:30:00.000Z",
+    "updated_at": "2026-05-18T09:30:00.000Z"
+  }
+}

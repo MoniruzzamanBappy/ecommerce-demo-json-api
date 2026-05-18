@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "message": "Order status updated successfully",
+  "data": {
+    "order_id": 1001,
+    "order_number": "ORD-20260518-1001",
+    "previous_status": "pending",
+    "status": "processing",
+    "note": "Order is now processing",
+    "updated_at": "2026-05-18T12:20:00.000Z"
+  }
+}

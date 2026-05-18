@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "message": "Product image deleted successfully",
+  "data": {
+    "product_id": 101,
+    "deleted_image_id": 10,
+    "deleted_at": "2026-05-18T11:55:00.000Z"
+  }
+}
