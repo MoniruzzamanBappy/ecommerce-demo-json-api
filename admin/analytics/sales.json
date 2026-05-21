@@ -12,7 +12,78 @@
     "average_order_value": 714.28,
     "total_discount": 18500,
     "total_shipping_charge": 12000,
+    "total_tax": 0,
+    "net_sales": 231500,
+    "cancelled_orders": 28,
+    "refunded_orders": 12,
+    "delivered_orders": 260,
+    "pending_orders": 50,
     "chart": [
+      {
+        "date": "2026-05-01",
+        "sales": 9000,
+        "orders": 11
+      },
+      {
+        "date": "2026-05-02",
+        "sales": 11500,
+        "orders": 15
+      },
+      {
+        "date": "2026-05-03",
+        "sales": 8700,
+        "orders": 10
+      },
+      {
+        "date": "2026-05-04",
+        "sales": 13200,
+        "orders": 17
+      },
+      {
+        "date": "2026-05-05",
+        "sales": 15800,
+        "orders": 21
+      },
+      {
+        "date": "2026-05-06",
+        "sales": 12400,
+        "orders": 16
+      },
+      {
+        "date": "2026-05-07",
+        "sales": 14200,
+        "orders": 19
+      },
+      {
+        "date": "2026-05-08",
+        "sales": 9800,
+        "orders": 13
+      },
+      {
+        "date": "2026-05-09",
+        "sales": 16800,
+        "orders": 23
+      },
+      {
+        "date": "2026-05-10",
+        "sales": 11000,
+        "orders": 15
+      },
+      {
+        "date": "2026-05-11",
+        "sales": 13500,
+        "orders": 18
+      },
+      {
+        "date": "2026-05-12",
+        "sales": 14700,
+        "orders": 20
+      },
+      {
+        "date": "2026-05-13",
+        "sales": 16000,
+        "orders": 22
+      },
       {
         "date": "2026-05-14",
         "sales": 12000,
@@ -54,6 +125,63 @@
         "payment_method": "sslcommerz",
         "orders": 70,
         "amount": 55000
+      },
+      {
+        "payment_method": "nagad",
+        "orders": 42,
+        "amount": 31500
+      },
+      {
+        "payment_method": "rocket",
+        "orders": 28,
+        "amount": 20500
+      },
+      {
+        "payment_method": "card",
+        "orders": 35,
+        "amount": 40200
+      }
+    ],
+    "order_status_breakdown": [
+      {
+        "status": "pending",
+        "orders": 50,
+        "amount": 35600
+      },
+      {
+        "status": "confirmed",
+        "orders": 42,
+        "amount": 31200
+      },
+      {
+        "status": "processing",
+        "orders": 36,
+        "amount": 27600
+      },
+      {
+        "status": "shipped",
+        "orders": 32,
+        "amount": 24100
+      },
+      {
+        "status": "delivered",
+        "orders": 260,
+        "amount": 185500
+      },
+      {
+        "status": "cancelled",
+        "orders": 28,
+        "amount": 18400
+      },
+      {
+        "status": "returned",
+        "orders": 10,
+        "amount": 7500
+      },
+      {
+        "status": "refunded",
+        "orders": 12,
+        "amount": 8900
       }
     ]
   }

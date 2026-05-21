@@ -4,7 +4,7 @@
   "data": {
     "order_id": 1001,
     "order_number": "ORD-20260518-1001",
-    "current_status": "processing",
+    "current_status": "in_transit",
     "tracking_number": "TRK123456789",
     "courier_name": "Pathao Courier",
     "tracking_url": "https://courier.example.com/track/TRK123456789",
@@ -32,9 +32,30 @@
         "is_completed": true
       },
       {
+        "status": "packed",
+        "title": "Order Packed",
+        "description": "Your items have been packed for courier handover",
+        "date": "2026-05-18T13:30:00.000Z",
+        "is_completed": true
+      },
+      {
         "status": "shipped",
         "title": "Order Shipped",
-        "description": "Your order will be shipped soon",
+        "description": "Your order has been handed over to courier",
+        "date": "2026-05-19T09:15:00.000Z",
+        "is_completed": true
+      },
+      {
+        "status": "in_transit",
+        "title": "In Transit",
+        "description": "Your parcel is moving through the courier network",
+        "date": "2026-05-20T08:40:00.000Z",
+        "is_completed": true
+      },
+      {
+        "status": "out_for_delivery",
+        "title": "Out for Delivery",
+        "description": "Courier agent will contact you before delivery",
         "date": null,
         "is_completed": false
       },

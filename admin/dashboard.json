@@ -10,13 +10,36 @@
       "pending_orders": 25,
       "completed_orders": 280,
       "cancelled_orders": 45,
-      "low_stock_products": 12
+      "low_stock_products": 12,
+      "processing_orders": 35,
+      "shipped_orders": 42,
+      "returned_orders": 10,
+      "refunded_orders": 12,
+      "active_products": 460,
+      "inactive_products": 25,
+      "draft_products": 15,
+      "out_of_stock_products": 8,
+      "total_categories": 30,
+      "total_brands": 45,
+      "total_reviews": 2450,
+      "average_rating": 4.5,
+      "total_coupons": 18,
+      "active_coupons": 11,
+      "open_support_tickets": 14,
+      "resolved_support_tickets": 86
     },
     "today": {
       "sales": 15000,
       "orders": 20,
       "new_customers": 8,
-      "pending_orders": 5
+      "pending_orders": 5,
+      "completed_orders": 12,
+      "cancelled_orders": 2,
+      "average_order_value": 750,
+      "total_discount": 1250,
+      "shipping_collected": 720,
+      "new_reviews": 6,
+      "new_support_tickets": 3
     },
     "recent_orders": [
       {
@@ -38,9 +61,154 @@
         "status": "delivered",
         "payment_status": "paid",
         "created_at": "2026-05-17T11:20:00.000Z"
+      },
+      {
+        "id": 1003,
+        "order_number": "ORD-20260518-1003",
+        "customer_name": "Tanvir Hasan",
+        "customer_phone": "+8801912345678",
+        "total": 5186,
+        "status": "processing",
+        "payment_status": "paid",
+        "created_at": "2026-05-18T12:10:00.000Z"
+      },
+      {
+        "id": 1004,
+        "order_number": "ORD-20260517-1004",
+        "customer_name": "Ayesha Akter",
+        "customer_phone": "+8801612345678",
+        "total": 3499,
+        "status": "shipped",
+        "payment_status": "paid",
+        "created_at": "2026-05-17T15:35:00.000Z"
+      },
+      {
+        "id": 1005,
+        "order_number": "ORD-20260517-1005",
+        "customer_name": "Sabbir Ahmed",
+        "customer_phone": "+8801512345678",
+        "total": 1299,
+        "status": "cancelled",
+        "payment_status": "unpaid",
+        "created_at": "2026-05-17T18:45:00.000Z"
+      },
+      {
+        "id": 1006,
+        "order_number": "ORD-20260516-1006",
+        "customer_name": "Mim Chowdhury",
+        "customer_phone": "+8801312345678",
+        "total": 7695,
+        "status": "delivered",
+        "payment_status": "paid",
+        "created_at": "2026-05-16T10:00:00.000Z"
+      },
+      {
+        "id": 1007,
+        "order_number": "ORD-20260516-1007",
+        "customer_name": "Farhan Islam",
+        "customer_phone": "+8801412345678",
+        "total": 1799,
+        "status": "returned",
+        "payment_status": "refunded",
+        "created_at": "2026-05-16T18:40:00.000Z"
+      },
+      {
+        "id": 1008,
+        "order_number": "ORD-20260515-1008",
+        "customer_name": "Jannatul Ferdous",
+        "customer_phone": "+8801811122233",
+        "total": 4297,
+        "status": "delivered",
+        "payment_status": "paid",
+        "created_at": "2026-05-15T09:15:00.000Z"
+      },
+      {
+        "id": 1009,
+        "order_number": "ORD-20260515-1009",
+        "customer_name": "Imran Hossain",
+        "customer_phone": "+8801711122233",
+        "total": 2499,
+        "status": "refunded",
+        "payment_status": "refunded",
+        "created_at": "2026-05-15T20:05:00.000Z"
+      },
+      {
+        "id": 1010,
+        "order_number": "ORD-20260514-1010",
+        "customer_name": "Samia Rahman",
+        "customer_phone": "+8801911122233",
+        "total": 3197,
+        "status": "confirmed",
+        "payment_status": "pending",
+        "created_at": "2026-05-14T13:55:00.000Z"
       }
     ],
     "sales_chart": [
+      {
+        "date": "2026-05-01",
+        "sales": 9000,
+        "orders": 11
+      },
+      {
+        "date": "2026-05-02",
+        "sales": 11500,
+        "orders": 15
+      },
+      {
+        "date": "2026-05-03",
+        "sales": 8700,
+        "orders": 10
+      },
+      {
+        "date": "2026-05-04",
+        "sales": 13200,
+        "orders": 17
+      },
+      {
+        "date": "2026-05-05",
+        "sales": 15800,
+        "orders": 21
+      },
+      {
+        "date": "2026-05-06",
+        "sales": 12400,
+        "orders": 16
+      },
+      {
+        "date": "2026-05-07",
+        "sales": 14200,
+        "orders": 19
+      },
+      {
+        "date": "2026-05-08",
+        "sales": 9800,
+        "orders": 13
+      },
+      {
+        "date": "2026-05-09",
+        "sales": 16800,
+        "orders": 23
+      },
+      {
+        "date": "2026-05-10",
+        "sales": 11000,
+        "orders": 15
+      },
+      {
+        "date": "2026-05-11",
+        "sales": 13500,
+        "orders": 18
+      },
+      {
+        "date": "2026-05-12",
+        "sales": 14700,
+        "orders": 20
+      },
+      {
+        "date": "2026-05-13",
+        "sales": 16000,
+        "orders": 22
+      },
       {
         "date": "2026-05-14",
         "sales": 12000,
@@ -65,6 +233,196 @@
         "date": "2026-05-18",
         "sales": 15000,
         "orders": 20
+      }
+    ],
+    "top_selling_products": [
+      {
+        "product_id": 101,
+        "name": "Men Casual T-Shirt",
+        "sku": "TSHIRT-001",
+        "sold_quantity": 250,
+        "revenue": 149750,
+        "thumbnail": "https://picsum.photos/400/400?random=11"
+      },
+      {
+        "product_id": 103,
+        "name": "Smart Watch Pro",
+        "sku": "WATCH-001",
+        "sold_quantity": 120,
+        "revenue": 419880,
+        "thumbnail": "https://picsum.photos/400/400?random=13"
+      },
+      {
+        "product_id": 102,
+        "name": "Women Running Shoes",
+        "sku": "SHOE-001",
+        "sold_quantity": 105,
+        "revenue": 230895,
+        "thumbnail": "https://picsum.photos/400/400?random=12"
+      },
+      {
+        "product_id": 108,
+        "name": "Wireless Earbuds",
+        "sku": "EARBUD-001",
+        "sold_quantity": 98,
+        "revenue": 186102,
+        "thumbnail": "https://picsum.photos/400/400?random=108"
+      },
+      {
+        "product_id": 107,
+        "name": "Cotton Panjabi",
+        "sku": "PANJABI-001",
+        "sold_quantity": 92,
+        "revenue": 137908,
+        "thumbnail": "https://picsum.photos/400/400?random=107"
+      }
+    ],
+    "low_stock_products": [
+      {
+        "product_id": 104,
+        "name": "Leather Wallet",
+        "sku": "WALLET-001",
+        "stock": 5,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=14"
+      },
+      {
+        "product_id": 108,
+        "name": "Wireless Earbuds",
+        "sku": "EARBUD-001",
+        "stock": 3,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=108"
+      },
+      {
+        "product_id": 126,
+        "name": "Classic Wrist Watch",
+        "sku": "WATCH-CLASSIC-001",
+        "stock": 5,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=126"
+      },
+      {
+        "product_id": 109,
+        "name": "Bluetooth Speaker",
+        "sku": "SPEAKER-001",
+        "stock": 4,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=109"
+      },
+      {
+        "product_id": 115,
+        "name": "Women Long Dress",
+        "sku": "DRESS-001",
+        "stock": 6,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=115"
+      }
+    ],
+    "payment_summary": [
+      {
+        "payment_method": "cod",
+        "orders": 180,
+        "amount": 120000
+      },
+      {
+        "payment_method": "bkash",
+        "orders": 100,
+        "amount": 75000
+      },
+      {
+        "payment_method": "sslcommerz",
+        "orders": 70,
+        "amount": 55000
+      },
+      {
+        "payment_method": "nagad",
+        "orders": 42,
+        "amount": 31500
+      },
+      {
+        "payment_method": "rocket",
+        "orders": 28,
+        "amount": 20500
+      },
+      {
+        "payment_method": "card",
+        "orders": 35,
+        "amount": 40200
+      }
+    ],
+    "customer_chart": [
+      {
+        "date": "2026-05-01",
+        "new_customers": 4
+      },
+      {
+        "date": "2026-05-02",
+        "new_customers": 7
+      },
+      {
+        "date": "2026-05-03",
+        "new_customers": 5
+      },
+      {
+        "date": "2026-05-04",
+        "new_customers": 9
+      },
+      {
+        "date": "2026-05-05",
+        "new_customers": 11
+      },
+      {
+        "date": "2026-05-06",
+        "new_customers": 8
+      },
+      {
+        "date": "2026-05-07",
+        "new_customers": 10
+      },
+      {
+        "date": "2026-05-08",
+        "new_customers": 6
+      },
+      {
+        "date": "2026-05-09",
+        "new_customers": 13
+      },
+      {
+        "date": "2026-05-10",
+        "new_customers": 7
+      },
+      {
+        "date": "2026-05-11",
+        "new_customers": 9
+      },
+      {
+        "date": "2026-05-12",
+        "new_customers": 10
+      },
+      {
+        "date": "2026-05-13",
+        "new_customers": 11
+      },
+      {
+        "date": "2026-05-14",
+        "new_customers": 6
+      },
+      {
+        "date": "2026-05-15",
+        "new_customers": 12
+      },
+      {
+        "date": "2026-05-16",
+        "new_customers": 9
+      },
+      {
+        "date": "2026-05-17",
+        "new_customers": 15
+      },
+      {
+        "date": "2026-05-18",
+        "new_customers": 8
       }
     ]
   }

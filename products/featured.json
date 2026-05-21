@@ -25,6 +25,126 @@
       "rating": 4.7,
       "total_reviews": 90,
       "stock_status": "in_stock"
+    },
+    {
+      "id": 103,
+      "name": "Smart Watch Pro",
+      "slug": "smart-watch-pro",
+      "price": 3999,
+      "discount_price": 3499,
+      "discount_percentage": 13,
+      "thumbnail": "https://picsum.photos/400/400?random=13",
+      "rating": 4.8,
+      "total_reviews": 75,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 104,
+      "name": "Leather Wallet",
+      "slug": "leather-wallet",
+      "price": 1299,
+      "discount_price": 999,
+      "discount_percentage": 23,
+      "thumbnail": "https://picsum.photos/400/400?random=14",
+      "rating": 4.4,
+      "total_reviews": 65,
+      "stock_status": "low_stock"
+    },
+    {
+      "id": 105,
+      "name": "Women Summer Kurti",
+      "slug": "women-summer-kurti",
+      "price": 1499,
+      "discount_price": 1199,
+      "discount_percentage": 20,
+      "thumbnail": "https://picsum.photos/400/400?random=15",
+      "rating": 4.6,
+      "total_reviews": 45,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 106,
+      "name": "Men Formal Shirt",
+      "slug": "men-formal-shirt",
+      "price": 1599,
+      "discount_price": 1299,
+      "discount_percentage": 19,
+      "thumbnail": "https://picsum.photos/400/400?random=16",
+      "rating": 4.3,
+      "total_reviews": 38,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 107,
+      "name": "Cotton Panjabi",
+      "slug": "cotton-panjabi",
+      "price": 1899,
+      "discount_price": 1499,
+      "discount_percentage": 21,
+      "thumbnail": "https://picsum.photos/400/400?random=17",
+      "rating": 4.8,
+      "total_reviews": 95,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 108,
+      "name": "Wireless Earbuds",
+      "slug": "wireless-earbuds",
+      "price": 2299,
+      "discount_price": 1899,
+      "discount_percentage": 17,
+      "thumbnail": "https://picsum.photos/400/400?random=18",
+      "rating": 4.5,
+      "total_reviews": 110,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 109,
+      "name": "Bluetooth Speaker",
+      "slug": "bluetooth-speaker",
+      "price": 2999,
+      "discount_price": 2499,
+      "discount_percentage": 17,
+      "thumbnail": "https://picsum.photos/400/400?random=19",
+      "rating": 4.4,
+      "total_reviews": 82,
+      "stock_status": "low_stock"
+    },
+    {
+      "id": 110,
+      "name": "Denim Jacket",
+      "slug": "denim-jacket",
+      "price": 3299,
+      "discount_price": 2799,
+      "discount_percentage": 15,
+      "thumbnail": "https://picsum.photos/400/400?random=20",
+      "rating": 4.3,
+      "total_reviews": 38,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 111,
+      "name": "Laptop Stand",
+      "slug": "laptop-stand",
+      "price": 1599,
+      "discount_price": 1299,
+      "discount_percentage": 19,
+      "thumbnail": "https://picsum.photos/400/400?random=21",
+      "rating": 4.6,
+      "total_reviews": 44,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": 112,
+      "name": "Sports Water Bottle",
+      "slug": "sports-water-bottle",
+      "price": 449,
+      "discount_price": 349,
+      "discount_percentage": 22,
+      "thumbnail": "https://picsum.photos/400/400?random=22",
+      "rating": 4.2,
+      "total_reviews": 31,
+      "stock_status": "in_stock"
     }
   ]
 }

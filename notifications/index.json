@@ -29,13 +29,166 @@
         "reference_id": null,
         "is_read": true,
         "created_at": "2026-05-17T08:00:00.000Z"
+      },
+      {
+        "id": 4,
+        "title": "Order Confirmed",
+        "message": "Your order ORD-20260518-1001 has been confirmed by the seller",
+        "type": "order",
+        "reference_id": 1001,
+        "is_read": false,
+        "created_at": "2026-05-18T10:00:00.000Z"
+      },
+      {
+        "id": 5,
+        "title": "Order Processing",
+        "message": "Your order ORD-20260518-1001 is now being processed",
+        "type": "order",
+        "reference_id": 1001,
+        "is_read": false,
+        "created_at": "2026-05-18T10:15:00.000Z"
+      },
+      {
+        "id": 6,
+        "title": "Coupon Applied",
+        "message": "WELCOME10 coupon has been applied to your cart",
+        "type": "coupon",
+        "reference_id": null,
+        "is_read": true,
+        "created_at": "2026-05-18T10:20:00.000Z"
+      },
+      {
+        "id": 7,
+        "title": "Wishlist Price Drop",
+        "message": "Women Running Shoes from your wishlist is now available at a lower price",
+        "type": "wishlist",
+        "reference_id": 102,
+        "is_read": false,
+        "created_at": "2026-05-18T10:30:00.000Z"
+      },
+      {
+        "id": 8,
+        "title": "New Arrival",
+        "message": "Smart Watch Pro is now available in new colors",
+        "type": "product",
+        "reference_id": 103,
+        "is_read": true,
+        "created_at": "2026-05-18T10:45:00.000Z"
+      },
+      {
+        "id": 9,
+        "title": "Payment Successful",
+        "message": "Your payment for order ORD-20260518-1002 has been completed successfully",
+        "type": "payment",
+        "reference_id": 1002,
+        "is_read": false,
+        "created_at": "2026-05-18T11:00:00.000Z"
+      },
+      {
+        "id": 10,
+        "title": "Order Shipped",
+        "message": "Your order ORD-20260518-1002 has been shipped via Pathao Courier",
+        "type": "order",
+        "reference_id": 1002,
+        "is_read": false,
+        "created_at": "2026-05-18T11:20:00.000Z"
+      },
+      {
+        "id": 11,
+        "title": "Delivery Update",
+        "message": "Your package is on the way and expected to arrive tomorrow",
+        "type": "delivery",
+        "reference_id": 1002,
+        "is_read": false,
+        "created_at": "2026-05-18T12:10:00.000Z"
+      },
+      {
+        "id": 12,
+        "title": "Review Reminder",
+        "message": "Please review your recent purchase: Leather Wallet",
+        "type": "review",
+        "reference_id": 104,
+        "is_read": true,
+        "created_at": "2026-05-17T18:00:00.000Z"
+      },
+      {
+        "id": 13,
+        "title": "Support Ticket Updated",
+        "message": "Your support ticket TKT-1001 has a new reply",
+        "type": "support",
+        "reference_id": 1001,
+        "is_read": false,
+        "created_at": "2026-05-18T12:45:00.000Z"
+      },
+      {
+        "id": 14,
+        "title": "Refund Processed",
+        "message": "Refund for order ORD-20260517-0998 has been processed",
+        "type": "refund",
+        "reference_id": 998,
+        "is_read": true,
+        "created_at": "2026-05-17T15:30:00.000Z"
+      },
+      {
+        "id": 15,
+        "title": "Cart Reminder",
+        "message": "You have 3 items waiting in your cart",
+        "type": "cart",
+        "reference_id": 1,
+        "is_read": false,
+        "created_at": "2026-05-18T13:15:00.000Z"
+      },
+      {
+        "id": 16,
+        "title": "Weekend Offer",
+        "message": "Use WEEKEND15 to get 15% off on selected products",
+        "type": "promotion",
+        "reference_id": null,
+        "is_read": false,
+        "created_at": "2026-05-18T14:00:00.000Z"
+      },
+      {
+        "id": 17,
+        "title": "Stock Alert",
+        "message": "Leather Wallet is running low in stock",
+        "type": "product",
+        "reference_id": 104,
+        "is_read": true,
+        "created_at": "2026-05-18T14:30:00.000Z"
+      },
+      {
+        "id": 18,
+        "title": "Address Updated",
+        "message": "Your default delivery address has been updated successfully",
+        "type": "account",
+        "reference_id": 1,
+        "is_read": false,
+        "created_at": "2026-05-18T15:00:00.000Z"
+      },
+      {
+        "id": 19,
+        "title": "Login Alert",
+        "message": "A new login was detected from Dhaka, Bangladesh",
+        "type": "security",
+        "reference_id": null,
+        "is_read": true,
+        "created_at": "2026-05-18T15:20:00.000Z"
+      },
+      {
+        "id": 20,
+        "title": "Membership Reward",
+        "message": "You earned 120 reward points from your latest order",
+        "type": "reward",
+        "reference_id": 1002,
+        "is_read": false,
+        "created_at": "2026-05-18T16:00:00.000Z"
       }
     ],
-    "unread_count": 2,
+    "unread_count": 13,
     "pagination": {
       "page": 1,
       "limit": 20,
-      "total_items": 3,
+      "total_items": 20,
       "total_pages": 1
     }
   }

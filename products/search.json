@@ -29,12 +29,64 @@
         "rating": 4.3,
         "total_reviews": 38,
         "stock_status": "in_stock"
+      },
+      {
+        "id": 107,
+        "category_id": 1,
+        "name": "Cotton Panjabi",
+        "slug": "cotton-panjabi",
+        "price": 1899,
+        "discount_price": 1499,
+        "discount_percentage": 21,
+        "thumbnail": "https://picsum.photos/400/400?random=17",
+        "rating": 4.8,
+        "total_reviews": 95,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 110,
+        "category_id": 1,
+        "name": "Denim Jacket",
+        "slug": "denim-jacket",
+        "price": 3299,
+        "discount_price": 2799,
+        "discount_percentage": 15,
+        "thumbnail": "https://picsum.photos/400/400?random=20",
+        "rating": 4.3,
+        "total_reviews": 38,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 116,
+        "category_id": 1,
+        "name": "Kids Printed T-Shirt",
+        "slug": "kids-printed-t-shirt",
+        "price": 699,
+        "discount_price": 499,
+        "discount_percentage": 29,
+        "thumbnail": "https://picsum.photos/400/400?random=26",
+        "rating": 4.6,
+        "total_reviews": 33,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 121,
+        "category_id": 1,
+        "name": "Men Slim Fit Jeans",
+        "slug": "men-slim-fit-jeans",
+        "price": 2199,
+        "discount_price": 1799,
+        "discount_percentage": 18,
+        "thumbnail": "https://picsum.photos/400/400?random=31",
+        "rating": 4.4,
+        "total_reviews": 87,
+        "stock_status": "in_stock"
       }
     ],
     "pagination": {
       "page": 1,
       "limit": 20,
-      "total_items": 2,
+      "total_items": 6,
       "total_pages": 1
     }
   }

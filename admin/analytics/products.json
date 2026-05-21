@@ -18,6 +18,70 @@
         "sold_quantity": 120,
         "revenue": 419880,
         "thumbnail": "https://picsum.photos/400/400?random=13"
+      },
+      {
+        "product_id": 102,
+        "name": "Women Running Shoes",
+        "sku": "SHOE-001",
+        "sold_quantity": 105,
+        "revenue": 230895,
+        "thumbnail": "https://picsum.photos/400/400?random=12"
+      },
+      {
+        "product_id": 108,
+        "name": "Wireless Earbuds",
+        "sku": "EARBUD-001",
+        "sold_quantity": 98,
+        "revenue": 186102,
+        "thumbnail": "https://picsum.photos/400/400?random=108"
+      },
+      {
+        "product_id": 107,
+        "name": "Cotton Panjabi",
+        "sku": "PANJABI-001",
+        "sold_quantity": 92,
+        "revenue": 137908,
+        "thumbnail": "https://picsum.photos/400/400?random=107"
+      },
+      {
+        "product_id": 104,
+        "name": "Leather Wallet",
+        "sku": "WALLET-001",
+        "sold_quantity": 88,
+        "revenue": 87912,
+        "thumbnail": "https://picsum.photos/400/400?random=14"
+      },
+      {
+        "product_id": 106,
+        "name": "Men Formal Shirt",
+        "sku": "SHIRT-001",
+        "sold_quantity": 76,
+        "revenue": 98724,
+        "thumbnail": "https://picsum.photos/400/400?random=16"
+      },
+      {
+        "product_id": 105,
+        "name": "Women Summer Kurti",
+        "sku": "KURTI-001",
+        "sold_quantity": 72,
+        "revenue": 86328,
+        "thumbnail": "https://picsum.photos/400/400?random=15"
+      },
+      {
+        "product_id": 109,
+        "name": "Bluetooth Speaker",
+        "sku": "SPEAKER-001",
+        "sold_quantity": 65,
+        "revenue": 162435,
+        "thumbnail": "https://picsum.photos/400/400?random=109"
+      },
+      {
+        "product_id": 110,
+        "name": "Denim Jacket",
+        "sku": "JACKET-001",
+        "sold_quantity": 54,
+        "revenue": 151146,
+        "thumbnail": "https://picsum.photos/400/400?random=110"
       }
     ],
     "low_stock_products": [
@@ -36,6 +100,38 @@
         "stock": 3,
         "stock_status": "low_stock",
         "thumbnail": "https://picsum.photos/400/400?random=108"
+      },
+      {
+        "product_id": 126,
+        "name": "Classic Wrist Watch",
+        "sku": "WATCH-CLASSIC-001",
+        "stock": 5,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=126"
+      },
+      {
+        "product_id": 109,
+        "name": "Bluetooth Speaker",
+        "sku": "SPEAKER-001",
+        "stock": 4,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=109"
+      },
+      {
+        "product_id": 115,
+        "name": "Women Long Dress",
+        "sku": "DRESS-001",
+        "stock": 6,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=115"
+      },
+      {
+        "product_id": 130,
+        "name": "Men Sneakers",
+        "sku": "SNEAKER-001",
+        "stock": 4,
+        "stock_status": "low_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=130"
       }
     ],
     "out_of_stock_products": [
@@ -46,6 +142,54 @@
         "stock": 0,
         "stock_status": "out_of_stock",
         "thumbnail": "https://picsum.photos/400/400?random=109"
+      },
+      {
+        "product_id": 131,
+        "name": "Gaming Headset",
+        "sku": "HEADSET-001",
+        "stock": 0,
+        "stock_status": "out_of_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=131"
+      },
+      {
+        "product_id": 132,
+        "name": "Kids School Shoes",
+        "sku": "KIDSHOE-001",
+        "stock": 0,
+        "stock_status": "out_of_stock",
+        "thumbnail": "https://picsum.photos/400/400?random=132"
+      }
+    ],
+    "category_performance": [
+      {
+        "category_id": 1,
+        "category_name": "Fashion",
+        "sold_quantity": 620,
+        "revenue": 735250
+      },
+      {
+        "category_id": 2,
+        "category_name": "Electronics",
+        "sold_quantity": 410,
+        "revenue": 980540
+      },
+      {
+        "category_id": 3,
+        "category_name": "Shoes",
+        "sold_quantity": 250,
+        "revenue": 510600
+      },
+      {
+        "category_id": 4,
+        "category_name": "Accessories",
+        "sold_quantity": 330,
+        "revenue": 298900
+      },
+      {
+        "category_id": 8,
+        "category_name": "Home & Living",
+        "sold_quantity": 180,
+        "revenue": 205400
       }
     ]
   }
