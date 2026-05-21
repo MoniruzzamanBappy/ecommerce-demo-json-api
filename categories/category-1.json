@@ -26,9 +26,41 @@
         "slug": "women",
         "image_url": "https://picsum.photos/300/300?random=32",
         "status": "active"
+      },
+      {
+        "id": 14,
+        "parent_id": 1,
+        "name": "Kids Fashion",
+        "slug": "kids-fashion",
+        "image_url": "https://picsum.photos/300/300?random=42",
+        "status": "active"
+      },
+      {
+        "id": 15,
+        "parent_id": 1,
+        "name": "Ethnic Wear",
+        "slug": "ethnic-wear",
+        "image_url": "https://picsum.photos/300/300?random=43",
+        "status": "active"
+      },
+      {
+        "id": 16,
+        "parent_id": 1,
+        "name": "Winter Wear",
+        "slug": "winter-wear",
+        "image_url": "https://picsum.photos/300/300?random=44",
+        "status": "active"
+      },
+      {
+        "id": 17,
+        "parent_id": 1,
+        "name": "Sportswear",
+        "slug": "sportswear",
+        "image_url": "https://picsum.photos/300/300?random=45",
+        "status": "active"
       }
     ],
     "created_at": "2026-05-18T08:00:00.000Z",
-    "updated_at": "2026-05-18T08:00:00.000Z"
+    "updated_at": "2026-05-18T11:20:00.000Z"
   }
 }

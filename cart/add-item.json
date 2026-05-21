@@ -3,25 +3,25 @@
   "message": "Item added to cart successfully",
   "data": {
     "cart_item": {
-      "id": 3,
-      "product_id": 103,
-      "variant_id": 6,
-      "name": "Smart Watch Pro",
-      "thumbnail": "https://picsum.photos/400/400?random=13",
-      "variant_name": "Black",
-      "price": 3499,
+      "id": 113,
+      "product_id": 113,
+      "variant_id": 33,
+      "name": "Premium Sunglasses",
+      "thumbnail": "https://picsum.photos/400/400?random=23",
+      "variant_name": "Black Frame",
+      "price": 899,
       "quantity": 1,
-      "subtotal": 3499,
+      "subtotal": 899,
       "stock_status": "in_stock"
     },
-    "cart_count": 3,
+    "cart_count": 13,
     "summary": {
-      "subtotal": 5696,
-      "discount": 570,
+      "subtotal": 24182,
+      "discount": 2418,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 5186,
-      "total_items": 4
+      "total": 21824,
+      "total_items": 18
     }
   }
 }

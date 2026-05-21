@@ -7,16 +7,27 @@
     "shipping_method_id": 1,
     "payment_method": "cod",
     "unavailable_items": [],
-    "warnings": [],
+    "warnings": [
+      {
+        "type": "stock",
+        "product_id": 104,
+        "message": "Leather Wallet has limited stock available."
+      },
+      {
+        "type": "delivery",
+        "shipping_method_id": 1,
+        "message": "Standard delivery may take longer during campaign periods."
+      }
+    ],
     "summary": {
-      "subtotal": 2197,
-      "discount": 220,
+      "subtotal": 15988,
+      "discount": 1599,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 2037,
-      "total_items": 3,
+      "total": 14449,
+      "total_items": 12,
       "currency": "BDT"
     },
-    "validated_at": "2026-05-18T10:20:00.000Z"
+    "validated_at": "2026-05-18T11:55:00.000Z"
   }
 }

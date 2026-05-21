@@ -4,12 +4,12 @@
   "data": {
     "coupon": null,
     "summary": {
-      "subtotal": 2197,
+      "subtotal": 23283,
       "discount": 0,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 2257,
-      "total_items": 3
+      "total": 23343,
+      "total_items": 17
     }
   }
 }

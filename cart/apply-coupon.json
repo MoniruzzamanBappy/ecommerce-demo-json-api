@@ -3,20 +3,21 @@
   "message": "Coupon applied successfully",
   "data": {
     "coupon": {
-      "code": "WELCOME10",
+      "code": "MEGA15",
       "type": "percentage",
-      "value": 10,
-      "discount_amount": 220,
-      "minimum_order_amount": 500,
+      "value": 15,
+      "discount_amount": 3492,
+      "minimum_order_amount": 2000,
+      "maximum_discount_amount": 5000,
       "expires_at": "2026-12-31T23:59:59.000Z"
     },
     "summary": {
-      "subtotal": 2197,
-      "discount": 220,
+      "subtotal": 23283,
+      "discount": 3492,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 2037,
-      "total_items": 3
+      "total": 19851,
+      "total_items": 17
     }
   }
 }

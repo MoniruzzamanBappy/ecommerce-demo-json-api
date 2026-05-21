@@ -4,6 +4,7 @@
   "data": {
     "cart_id": 1,
     "items": [],
+    "removed_items_count": 12,
     "summary": {
       "subtotal": 0,
       "discount": 0,
@@ -11,6 +12,7 @@
       "tax": 0,
       "total": 0,
       "total_items": 0
-    }
+    },
+    "cleared_at": "2026-05-18T11:45:00.000Z"
   }
 }

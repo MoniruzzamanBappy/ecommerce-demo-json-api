@@ -20,6 +20,78 @@
         "redirect_type": "category",
         "redirect_id": 2,
         "status": "active"
+      },
+      {
+        "id": 3,
+        "title": "Flash Deal",
+        "subtitle": "Limited time offer on popular products",
+        "image_url": "https://picsum.photos/800/300?random=7",
+        "redirect_type": "product",
+        "redirect_id": 101,
+        "status": "active"
+      },
+      {
+        "id": 4,
+        "title": "Mega Fashion Week",
+        "subtitle": "Trendy outfits starting from ৳499",
+        "image_url": "https://picsum.photos/800/300?random=8",
+        "redirect_type": "category",
+        "redirect_id": 1,
+        "status": "active"
+      },
+      {
+        "id": 5,
+        "title": "Smart Watch Offer",
+        "subtitle": "Fitness tracking and notifications in style",
+        "image_url": "https://picsum.photos/800/300?random=9",
+        "redirect_type": "product",
+        "redirect_id": 103,
+        "status": "active"
+      },
+      {
+        "id": 6,
+        "title": "Free Delivery Weekend",
+        "subtitle": "Enjoy free delivery on selected orders",
+        "image_url": "https://picsum.photos/800/300?random=10",
+        "redirect_type": "offer",
+        "redirect_id": 201,
+        "status": "active"
+      },
+      {
+        "id": 7,
+        "title": "Shoe Carnival",
+        "subtitle": "Comfortable shoes for every occasion",
+        "image_url": "https://picsum.photos/800/300?random=11",
+        "redirect_type": "category",
+        "redirect_id": 3,
+        "status": "active"
+      },
+      {
+        "id": 8,
+        "title": "Home Essentials",
+        "subtitle": "Useful items for a better home",
+        "image_url": "https://picsum.photos/800/300?random=12",
+        "redirect_type": "category",
+        "redirect_id": 8,
+        "status": "active"
+      },
+      {
+        "id": 9,
+        "title": "Beauty Picks",
+        "subtitle": "Daily beauty products at great prices",
+        "image_url": "https://picsum.photos/800/300?random=13",
+        "redirect_type": "category",
+        "redirect_id": 9,
+        "status": "active"
+      },
+      {
+        "id": 10,
+        "title": "Weekend Flash Sale",
+        "subtitle": "Grab weekend-only prices before midnight",
+        "image_url": "https://picsum.photos/800/300?random=14",
+        "redirect_type": "offer",
+        "redirect_id": 202,
+        "status": "active"
       }
     ],
     "categories": [
@@ -46,6 +118,54 @@
         "name": "Accessories",
         "slug": "accessories",
         "image_url": "https://picsum.photos/300/300?random=6"
+      },
+      {
+        "id": 5,
+        "name": "Men",
+        "slug": "men",
+        "image_url": "https://picsum.photos/300/300?random=31"
+      },
+      {
+        "id": 6,
+        "name": "Women",
+        "slug": "women",
+        "image_url": "https://picsum.photos/300/300?random=32"
+      },
+      {
+        "id": 7,
+        "name": "Smart Watches",
+        "slug": "smart-watches",
+        "image_url": "https://picsum.photos/300/300?random=33"
+      },
+      {
+        "id": 8,
+        "name": "Home & Living",
+        "slug": "home-living",
+        "image_url": "https://picsum.photos/300/300?random=34"
+      },
+      {
+        "id": 9,
+        "name": "Beauty & Personal Care",
+        "slug": "beauty-personal-care",
+        "image_url": "https://picsum.photos/300/300?random=35"
+      },
+      {
+        "id": 10,
+        "name": "Sports & Outdoors",
+        "slug": "sports-outdoors",
+        "image_url": "https://picsum.photos/300/300?random=36"
+      },
+      {
+        "id": 11,
+        "name": "Books & Stationery",
+        "slug": "books-stationery",
+        "image_url": "https://picsum.photos/300/300?random=37"
+      },
+      {
+        "id": 12,
+        "name": "Mobile Accessories",
+        "slug": "mobile-accessories",
+        "image_url": "https://picsum.photos/300/300?random=38"
       }
     ],
     "featured_products": [
@@ -70,9 +190,7 @@
         "rating": 4.7,
         "total_reviews": 90,
         "stock_status": "in_stock"
-      }
-    ],
-    "new_arrivals": [
+      },
       {
         "id": 103,
         "name": "Smart Watch Pro",
@@ -83,9 +201,7 @@
         "rating": 4.8,
         "total_reviews": 75,
         "stock_status": "in_stock"
-      }
-    ],
-    "best_selling": [
+      },
       {
         "id": 104,
         "name": "Leather Wallet",
@@ -96,6 +212,296 @@
         "rating": 4.4,
         "total_reviews": 65,
         "stock_status": "low_stock"
+      },
+      {
+        "id": 105,
+        "name": "Women Summer Kurti",
+        "slug": "women-summer-kurti",
+        "price": 1499,
+        "discount_price": 1199,
+        "thumbnail": "https://picsum.photos/400/400?random=15",
+        "rating": 4.6,
+        "total_reviews": 45,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 106,
+        "name": "Wireless Earbuds",
+        "slug": "wireless-earbuds",
+        "price": 2299,
+        "discount_price": 1899,
+        "thumbnail": "https://picsum.photos/400/400?random=16",
+        "rating": 4.5,
+        "total_reviews": 110,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 107,
+        "name": "Travel Backpack",
+        "slug": "travel-backpack",
+        "price": 1999,
+        "discount_price": 1599,
+        "thumbnail": "https://picsum.photos/400/400?random=17",
+        "rating": 4.3,
+        "total_reviews": 58,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 108,
+        "name": "Cotton Panjabi",
+        "slug": "cotton-panjabi",
+        "price": 1899,
+        "discount_price": 1499,
+        "thumbnail": "https://picsum.photos/400/400?random=18",
+        "rating": 4.8,
+        "total_reviews": 95,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 109,
+        "name": "Bluetooth Speaker",
+        "slug": "bluetooth-speaker",
+        "price": 2999,
+        "discount_price": 2499,
+        "thumbnail": "https://picsum.photos/400/400?random=19",
+        "rating": 4.4,
+        "total_reviews": 82,
+        "stock_status": "low_stock"
+      },
+      {
+        "id": 110,
+        "name": "Denim Jacket",
+        "slug": "denim-jacket",
+        "price": 3299,
+        "discount_price": 2799,
+        "thumbnail": "https://picsum.photos/400/400?random=20",
+        "rating": 4.3,
+        "total_reviews": 38,
+        "stock_status": "in_stock"
+      }
+    ],
+    "new_arrivals": [
+      {
+        "id": 111,
+        "name": "Laptop Stand",
+        "slug": "laptop-stand",
+        "price": 1599,
+        "discount_price": 1299,
+        "thumbnail": "https://picsum.photos/400/400?random=21",
+        "rating": 4.6,
+        "total_reviews": 44,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 112,
+        "name": "Sports Water Bottle",
+        "slug": "sports-water-bottle",
+        "price": 449,
+        "discount_price": 349,
+        "thumbnail": "https://picsum.photos/400/400?random=22",
+        "rating": 4.2,
+        "total_reviews": 31,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 113,
+        "name": "Premium Sunglasses",
+        "slug": "premium-sunglasses",
+        "price": 1199,
+        "discount_price": 899,
+        "thumbnail": "https://picsum.photos/400/400?random=23",
+        "rating": 4.5,
+        "total_reviews": 52,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 114,
+        "name": "Ceramic Coffee Mug",
+        "slug": "ceramic-coffee-mug",
+        "price": 499,
+        "discount_price": 399,
+        "thumbnail": "https://picsum.photos/400/400?random=24",
+        "rating": 4.4,
+        "total_reviews": 27,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 115,
+        "name": "Men Formal Shirt",
+        "slug": "men-formal-shirt",
+        "price": 1699,
+        "discount_price": 1399,
+        "thumbnail": "https://picsum.photos/400/400?random=25",
+        "rating": 4.2,
+        "total_reviews": 54,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 116,
+        "name": "Women Long Dress",
+        "slug": "women-long-dress",
+        "price": 2899,
+        "discount_price": 2399,
+        "thumbnail": "https://picsum.photos/400/400?random=26",
+        "rating": 4.4,
+        "total_reviews": 51,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 117,
+        "name": "Kids Printed T-Shirt",
+        "slug": "kids-printed-t-shirt",
+        "price": 699,
+        "discount_price": 499,
+        "thumbnail": "https://picsum.photos/400/400?random=27",
+        "rating": 4.6,
+        "total_reviews": 33,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 118,
+        "name": "Mobile Fast Charger",
+        "slug": "mobile-fast-charger",
+        "price": 999,
+        "discount_price": 799,
+        "thumbnail": "https://picsum.photos/400/400?random=28",
+        "rating": 4.5,
+        "total_reviews": 69,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 119,
+        "name": "Office Notebook Set",
+        "slug": "office-notebook-set",
+        "price": 599,
+        "discount_price": 449,
+        "thumbnail": "https://picsum.photos/400/400?random=29",
+        "rating": 4.1,
+        "total_reviews": 21,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 120,
+        "name": "Hair Care Combo",
+        "slug": "hair-care-combo",
+        "price": 1299,
+        "discount_price": 1099,
+        "thumbnail": "https://picsum.photos/400/400?random=30",
+        "rating": 4.3,
+        "total_reviews": 36,
+        "stock_status": "in_stock"
+      }
+    ],
+    "best_selling": [
+      {
+        "id": 121,
+        "name": "Men Slim Fit Jeans",
+        "slug": "men-slim-fit-jeans",
+        "price": 2199,
+        "discount_price": 1799,
+        "thumbnail": "https://picsum.photos/400/400?random=31",
+        "rating": 4.4,
+        "total_reviews": 87,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 122,
+        "name": "Women Cotton Saree",
+        "slug": "women-cotton-saree",
+        "price": 2499,
+        "discount_price": 1999,
+        "thumbnail": "https://picsum.photos/400/400?random=32",
+        "rating": 4.7,
+        "total_reviews": 63,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 123,
+        "name": "Gaming Mouse",
+        "slug": "gaming-mouse",
+        "price": 1499,
+        "discount_price": 1199,
+        "thumbnail": "https://picsum.photos/400/400?random=33",
+        "rating": 4.6,
+        "total_reviews": 104,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 124,
+        "name": "Kitchen Knife Set",
+        "slug": "kitchen-knife-set",
+        "price": 1799,
+        "discount_price": 1399,
+        "thumbnail": "https://picsum.photos/400/400?random=34",
+        "rating": 4.5,
+        "total_reviews": 48,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 125,
+        "name": "Face Wash Combo",
+        "slug": "face-wash-combo",
+        "price": 899,
+        "discount_price": 699,
+        "thumbnail": "https://picsum.photos/400/400?random=35",
+        "rating": 4.4,
+        "total_reviews": 71,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 126,
+        "name": "Yoga Mat",
+        "slug": "yoga-mat",
+        "price": 1199,
+        "discount_price": 899,
+        "thumbnail": "https://picsum.photos/400/400?random=36",
+        "rating": 4.5,
+        "total_reviews": 66,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 127,
+        "name": "Classic Wrist Watch",
+        "slug": "classic-wrist-watch",
+        "price": 3499,
+        "discount_price": 2999,
+        "thumbnail": "https://picsum.photos/400/400?random=37",
+        "rating": 4.7,
+        "total_reviews": 89,
+        "stock_status": "low_stock"
+      },
+      {
+        "id": 128,
+        "name": "School Backpack",
+        "slug": "school-backpack",
+        "price": 1499,
+        "discount_price": 1199,
+        "thumbnail": "https://picsum.photos/400/400?random=38",
+        "rating": 4.3,
+        "total_reviews": 43,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 129,
+        "name": "Wireless Keyboard",
+        "slug": "wireless-keyboard",
+        "price": 1999,
+        "discount_price": 1699,
+        "thumbnail": "https://picsum.photos/400/400?random=39",
+        "rating": 4.6,
+        "total_reviews": 57,
+        "stock_status": "in_stock"
+      },
+      {
+        "id": 130,
+        "name": "Wall Clock",
+        "slug": "wall-clock",
+        "price": 999,
+        "discount_price": 799,
+        "thumbnail": "https://picsum.photos/400/400?random=40",
+        "rating": 4.2,
+        "total_reviews": 29,
+        "stock_status": "in_stock"
       }
     ]
   }

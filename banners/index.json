@@ -31,6 +31,276 @@
       "redirect_type": "product",
       "redirect_id": 101,
       "status": "active"
+    },
+    {
+      "id": 4,
+      "title": "Mega Fashion Week",
+      "subtitle": "Trendy outfits starting from ৳499",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=8",
+      "redirect_type": "category",
+      "redirect_id": 1,
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "title": "Smartphone Festival",
+      "subtitle": "Best deals on latest smartphones",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=9",
+      "redirect_type": "category",
+      "redirect_id": 2,
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "title": "Shoe Carnival",
+      "subtitle": "Comfortable shoes for every occasion",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=10",
+      "redirect_type": "category",
+      "redirect_id": 3,
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "title": "Accessories Day",
+      "subtitle": "Wallets, watches, bags and more",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=11",
+      "redirect_type": "category",
+      "redirect_id": 4,
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "title": "Smart Watch Offer",
+      "subtitle": "Track fitness and notifications in style",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=12",
+      "redirect_type": "product",
+      "redirect_id": 103,
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "title": "Leather Wallet Deal",
+      "subtitle": "Premium wallets at special prices",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=13",
+      "redirect_type": "product",
+      "redirect_id": 104,
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "title": "Free Delivery Weekend",
+      "subtitle": "Enjoy free delivery on selected orders",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=14",
+      "redirect_type": "offer",
+      "redirect_id": 201,
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "title": "New Arrivals",
+      "subtitle": "Fresh products added this week",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=15",
+      "redirect_type": "collection",
+      "redirect_id": 301,
+      "status": "active"
+    },
+    {
+      "id": 12,
+      "title": "Best Selling Products",
+      "subtitle": "Shop what everyone is buying",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=16",
+      "redirect_type": "collection",
+      "redirect_id": 302,
+      "status": "active"
+    },
+    {
+      "id": 13,
+      "title": "Eid Special",
+      "subtitle": "Celebrate with exclusive festive deals",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=17",
+      "redirect_type": "offer",
+      "redirect_id": 202,
+      "status": "active"
+    },
+    {
+      "id": 14,
+      "title": "Back to Office",
+      "subtitle": "Essentials for your daily work life",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=18",
+      "redirect_type": "collection",
+      "redirect_id": 303,
+      "status": "active"
+    },
+    {
+      "id": 15,
+      "title": "Gaming Gear",
+      "subtitle": "Upgrade your setup with hot deals",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=19",
+      "redirect_type": "category",
+      "redirect_id": 7,
+      "status": "active"
+    },
+    {
+      "id": 16,
+      "title": "Home Essentials",
+      "subtitle": "Useful items for a better home",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=20",
+      "redirect_type": "category",
+      "redirect_id": 8,
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "title": "Beauty Picks",
+      "subtitle": "Daily beauty products at great prices",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=21",
+      "redirect_type": "category",
+      "redirect_id": 9,
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "title": "Kids Collection",
+      "subtitle": "Clothing, shoes and accessories for kids",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=22",
+      "redirect_type": "category",
+      "redirect_id": 10,
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "title": "Winter Collection",
+      "subtitle": "Stay warm with stylish winter wear",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=23",
+      "redirect_type": "collection",
+      "redirect_id": 304,
+      "status": "active"
+    },
+    {
+      "id": 20,
+      "title": "Clearance Sale",
+      "subtitle": "Last chance deals before stock runs out",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=24",
+      "redirect_type": "offer",
+      "redirect_id": 203,
+      "status": "active"
+    },
+    {
+      "id": 21,
+      "title": "Premium Brands",
+      "subtitle": "Explore trusted brands and quality products",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=25",
+      "redirect_type": "collection",
+      "redirect_id": 305,
+      "status": "active"
+    },
+    {
+      "id": 22,
+      "title": "Today Only",
+      "subtitle": "Special discounts valid for today only",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=26",
+      "redirect_type": "offer",
+      "redirect_id": 204,
+      "status": "active"
+    },
+    {
+      "id": 23,
+      "title": "Student Deals",
+      "subtitle": "Budget-friendly products for students",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=27",
+      "redirect_type": "collection",
+      "redirect_id": 306,
+      "status": "inactive"
+    },
+    {
+      "id": 24,
+      "title": "Travel Essentials",
+      "subtitle": "Bags, chargers, bottles and more",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=28",
+      "redirect_type": "category",
+      "redirect_id": 11,
+      "status": "active"
+    },
+    {
+      "id": 25,
+      "title": "Member Exclusive",
+      "subtitle": "Special offers for registered customers",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=29",
+      "redirect_type": "offer",
+      "redirect_id": 205,
+      "status": "active"
+    },
+    {
+      "id": 26,
+      "title": "Top Rated Products",
+      "subtitle": "Highly reviewed items by customers",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=30",
+      "redirect_type": "collection",
+      "redirect_id": 307,
+      "status": "active"
+    },
+    {
+      "id": 27,
+      "title": "Mobile Accessories",
+      "subtitle": "Covers, cables, chargers and earbuds",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=31",
+      "redirect_type": "category",
+      "redirect_id": 12,
+      "status": "active"
+    },
+    {
+      "id": 28,
+      "title": "Weekend Flash Sale",
+      "subtitle": "Grab weekend-only prices before midnight",
+      "position": "home_top",
+      "image_url": "https://picsum.photos/800/300?random=32",
+      "redirect_type": "offer",
+      "redirect_id": 206,
+      "status": "active"
+    },
+    {
+      "id": 29,
+      "title": "Sports Collection",
+      "subtitle": "Fitness products and activewear deals",
+      "position": "home_middle",
+      "image_url": "https://picsum.photos/800/300?random=33",
+      "redirect_type": "category",
+      "redirect_id": 13,
+      "status": "active"
+    },
+    {
+      "id": 30,
+      "title": "Coming Soon",
+      "subtitle": "Exciting launches are on the way",
+      "position": "home_bottom",
+      "image_url": "https://picsum.photos/800/300?random=34",
+      "redirect_type": "collection",
+      "redirect_id": 308,
+      "status": "inactive"
     }
   ]
 }

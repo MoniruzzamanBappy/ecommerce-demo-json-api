@@ -3,27 +3,30 @@
   "message": "Cart item updated successfully",
   "data": {
     "cart_item": {
-      "id": 1,
+      "id": 101,
       "product_id": 101,
       "variant_id": 1,
       "name": "Men Casual T-Shirt",
+      "slug": "men-casual-t-shirt",
       "thumbnail": "https://picsum.photos/400/400?random=11",
       "size": "M",
       "color": "Black",
+      "variant_name": "M / Black",
       "price": 599,
-      "quantity": 3,
-      "subtotal": 1797,
+      "regular_price": 799,
+      "quantity": 4,
       "stock_status": "in_stock",
-      "available_stock": 20
+      "available_stock": 20,
+      "subtotal": 2396
     },
     "summary": {
-      "subtotal": 2796,
-      "discount": 280,
+      "subtotal": 24481,
+      "discount": 2448,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 2576,
-      "total_items": 4
+      "total": 22093,
+      "total_items": 19
     },
-    "updated_at": "2026-05-18T10:05:00.000Z"
+    "updated_at": "2026-05-18T11:40:00.000Z"
   }
 }

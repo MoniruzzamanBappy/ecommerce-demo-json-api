@@ -32,6 +32,90 @@
           "quantity": 1,
           "subtotal": 999,
           "stock_status": "low_stock"
+        },
+        {
+          "id": 3,
+          "product_id": 103,
+          "variant_id": 6,
+          "name": "Smart Watch Pro",
+          "slug": "smart-watch-pro",
+          "thumbnail": "https://picsum.photos/400/400?random=13",
+          "size": null,
+          "color": "Black",
+          "price": 3499,
+          "quantity": 1,
+          "subtotal": 3499,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 4,
+          "product_id": 102,
+          "variant_id": 5,
+          "name": "Women Running Shoes",
+          "slug": "women-running-shoes",
+          "thumbnail": "https://picsum.photos/400/400?random=12",
+          "size": "39",
+          "color": "White",
+          "price": 2199,
+          "quantity": 1,
+          "subtotal": 2199,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 5,
+          "product_id": 105,
+          "variant_id": 9,
+          "name": "Wireless Earbuds",
+          "slug": "wireless-earbuds",
+          "thumbnail": "https://picsum.photos/400/400?random=15",
+          "size": null,
+          "color": "White",
+          "price": 1899,
+          "quantity": 2,
+          "subtotal": 3798,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 6,
+          "product_id": 106,
+          "variant_id": 12,
+          "name": "Travel Backpack",
+          "slug": "travel-backpack",
+          "thumbnail": "https://picsum.photos/400/400?random=16",
+          "size": "25L",
+          "color": "Navy Blue",
+          "price": 1599,
+          "quantity": 1,
+          "subtotal": 1599,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 7,
+          "product_id": 107,
+          "variant_id": 15,
+          "name": "Cotton Panjabi",
+          "slug": "cotton-panjabi",
+          "thumbnail": "https://picsum.photos/400/400?random=17",
+          "size": "L",
+          "color": "Maroon",
+          "price": 1499,
+          "quantity": 1,
+          "subtotal": 1499,
+          "stock_status": "in_stock"
+        },
+        {
+          "id": 8,
+          "product_id": 108,
+          "variant_id": 18,
+          "name": "Ceramic Coffee Mug",
+          "slug": "ceramic-coffee-mug",
+          "thumbnail": "https://picsum.photos/400/400?random=18",
+          "size": "350ml",
+          "color": "Matte Black",
+          "price": 399,
+          "quantity": 3,
+          "subtotal": 1197,
+          "stock_status": "in_stock"
         }
       ]
     },
@@ -74,6 +158,45 @@
         "postal_code": "1212",
         "type": "office",
         "is_default": false
+      },
+      {
+        "id": 3,
+        "user_id": 1,
+        "name": "Rahim Uddin",
+        "phone": "+8801712345678",
+        "division": "Dhaka",
+        "city": "Dhaka",
+        "area": "Dhanmondi",
+        "address_line": "House 22, Road 7, Dhanmondi",
+        "postal_code": "1209",
+        "type": "home",
+        "is_default": false
+      },
+      {
+        "id": 4,
+        "user_id": 1,
+        "name": "Rahim Warehouse",
+        "phone": "+8801811122233",
+        "division": "Dhaka",
+        "city": "Savar",
+        "area": "Hemayetpur",
+        "address_line": "Block B, Industrial Area, Hemayetpur",
+        "postal_code": "1340",
+        "type": "office",
+        "is_default": false
+      },
+      {
+        "id": 5,
+        "user_id": 1,
+        "name": "Rahim Uddin",
+        "phone": "+8801912345678",
+        "division": "Chattogram",
+        "city": "Chattogram",
+        "area": "Agrabad",
+        "address_line": "Flat 4B, Road 2, Agrabad",
+        "postal_code": "4100",
+        "type": "home",
+        "is_default": false
       }
     ],
     "shipping_methods": [
@@ -93,6 +216,33 @@
         "charge": 120,
         "estimated_days": "1-2 days",
         "description": "Fast delivery inside selected areas",
+        "is_available": true
+      },
+      {
+        "id": 3,
+        "name": "Same Day Delivery",
+        "code": "same_day",
+        "charge": 180,
+        "estimated_days": "Same day",
+        "description": "Available for selected Dhaka metro areas before 2 PM",
+        "is_available": true
+      },
+      {
+        "id": 4,
+        "name": "Outside Dhaka Delivery",
+        "code": "outside_dhaka",
+        "charge": 130,
+        "estimated_days": "3-6 days",
+        "description": "Courier delivery outside Dhaka city",
+        "is_available": true
+      },
+      {
+        "id": 5,
+        "name": "Store Pickup",
+        "code": "store_pickup",
+        "charge": 0,
+        "estimated_days": "Ready within 24 hours",
+        "description": "Pick up from selected store location",
         "is_available": true
       }
     ],
@@ -120,21 +270,45 @@
         "description": "Pay securely using bKash",
         "is_online": true,
         "is_active": true
+      },
+      {
+        "id": 4,
+        "code": "nagad",
+        "name": "Nagad",
+        "description": "Pay securely using Nagad wallet",
+        "is_online": true,
+        "is_active": true
+      },
+      {
+        "id": 5,
+        "code": "rocket",
+        "name": "Rocket",
+        "description": "Pay using Rocket mobile banking",
+        "is_online": true,
+        "is_active": true
+      },
+      {
+        "id": 6,
+        "code": "card",
+        "name": "Debit/Credit Card",
+        "description": "Pay with Visa, Mastercard, or AMEX",
+        "is_online": true,
+        "is_active": true
       }
     ],
     "coupon": {
       "code": "WELCOME10",
       "type": "percentage",
       "value": 10,
-      "discount_amount": 220
+      "discount_amount": 1599
     },
     "summary": {
-      "subtotal": 2197,
-      "discount": 220,
+      "subtotal": 15988,
+      "discount": 1599,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 2037,
-      "total_items": 3,
+      "total": 14449,
+      "total_items": 12,
       "currency": "BDT"
     }
   }

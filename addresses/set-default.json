@@ -2,14 +2,86 @@
   "success": true,
   "message": "Default address updated successfully",
   "data": {
-    "default_address_id": 1,
+    "default_address_id": 3,
     "addresses": [
       {
         "id": 1,
-        "is_default": true
+        "is_default": false
       },
       {
         "id": 2,
+        "is_default": false
+      },
+      {
+        "id": 3,
+        "is_default": true
+      },
+      {
+        "id": 4,
+        "is_default": false
+      },
+      {
+        "id": 5,
+        "is_default": false
+      },
+      {
+        "id": 6,
+        "is_default": false
+      },
+      {
+        "id": 7,
+        "is_default": false
+      },
+      {
+        "id": 8,
+        "is_default": false
+      },
+      {
+        "id": 9,
+        "is_default": false
+      },
+      {
+        "id": 10,
+        "is_default": false
+      },
+      {
+        "id": 11,
+        "is_default": false
+      },
+      {
+        "id": 12,
+        "is_default": false
+      },
+      {
+        "id": 13,
+        "is_default": false
+      },
+      {
+        "id": 14,
+        "is_default": false
+      },
+      {
+        "id": 15,
+        "is_default": false
+      },
+      {
+        "id": 16,
+        "is_default": false
+      },
+      {
+        "id": 17,
+        "is_default": false
+      },
+      {
+        "id": 18,
+        "is_default": false
+      },
+      {
+        "id": 19,
+        "is_default": false
+      },
+      {
+        "id": 20,
         "is_default": false
       }
     ],

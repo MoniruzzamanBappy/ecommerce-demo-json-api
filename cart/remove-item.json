@@ -2,15 +2,16 @@
   "success": true,
   "message": "Cart item removed successfully",
   "data": {
-    "removed_item_id": 2,
-    "cart_count": 1,
+    "removed_item_id": 102,
+    "removed_product_id": 104,
+    "cart_count": 11,
     "summary": {
-      "subtotal": 1198,
-      "discount": 120,
+      "subtotal": 22284,
+      "discount": 2228,
       "shipping_charge": 60,
       "tax": 0,
-      "total": 1138,
-      "total_items": 2
+      "total": 20116,
+      "total_items": 16
     }
   }
 }
