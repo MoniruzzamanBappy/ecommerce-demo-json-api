@@ -6,7 +6,7 @@
       "id": 1,
       "title": "K-Beauty Glow Sale",
       "subtitle": "Up to 25% off on top Korean skincare picks",
-      "image_url": "https://cdn.example.com/kbeauty/banners/glow-sale.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-glow-sale/1200/500",
       "redirect_type": "category",
       "redirect_id": 3,
       "status": "active"
@@ -15,7 +15,7 @@
       "id": 2,
       "title": "Daily SPF Essentials",
       "subtitle": "Lightweight Korean sunscreens for humid weather",
-      "image_url": "https://cdn.example.com/kbeauty/banners/spf-essentials.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-spf-essentials/1200/500",
       "redirect_type": "category",
       "redirect_id": 5,
       "status": "active"
@@ -24,7 +24,7 @@
       "id": 3,
       "title": "Calm Skin Routine",
       "subtitle": "Centella, heartleaf, and barrier-care best sellers",
-      "image_url": "https://cdn.example.com/kbeauty/banners/calm-skin.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-calm-skin/1200/500",
       "redirect_type": "product",
       "redirect_id": 105,
       "status": "active"
@@ -33,7 +33,7 @@
       "id": 4,
       "title": "Double Cleansing Week",
       "subtitle": "Oil and gel cleansers for a clean routine",
-      "image_url": "https://cdn.example.com/kbeauty/banners/double-cleansing.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-double-cleansing/1200/500",
       "redirect_type": "category",
       "redirect_id": 1,
       "status": "active"

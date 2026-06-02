@@ -14,7 +14,7 @@
     "discount_price": 1250,
     "discount_percentage": 14,
     "currency": "BDT",
-    "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
     "stock": 35,
     "stock_status": "in_stock",
     "rating": 4.7,
@@ -53,19 +53,19 @@
     "images": [
       {
         "id": 1011,
-        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-1.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-1/800/800",
         "is_primary": true,
         "alt": "Low pH Good Morning Gel Cleanser image 1"
       },
       {
         "id": 1012,
-        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-2.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-2/800/800",
         "is_primary": false,
         "alt": "Low pH Good Morning Gel Cleanser image 2"
       },
       {
         "id": 1013,
-        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-3.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-3/800/800",
         "is_primary": false,
         "alt": "Low pH Good Morning Gel Cleanser image 3"
       }
@@ -125,7 +125,7 @@
       "id": 1,
       "name": "COSRX",
       "slug": "cosrx",
-      "logo_url": "https://cdn.example.com/kbeauty/brands/cosrx.png"
+      "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300"
     }
   }
 }

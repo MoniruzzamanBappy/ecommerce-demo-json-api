@@ -4,19 +4,19 @@
   "data": [
     {
       "id": 1011,
-      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-1.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-1/800/800",
       "is_primary": true,
       "alt": "Low pH Good Morning Gel Cleanser image 1"
     },
     {
       "id": 1012,
-      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-2.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-2/800/800",
       "is_primary": false,
       "alt": "Low pH Good Morning Gel Cleanser image 2"
     },
     {
       "id": 1013,
-      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-3.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-3/800/800",
       "is_primary": false,
       "alt": "Low pH Good Morning Gel Cleanser image 3"
     }

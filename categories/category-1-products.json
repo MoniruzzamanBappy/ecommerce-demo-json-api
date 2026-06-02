@@ -8,7 +8,7 @@
       "name": "Cleansers",
       "slug": "cleansers",
       "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/cleansers.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-cleansers/600/400",
       "status": "active"
     },
     "items": [
@@ -23,7 +23,7 @@
         "discount_price": 1250,
         "discount_percentage": 14,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
         "rating": 4.7,
         "total_reviews": 214,
         "stock": 35,
@@ -56,7 +56,7 @@
         "discount_price": 2100,
         "discount_percentage": 9,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
         "rating": 4.8,
         "total_reviews": 134,
         "stock": 16,

@@ -14,7 +14,7 @@
         "discount_price": 1250,
         "discount_percentage": 14,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
         "rating": 4.7,
         "total_reviews": 214,
         "stock": 35,
@@ -47,7 +47,7 @@
         "discount_price": 1650,
         "discount_percentage": 11,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
         "rating": 4.8,
         "total_reviews": 186,
         "stock": 28,
@@ -80,7 +80,7 @@
         "discount_price": 1890,
         "discount_percentage": 10,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/heartleaf-77-soothing-toner-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-thumb/800/800",
         "rating": 4.6,
         "total_reviews": 143,
         "stock": 40,
@@ -113,7 +113,7 @@
         "discount_price": 1750,
         "discount_percentage": 10,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-thumb/800/800",
         "rating": 4.9,
         "total_reviews": 251,
         "stock": 22,
@@ -147,7 +147,7 @@
         "discount_price": 1550,
         "discount_percentage": 11,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-thumb/800/800",
         "rating": 4.8,
         "total_reviews": 198,
         "stock": 31,
@@ -178,7 +178,7 @@
         "discount_price": 1850,
         "discount_percentage": 10,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-thumb/800/800",
         "rating": 4.9,
         "total_reviews": 302,
         "stock": 18,
@@ -211,7 +211,7 @@
         "discount_price": 1990,
         "discount_percentage": 10,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/dive-in-hyaluronic-acid-cream-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-dive-in-hyaluronic-acid-cream-thumb/800/800",
         "rating": 4.6,
         "total_reviews": 124,
         "stock": 26,
@@ -244,7 +244,7 @@
         "discount_price": 1590,
         "discount_percentage": 9,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-lip-sleeping-mask-berry-thumb/800/800",
         "rating": 4.7,
         "total_reviews": 219,
         "stock": 34,
@@ -274,7 +274,7 @@
         "discount_price": 1690,
         "discount_percentage": 11,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/aha-bha-pha-miracle-toner-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-thumb/800/800",
         "rating": 4.5,
         "total_reviews": 167,
         "stock": 20,
@@ -307,7 +307,7 @@
         "discount_price": 850,
         "discount_percentage": 14,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/green-tea-seed-hyaluronic-sheet-mask-set-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-thumb/800/800",
         "rating": 4.4,
         "total_reviews": 89,
         "stock": 55,
@@ -339,7 +339,7 @@
         "discount_price": 1450,
         "discount_percentage": 12,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/hyaluronic-acid-aqua-gel-cream-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-thumb/800/800",
         "rating": 4.5,
         "total_reviews": 102,
         "stock": 24,
@@ -372,7 +372,7 @@
         "discount_price": 2100,
         "discount_percentage": 9,
         "currency": "BDT",
-        "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
         "rating": 4.8,
         "total_reviews": 134,
         "stock": 16,
@@ -402,7 +402,7 @@
           "name": "Cleansers",
           "slug": "cleansers",
           "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/cleansers.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-cleansers/600/400",
           "status": "active"
         },
         {
@@ -411,7 +411,7 @@
           "name": "Toners & Essences",
           "slug": "toners-essences",
           "description": "Hydrating toners, calming essences, and first treatment products.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/toners-essences.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-toners-essences/600/400",
           "status": "active"
         },
         {
@@ -420,7 +420,7 @@
           "name": "Serums & Ampoules",
           "slug": "serums-ampoules",
           "description": "Targeted treatments for glow, acne, spots, pores, and barrier repair.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/serums-ampoules.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-serums-ampoules/600/400",
           "status": "active"
         },
         {
@@ -429,7 +429,7 @@
           "name": "Moisturizers",
           "slug": "moisturizers",
           "description": "Creams, gels, lotions, and sleeping masks for daily hydration.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/moisturizers.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-moisturizers/600/400",
           "status": "active"
         },
         {
@@ -438,7 +438,7 @@
           "name": "Sunscreens",
           "slug": "sunscreens",
           "description": "Lightweight Korean SPF for daily UV protection.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/sunscreens.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-sunscreens/600/400",
           "status": "active"
         },
         {
@@ -447,7 +447,7 @@
           "name": "Masks & Treatments",
           "slug": "masks-treatments",
           "description": "Sheet masks, wash-off masks, and overnight treatments.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/masks-treatments.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-masks-treatments/600/400",
           "status": "active"
         },
         {
@@ -456,7 +456,7 @@
           "name": "Exfoliators",
           "slug": "exfoliators",
           "description": "Gentle AHA, BHA, PHA, and peeling gels.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/exfoliators.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-exfoliators/600/400",
           "status": "active"
         },
         {
@@ -465,7 +465,7 @@
           "name": "Eye & Lip Care",
           "slug": "eye-lip-care",
           "description": "Eye creams, lip masks, and targeted care essentials.",
-          "image_url": "https://cdn.example.com/kbeauty/categories/eye-lip-care.jpg",
+          "image_url": "https://picsum.photos/seed/kbeauty-eye-lip-care/600/400",
           "status": "active"
         }
       ],
@@ -474,7 +474,7 @@
           "id": 1,
           "name": "COSRX",
           "slug": "cosrx",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/cosrx.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -482,7 +482,7 @@
           "id": 2,
           "name": "Beauty of Joseon",
           "slug": "beauty-of-joseon",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/beauty-of-joseon.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -490,7 +490,7 @@
           "id": 3,
           "name": "Anua",
           "slug": "anua",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/anua.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-anua/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -498,7 +498,7 @@
           "id": 4,
           "name": "Round Lab",
           "slug": "round-lab",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/round-lab.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-round-lab/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -506,7 +506,7 @@
           "id": 5,
           "name": "SKIN1004",
           "slug": "skin1004",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/skin1004.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-skin1004/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -514,7 +514,7 @@
           "id": 6,
           "name": "Isntree",
           "slug": "isntree",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/isntree.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-isntree/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -522,7 +522,7 @@
           "id": 7,
           "name": "Torriden",
           "slug": "torriden",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/torriden.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-torriden/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -530,7 +530,7 @@
           "id": 8,
           "name": "Laneige",
           "slug": "laneige",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/laneige.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-laneige/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -538,7 +538,7 @@
           "id": 9,
           "name": "Innisfree",
           "slug": "innisfree",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/innisfree.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-innisfree/300/300",
           "country": "South Korea",
           "status": "active"
         },
@@ -546,7 +546,7 @@
           "id": 10,
           "name": "Some By Mi",
           "slug": "some-by-mi",
-          "logo_url": "https://cdn.example.com/kbeauty/brands/some-by-mi.png",
+          "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300",
           "country": "South Korea",
           "status": "active"
         }

@@ -14,7 +14,7 @@
     "discount_price": 2100,
     "discount_percentage": 9,
     "currency": "BDT",
-    "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
     "stock": 16,
     "stock_status": "in_stock",
     "rating": 4.8,
@@ -52,19 +52,19 @@
     "images": [
       {
         "id": 1121,
-        "image_url": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-1.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-1/800/800",
         "is_primary": true,
         "alt": "Ginseng Cleansing Oil image 1"
       },
       {
         "id": 1122,
-        "image_url": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-2.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-2/800/800",
         "is_primary": false,
         "alt": "Ginseng Cleansing Oil image 2"
       },
       {
         "id": 1123,
-        "image_url": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-3.jpg",
+        "image_url": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-3/800/800",
         "is_primary": false,
         "alt": "Ginseng Cleansing Oil image 3"
       }
@@ -124,7 +124,7 @@
       "id": 2,
       "name": "Beauty of Joseon",
       "slug": "beauty-of-joseon",
-      "logo_url": "https://cdn.example.com/kbeauty/brands/beauty-of-joseon.png"
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
     }
   }
 }

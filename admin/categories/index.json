@@ -8,7 +8,7 @@
       "name": "Cleansers",
       "slug": "cleansers",
       "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/cleansers.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-cleansers/600/400",
       "status": "active"
     },
     {
@@ -17,7 +17,7 @@
       "name": "Toners & Essences",
       "slug": "toners-essences",
       "description": "Hydrating toners, calming essences, and first treatment products.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/toners-essences.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-toners-essences/600/400",
       "status": "active"
     },
     {
@@ -26,7 +26,7 @@
       "name": "Serums & Ampoules",
       "slug": "serums-ampoules",
       "description": "Targeted treatments for glow, acne, spots, pores, and barrier repair.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/serums-ampoules.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-serums-ampoules/600/400",
       "status": "active"
     },
     {
@@ -35,7 +35,7 @@
       "name": "Moisturizers",
       "slug": "moisturizers",
       "description": "Creams, gels, lotions, and sleeping masks for daily hydration.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/moisturizers.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-moisturizers/600/400",
       "status": "active"
     },
     {
@@ -44,7 +44,7 @@
       "name": "Sunscreens",
       "slug": "sunscreens",
       "description": "Lightweight Korean SPF for daily UV protection.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/sunscreens.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-sunscreens/600/400",
       "status": "active"
     },
     {
@@ -53,7 +53,7 @@
       "name": "Masks & Treatments",
       "slug": "masks-treatments",
       "description": "Sheet masks, wash-off masks, and overnight treatments.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/masks-treatments.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-masks-treatments/600/400",
       "status": "active"
     },
     {
@@ -62,7 +62,7 @@
       "name": "Exfoliators",
       "slug": "exfoliators",
       "description": "Gentle AHA, BHA, PHA, and peeling gels.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/exfoliators.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-exfoliators/600/400",
       "status": "active"
     },
     {
@@ -71,7 +71,7 @@
       "name": "Eye & Lip Care",
       "slug": "eye-lip-care",
       "description": "Eye creams, lip masks, and targeted care essentials.",
-      "image_url": "https://cdn.example.com/kbeauty/categories/eye-lip-care.jpg",
+      "image_url": "https://picsum.photos/seed/kbeauty-eye-lip-care/600/400",
       "status": "active"
     }
   ]

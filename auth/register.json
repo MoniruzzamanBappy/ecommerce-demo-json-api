@@ -7,7 +7,7 @@
       "name": "Nusrat Jahan",
       "email": "nusrat@example.com",
       "phone": "+8801711111111",
-      "avatar_url": "https://cdn.example.com/kbeauty/users/nusrat.jpg",
+      "avatar_url": "https://picsum.photos/seed/kbeauty-nusrat/300/300",
       "role": "customer",
       "status": "active",
       "email_verified": true,

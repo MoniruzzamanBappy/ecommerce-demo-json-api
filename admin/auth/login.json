@@ -7,7 +7,7 @@
       "name": "Admin User",
       "email": "admin@kbeauty.dev",
       "phone": "+8801722222222",
-      "avatar_url": "https://cdn.example.com/kbeauty/users/admin.jpg",
+      "avatar_url": "https://picsum.photos/seed/kbeauty-admin/300/300",
       "role": "admin",
       "status": "active",
       "email_verified": true,

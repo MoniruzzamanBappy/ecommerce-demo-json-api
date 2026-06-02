@@ -20,7 +20,7 @@
         "is_featured": true,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
         "created_at": "2026-05-01T08:30:00.000Z"
       },
       {
@@ -40,7 +40,7 @@
         "is_featured": true,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
         "created_at": "2026-05-02T08:30:00.000Z"
       },
       {
@@ -60,7 +60,7 @@
         "is_featured": true,
         "is_best_selling": false,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/heartleaf-77-soothing-toner-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-thumb/800/800",
         "created_at": "2026-05-03T08:30:00.000Z"
       },
       {
@@ -80,7 +80,7 @@
         "is_featured": true,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-thumb/800/800",
         "created_at": "2026-05-04T08:30:00.000Z"
       },
       {
@@ -100,7 +100,7 @@
         "is_featured": false,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-thumb/800/800",
         "created_at": "2026-05-05T08:30:00.000Z"
       },
       {
@@ -120,7 +120,7 @@
         "is_featured": true,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-thumb/800/800",
         "created_at": "2026-05-06T08:30:00.000Z"
       },
       {
@@ -140,7 +140,7 @@
         "is_featured": false,
         "is_best_selling": false,
         "is_new_arrival": true,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/dive-in-hyaluronic-acid-cream-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-dive-in-hyaluronic-acid-cream-thumb/800/800",
         "created_at": "2026-05-07T08:30:00.000Z"
       },
       {
@@ -160,7 +160,7 @@
         "is_featured": false,
         "is_best_selling": true,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-lip-sleeping-mask-berry-thumb/800/800",
         "created_at": "2026-05-08T08:30:00.000Z"
       },
       {
@@ -180,7 +180,7 @@
         "is_featured": false,
         "is_best_selling": false,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/aha-bha-pha-miracle-toner-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-thumb/800/800",
         "created_at": "2026-05-09T08:30:00.000Z"
       },
       {
@@ -200,7 +200,7 @@
         "is_featured": false,
         "is_best_selling": false,
         "is_new_arrival": true,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/green-tea-seed-hyaluronic-sheet-mask-set-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-thumb/800/800",
         "created_at": "2026-05-10T08:30:00.000Z"
       },
       {
@@ -220,7 +220,7 @@
         "is_featured": false,
         "is_best_selling": false,
         "is_new_arrival": false,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/hyaluronic-acid-aqua-gel-cream-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-thumb/800/800",
         "created_at": "2026-05-11T08:30:00.000Z"
       },
       {
@@ -240,7 +240,7 @@
         "is_featured": true,
         "is_best_selling": false,
         "is_new_arrival": true,
-        "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
         "created_at": "2026-05-12T08:30:00.000Z"
       }
     ],

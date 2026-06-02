@@ -6,7 +6,7 @@
     "name": "Ayesha Rahman",
     "email": "ayesha@example.com",
     "phone": "+8801700000000",
-    "avatar_url": "https://cdn.example.com/kbeauty/users/ayesha.jpg",
+    "avatar_url": "https://picsum.photos/seed/kbeauty-ayesha/300/300",
     "role": "customer",
     "status": "active",
     "email_verified": true,
