@@ -2,9 +2,9 @@
   "success": true,
   "message": "Token refreshed successfully",
   "data": {
-    "access_token": "new_dummy_customer_access_token_123456",
-    "refresh_token": "new_dummy_customer_refresh_token_123456",
+    "access_token": "dev_access_token_kbeauty",
+    "refresh_token": "dev_refresh_token_kbeauty",
     "token_type": "Bearer",
-    "expires_in": 86400
+    "expires_in": 3600
   }
 }

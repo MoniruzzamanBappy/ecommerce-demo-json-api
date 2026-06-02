@@ -1,9 +1,7 @@
 {
   "success": true,
-  "message": "All notifications marked as read",
+  "message": "All notifications marked as read successfully",
   "data": {
-    "updated_count": 2,
-    "unread_count": 0,
-    "read_at": "2026-05-18T11:15:00.000Z"
+    "updated_count": 2
   }
 }

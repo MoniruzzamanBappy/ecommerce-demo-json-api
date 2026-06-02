@@ -4,31 +4,21 @@
   "data": [
     {
       "id": 1,
-      "category": "order",
-      "question": "How can I track my order?",
-      "answer": "You can track your order from the My Orders section inside the app.",
-      "sort_order": 1
+      "question": "Are these products original Korean beauty items?",
+      "answer": "This is development demo data. In production, product authenticity should be handled by supplier and batch records.",
+      "category": "products"
     },
     {
       "id": 2,
-      "category": "order",
-      "question": "Can I cancel my order?",
-      "answer": "You can cancel your order before it is shipped.",
-      "sort_order": 2
+      "question": "Which products are good for oily skin?",
+      "answer": "Use filters like oily, acne, pores, and oil_control to find suitable products.",
+      "category": "skincare"
     },
     {
       "id": 3,
-      "category": "payment",
-      "question": "Which payment methods are available?",
-      "answer": "You can pay using Cash on Delivery, SSLCommerz, bKash, or Nagad.",
-      "sort_order": 3
-    },
-    {
-      "id": 4,
-      "category": "return",
-      "question": "How do I request a return?",
-      "answer": "Go to My Orders, open the order details, and submit a return request for the selected item.",
-      "sort_order": 4
+      "question": "Do you deliver outside Dhaka?",
+      "answer": "Yes. The demo includes Outside Dhaka shipping with a 2-5 business day estimate.",
+      "category": "delivery"
     }
   ]
 }

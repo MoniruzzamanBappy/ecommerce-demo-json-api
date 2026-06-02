@@ -2,17 +2,9 @@
   "success": true,
   "message": "Return request submitted successfully",
   "data": {
-    "return_request_id": 1,
+    "request_id": 2,
     "order_id": 1001,
-    "order_number": "ORD-20260518-1001",
-    "order_item_id": 1,
-    "product_id": 101,
-    "reason": "Product size is not correct",
-    "description": "I ordered M size but need L size",
-    "images": [
-      "https://picsum.photos/400/400?random=501"
-    ],
     "status": "pending",
-    "created_at": "2026-05-18T10:30:00.000Z"
+    "reason": "Product damaged"
   }
 }

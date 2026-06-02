@@ -4,36 +4,27 @@
   "data": [
     {
       "id": 1,
-      "name": "Standard Delivery",
-      "code": "standard",
-      "charge": 60,
-      "estimated_days": "2-4 days",
-      "description": "Regular delivery inside Dhaka",
-      "city": "Dhaka",
-      "area": "Mirpur",
-      "is_available": true
+      "name": "Inside Dhaka",
+      "description": "Delivery within Dhaka city",
+      "delivery_time": "1-2 business days",
+      "fee": 80,
+      "is_enabled": true
     },
     {
       "id": 2,
-      "name": "Express Delivery",
-      "code": "express",
-      "charge": 120,
-      "estimated_days": "1-2 days",
-      "description": "Fast delivery inside selected areas",
-      "city": "Dhaka",
-      "area": "Mirpur",
-      "is_available": true
+      "name": "Outside Dhaka",
+      "description": "Nationwide delivery outside Dhaka",
+      "delivery_time": "2-5 business days",
+      "fee": 130,
+      "is_enabled": true
     },
     {
       "id": 3,
-      "name": "Outside Dhaka Delivery",
-      "code": "outside_dhaka",
-      "charge": 150,
-      "estimated_days": "3-5 days",
-      "description": "Delivery outside Dhaka city",
-      "city": "Outside Dhaka",
-      "area": null,
-      "is_available": true
+      "name": "Express Dhaka",
+      "description": "Same-day delivery for selected areas",
+      "delivery_time": "Same day",
+      "fee": 150,
+      "is_enabled": true
     }
   ]
 }

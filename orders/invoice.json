@@ -1,11 +1,68 @@
 {
   "success": true,
-  "message": "Invoice generated successfully",
+  "message": "Invoice fetched successfully",
   "data": {
-    "order_id": 1001,
-    "order_number": "ORD-20260518-1001",
-    "invoice_number": "INV-20260518-1001",
-    "invoice_url": "https://your-username.github.io/ecommerce-demo-json-api/invoices/invoice-1001.pdf",
-    "generated_at": "2026-05-18T10:40:00.000Z"
+    "invoice_number": "INV-20260601-1001",
+    "order": {
+      "id": 1001,
+      "order_number": "ORD-20260601-1001",
+      "user_id": 1,
+      "status": "pending",
+      "payment_status": "unpaid",
+      "payment_method": "cod",
+      "items": [
+        {
+          "id": 101,
+          "product_id": 101,
+          "variant_id": 1011,
+          "name": "Low pH Good Morning Gel Cleanser",
+          "slug": "low-ph-good-morning-gel-cleanser",
+          "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+          "variant_name": "150 ml",
+          "price": 1250,
+          "regular_price": 1450,
+          "quantity": 1,
+          "subtotal": 1250
+        },
+        {
+          "id": 104,
+          "product_id": 104,
+          "variant_id": 1041,
+          "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+          "slug": "birch-juice-moisturizing-sun-cream-spf50",
+          "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+          "variant_name": "50 ml",
+          "price": 1750,
+          "regular_price": 1950,
+          "quantity": 1,
+          "subtotal": 1750
+        }
+      ],
+      "items_count": 2,
+      "pricing": {
+        "subtotal": 3000,
+        "discount": 0,
+        "delivery_fee": 80,
+        "tax": 0,
+        "total": 3080,
+        "currency": "BDT"
+      },
+      "shipping_address": {
+        "id": 1,
+        "user_id": 1,
+        "name": "Ayesha Rahman",
+        "phone": "+8801700000000",
+        "address_line": "House 12, Road 5, Mirpur DOHS",
+        "city": "Dhaka",
+        "area": "Mirpur",
+        "postal_code": "1216",
+        "country": "Bangladesh",
+        "type": "home",
+        "is_default": true
+      },
+      "created_at": "2026-06-01T09:30:00.000Z",
+      "updated_at": "2026-06-02T00:00:00.000Z"
+    },
+    "download_url": "https://cdn.example.com/kbeauty/invoices/inv-20260601-1001.pdf"
   }
 }

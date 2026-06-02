@@ -1,13 +1,10 @@
 {
   "success": true,
-  "message": "Tracking information updated successfully",
+  "message": "Tracking updated successfully",
   "data": {
     "order_id": 1001,
-    "order_number": "ORD-20260518-1001",
-    "courier_name": "Pathao Courier",
-    "tracking_number": "TRK123456789",
-    "tracking_url": "https://courier.example.com/track/TRK123456789",
-    "estimated_delivery_date": "2026-05-22",
-    "updated_at": "2026-05-18T12:30:00.000Z"
+    "tracking_number": "KB-TRACK-1001",
+    "courier": "Pathao Courier",
+    "status": "shipped"
   }
 }

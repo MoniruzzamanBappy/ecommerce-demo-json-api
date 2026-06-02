@@ -5,32 +5,33 @@
     "items": [
       {
         "id": 1,
-        "ticket_number": "TKT-1001",
-        "subject": "Order issue",
+        "ticket_number": "TCK-20260601-001",
+        "user_id": 1,
+        "subject": "Question about sunscreen texture",
         "status": "open",
         "priority": "medium",
-        "order_id": 1001,
-        "last_message": "I received the wrong product.",
-        "created_at": "2026-05-18T09:30:00.000Z",
-        "updated_at": "2026-05-18T09:30:00.000Z"
-      },
-      {
-        "id": 2,
-        "ticket_number": "TKT-1002",
-        "subject": "Payment issue",
-        "status": "in_progress",
-        "priority": "high",
-        "order_id": 1002,
-        "last_message": "Payment was deducted but order is not confirmed.",
-        "created_at": "2026-05-17T12:00:00.000Z",
-        "updated_at": "2026-05-17T12:30:00.000Z"
+        "messages": [
+          {
+            "id": 1,
+            "sender": "customer",
+            "message": "Is Round Lab sunscreen good under makeup?",
+            "created_at": "2026-06-01T12:00:00.000Z"
+          },
+          {
+            "id": 2,
+            "sender": "support",
+            "message": "Yes, it has a lightweight finish suitable for daily wear.",
+            "created_at": "2026-06-01T12:20:00.000Z"
+          }
+        ],
+        "created_at": "2026-06-01T12:00:00.000Z"
       }
     ],
     "pagination": {
-      "page": 1,
-      "limit": 10,
-      "total_items": 2,
-      "total_pages": 1
+      "current_page": 1,
+      "per_page": 10,
+      "total": 1,
+      "last_page": 1
     }
   }
 }

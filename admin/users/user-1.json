@@ -3,42 +3,317 @@
   "message": "User details fetched successfully",
   "data": {
     "id": 1,
-    "username": "rahim123",
-    "email": "rahim@example.com",
-    "first_name": "Rahim",
-    "last_name": "Uddin",
-    "display_name": "Rahim Uddin",
-    "avatar_url": "https://picsum.photos/200/200?random=201",
-    "phone_number": "+8801712345678",
+    "name": "Ayesha Rahman",
+    "email": "ayesha@example.com",
+    "phone": "+8801700000000",
+    "avatar_url": "https://cdn.example.com/kbeauty/users/ayesha.jpg",
     "role": "customer",
     "status": "active",
     "email_verified": true,
-    "last_login_at": "2026-05-18T09:00:00.000Z",
-    "total_orders": 12,
-    "total_spent": 25000,
+    "created_at": "2026-05-01T10:00:00.000Z",
     "addresses": [
       {
         "id": 1,
-        "name": "Rahim Uddin",
-        "phone": "+8801712345678",
-        "division": "Dhaka",
+        "user_id": 1,
+        "name": "Ayesha Rahman",
+        "phone": "+8801700000000",
+        "address_line": "House 12, Road 5, Mirpur DOHS",
         "city": "Dhaka",
         "area": "Mirpur",
-        "address_line": "House 10, Road 5, Mirpur 10",
+        "postal_code": "1216",
+        "country": "Bangladesh",
+        "type": "home",
         "is_default": true
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "name": "Ayesha Rahman",
+        "phone": "+8801700000000",
+        "address_line": "Bashundhara R/A, Block C",
+        "city": "Dhaka",
+        "area": "Bashundhara",
+        "postal_code": "1229",
+        "country": "Bangladesh",
+        "type": "office",
+        "is_default": false
       }
     ],
-    "recent_orders": [
+    "orders": [
       {
         "id": 1001,
-        "order_number": "ORD-20260518-1001",
+        "order_number": "ORD-20260601-1001",
+        "user_id": 1,
         "status": "pending",
         "payment_status": "unpaid",
-        "total": 2037,
-        "created_at": "2026-05-18T09:30:00.000Z"
+        "payment_method": "cod",
+        "items": [
+          {
+            "id": 101,
+            "product_id": 101,
+            "variant_id": 1011,
+            "name": "Low pH Good Morning Gel Cleanser",
+            "slug": "low-ph-good-morning-gel-cleanser",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+            "variant_name": "150 ml",
+            "price": 1250,
+            "regular_price": 1450,
+            "quantity": 1,
+            "subtotal": 1250
+          },
+          {
+            "id": 104,
+            "product_id": 104,
+            "variant_id": 1041,
+            "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+            "slug": "birch-juice-moisturizing-sun-cream-spf50",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+            "variant_name": "50 ml",
+            "price": 1750,
+            "regular_price": 1950,
+            "quantity": 1,
+            "subtotal": 1750
+          }
+        ],
+        "items_count": 2,
+        "pricing": {
+          "subtotal": 3000,
+          "discount": 0,
+          "delivery_fee": 80,
+          "tax": 0,
+          "total": 3080,
+          "currency": "BDT"
+        },
+        "shipping_address": {
+          "id": 1,
+          "user_id": 1,
+          "name": "Ayesha Rahman",
+          "phone": "+8801700000000",
+          "address_line": "House 12, Road 5, Mirpur DOHS",
+          "city": "Dhaka",
+          "area": "Mirpur",
+          "postal_code": "1216",
+          "country": "Bangladesh",
+          "type": "home",
+          "is_default": true
+        },
+        "created_at": "2026-06-01T09:30:00.000Z",
+        "updated_at": "2026-06-02T00:00:00.000Z"
+      },
+      {
+        "id": 1002,
+        "order_number": "ORD-20260602-1002",
+        "user_id": 1,
+        "status": "delivered",
+        "payment_status": "paid",
+        "payment_method": "bkash",
+        "items": [
+          {
+            "id": 102,
+            "product_id": 102,
+            "variant_id": 1021,
+            "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+            "slug": "glow-deep-serum-rice-alpha-arbutin",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+            "variant_name": "30 ml",
+            "price": 1650,
+            "regular_price": 1850,
+            "quantity": 1,
+            "subtotal": 1650
+          }
+        ],
+        "items_count": 1,
+        "pricing": {
+          "subtotal": 1650,
+          "discount": 0,
+          "delivery_fee": 80,
+          "tax": 0,
+          "total": 1730,
+          "currency": "BDT"
+        },
+        "shipping_address": {
+          "id": 1,
+          "user_id": 1,
+          "name": "Ayesha Rahman",
+          "phone": "+8801700000000",
+          "address_line": "House 12, Road 5, Mirpur DOHS",
+          "city": "Dhaka",
+          "area": "Mirpur",
+          "postal_code": "1216",
+          "country": "Bangladesh",
+          "type": "home",
+          "is_default": true
+        },
+        "created_at": "2026-06-02T09:30:00.000Z",
+        "updated_at": "2026-06-02T00:00:00.000Z"
+      },
+      {
+        "id": 1003,
+        "order_number": "ORD-20260603-1003",
+        "user_id": 1,
+        "status": "processing",
+        "payment_status": "paid",
+        "payment_method": "sslcommerz",
+        "items": [
+          {
+            "id": 105,
+            "product_id": 105,
+            "variant_id": 1051,
+            "name": "Madagascar Centella Ampoule",
+            "slug": "madagascar-centella-ampoule",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
+            "variant_name": "55 ml",
+            "price": 1550,
+            "regular_price": 1750,
+            "quantity": 1,
+            "subtotal": 1550
+          },
+          {
+            "id": 106,
+            "product_id": 106,
+            "variant_id": 1061,
+            "name": "Relief Sun Rice + Probiotics SPF50+",
+            "slug": "relief-sun-rice-probiotics-spf50",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+            "variant_name": "50 ml",
+            "price": 1850,
+            "regular_price": 2050,
+            "quantity": 1,
+            "subtotal": 1850
+          },
+          {
+            "id": 108,
+            "product_id": 108,
+            "variant_id": 1081,
+            "name": "Lip Sleeping Mask Berry",
+            "slug": "lip-sleeping-mask-berry",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+            "variant_name": "20 g",
+            "price": 1590,
+            "regular_price": 1750,
+            "quantity": 1,
+            "subtotal": 1590
+          }
+        ],
+        "items_count": 3,
+        "pricing": {
+          "subtotal": 4990,
+          "discount": 0,
+          "delivery_fee": 80,
+          "tax": 0,
+          "total": 5070,
+          "currency": "BDT"
+        },
+        "shipping_address": {
+          "id": 1,
+          "user_id": 1,
+          "name": "Ayesha Rahman",
+          "phone": "+8801700000000",
+          "address_line": "House 12, Road 5, Mirpur DOHS",
+          "city": "Dhaka",
+          "area": "Mirpur",
+          "postal_code": "1216",
+          "country": "Bangladesh",
+          "type": "home",
+          "is_default": true
+        },
+        "created_at": "2026-06-03T09:30:00.000Z",
+        "updated_at": "2026-06-02T00:00:00.000Z"
+      },
+      {
+        "id": 1004,
+        "order_number": "ORD-20260604-1004",
+        "user_id": 1,
+        "status": "shipped",
+        "payment_status": "paid",
+        "payment_method": "nagad",
+        "items": [
+          {
+            "id": 112,
+            "product_id": 112,
+            "variant_id": 1121,
+            "name": "Ginseng Cleansing Oil",
+            "slug": "ginseng-cleansing-oil",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+            "variant_name": "210 ml",
+            "price": 2100,
+            "regular_price": 2300,
+            "quantity": 1,
+            "subtotal": 2100
+          }
+        ],
+        "items_count": 1,
+        "pricing": {
+          "subtotal": 2100,
+          "discount": 0,
+          "delivery_fee": 80,
+          "tax": 0,
+          "total": 2180,
+          "currency": "BDT"
+        },
+        "shipping_address": {
+          "id": 1,
+          "user_id": 1,
+          "name": "Ayesha Rahman",
+          "phone": "+8801700000000",
+          "address_line": "House 12, Road 5, Mirpur DOHS",
+          "city": "Dhaka",
+          "area": "Mirpur",
+          "postal_code": "1216",
+          "country": "Bangladesh",
+          "type": "home",
+          "is_default": true
+        },
+        "created_at": "2026-06-04T09:30:00.000Z",
+        "updated_at": "2026-06-02T00:00:00.000Z"
+      },
+      {
+        "id": 1005,
+        "order_number": "ORD-20260605-1005",
+        "user_id": 1,
+        "status": "cancelled",
+        "payment_status": "unpaid",
+        "payment_method": "cod",
+        "items": [
+          {
+            "id": 110,
+            "product_id": 110,
+            "variant_id": 1101,
+            "name": "Green Tea Seed Hyaluronic Sheet Mask Set",
+            "slug": "green-tea-seed-hyaluronic-sheet-mask-set",
+            "thumbnail": "https://cdn.example.com/kbeauty/products/green-tea-seed-hyaluronic-sheet-mask-set-thumb.jpg",
+            "variant_name": "10 sheets",
+            "price": 850,
+            "regular_price": 990,
+            "quantity": 2,
+            "subtotal": 1700
+          }
+        ],
+        "items_count": 2,
+        "pricing": {
+          "subtotal": 1700,
+          "discount": 0,
+          "delivery_fee": 80,
+          "tax": 0,
+          "total": 1780,
+          "currency": "BDT"
+        },
+        "shipping_address": {
+          "id": 1,
+          "user_id": 1,
+          "name": "Ayesha Rahman",
+          "phone": "+8801700000000",
+          "address_line": "House 12, Road 5, Mirpur DOHS",
+          "city": "Dhaka",
+          "area": "Mirpur",
+          "postal_code": "1216",
+          "country": "Bangladesh",
+          "type": "home",
+          "is_default": true
+        },
+        "created_at": "2026-06-05T09:30:00.000Z",
+        "updated_at": "2026-06-02T00:00:00.000Z"
       }
-    ],
-    "created_at": "2026-05-18T08:30:00.000Z",
-    "updated_at": "2026-05-18T09:00:00.000Z"
+    ]
   }
 }

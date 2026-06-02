@@ -5,314 +5,74 @@
     {
       "id": 1,
       "parent_id": null,
-      "name": "Fashion",
-      "slug": "fashion",
-      "description": "Latest fashion products for men and women",
-      "image_url": "https://picsum.photos/300/300?random=3",
-      "status": "active",
-      "children": [
-        {
-          "id": 5,
-          "parent_id": 1,
-          "name": "Men",
-          "slug": "men",
-          "image_url": "https://picsum.photos/300/300?random=31",
-          "status": "active"
-        },
-        {
-          "id": 6,
-          "parent_id": 1,
-          "name": "Women",
-          "slug": "women",
-          "image_url": "https://picsum.photos/300/300?random=32",
-          "status": "active"
-        },
-        {
-          "id": 14,
-          "parent_id": 1,
-          "name": "Kids Fashion",
-          "slug": "kids-fashion",
-          "image_url": "https://picsum.photos/300/300?random=42",
-          "status": "active"
-        },
-        {
-          "id": 15,
-          "parent_id": 1,
-          "name": "Ethnic Wear",
-          "slug": "ethnic-wear",
-          "image_url": "https://picsum.photos/300/300?random=43",
-          "status": "active"
-        },
-        {
-          "id": 16,
-          "parent_id": 1,
-          "name": "Winter Wear",
-          "slug": "winter-wear",
-          "image_url": "https://picsum.photos/300/300?random=44",
-          "status": "active"
-        },
-        {
-          "id": 17,
-          "parent_id": 1,
-          "name": "Sportswear",
-          "slug": "sportswear",
-          "image_url": "https://picsum.photos/300/300?random=45",
-          "status": "active"
-        }
-      ]
+      "name": "Cleansers",
+      "slug": "cleansers",
+      "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/cleansers.jpg",
+      "status": "active"
     },
     {
       "id": 2,
       "parent_id": null,
-      "name": "Electronics",
-      "slug": "electronics",
-      "description": "Mobile, gadgets, and electronics",
-      "image_url": "https://picsum.photos/300/300?random=4",
-      "status": "active",
-      "children": [
-        {
-          "id": 7,
-          "parent_id": 2,
-          "name": "Smart Watches",
-          "slug": "smart-watches",
-          "image_url": "https://picsum.photos/300/300?random=33",
-          "status": "active"
-        },
-        {
-          "id": 18,
-          "parent_id": 2,
-          "name": "Mobile Phones",
-          "slug": "mobile-phones",
-          "image_url": "https://picsum.photos/300/300?random=47",
-          "status": "active"
-        },
-        {
-          "id": 19,
-          "parent_id": 2,
-          "name": "Headphones",
-          "slug": "headphones",
-          "image_url": "https://picsum.photos/300/300?random=48",
-          "status": "active"
-        },
-        {
-          "id": 20,
-          "parent_id": 2,
-          "name": "Computer Accessories",
-          "slug": "computer-accessories",
-          "image_url": "https://picsum.photos/300/300?random=49",
-          "status": "active"
-        }
-      ]
+      "name": "Toners & Essences",
+      "slug": "toners-essences",
+      "description": "Hydrating toners, calming essences, and first treatment products.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/toners-essences.jpg",
+      "status": "active"
     },
     {
       "id": 3,
       "parent_id": null,
-      "name": "Shoes",
-      "slug": "shoes",
-      "description": "Comfortable shoes for everyone",
-      "image_url": "https://picsum.photos/300/300?random=5",
-      "status": "active",
-      "children": [
-        {
-          "id": 21,
-          "parent_id": 3,
-          "name": "Men Shoes",
-          "slug": "men-shoes",
-          "image_url": "https://picsum.photos/300/300?random=51",
-          "status": "active"
-        },
-        {
-          "id": 22,
-          "parent_id": 3,
-          "name": "Women Shoes",
-          "slug": "women-shoes",
-          "image_url": "https://picsum.photos/300/300?random=52",
-          "status": "active"
-        },
-        {
-          "id": 23,
-          "parent_id": 3,
-          "name": "Running Shoes",
-          "slug": "running-shoes",
-          "image_url": "https://picsum.photos/300/300?random=53",
-          "status": "active"
-        }
-      ]
+      "name": "Serums & Ampoules",
+      "slug": "serums-ampoules",
+      "description": "Targeted treatments for glow, acne, spots, pores, and barrier repair.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/serums-ampoules.jpg",
+      "status": "active"
     },
     {
       "id": 4,
       "parent_id": null,
-      "name": "Accessories",
-      "slug": "accessories",
-      "description": "Daily accessories and lifestyle items",
-      "image_url": "https://picsum.photos/300/300?random=6",
-      "status": "active",
-      "children": [
-        {
-          "id": 24,
-          "parent_id": 4,
-          "name": "Bags",
-          "slug": "bags",
-          "image_url": "https://picsum.photos/300/300?random=55",
-          "status": "active"
-        },
-        {
-          "id": 25,
-          "parent_id": 4,
-          "name": "Wallets",
-          "slug": "wallets",
-          "image_url": "https://picsum.photos/300/300?random=56",
-          "status": "active"
-        },
-        {
-          "id": 26,
-          "parent_id": 4,
-          "name": "Sunglasses",
-          "slug": "sunglasses",
-          "image_url": "https://picsum.photos/300/300?random=57",
-          "status": "active"
-        }
-      ]
+      "name": "Moisturizers",
+      "slug": "moisturizers",
+      "description": "Creams, gels, lotions, and sleeping masks for daily hydration.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/moisturizers.jpg",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "parent_id": null,
+      "name": "Sunscreens",
+      "slug": "sunscreens",
+      "description": "Lightweight Korean SPF for daily UV protection.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/sunscreens.jpg",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "parent_id": null,
+      "name": "Masks & Treatments",
+      "slug": "masks-treatments",
+      "description": "Sheet masks, wash-off masks, and overnight treatments.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/masks-treatments.jpg",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "parent_id": null,
+      "name": "Exfoliators",
+      "slug": "exfoliators",
+      "description": "Gentle AHA, BHA, PHA, and peeling gels.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/exfoliators.jpg",
+      "status": "active"
     },
     {
       "id": 8,
       "parent_id": null,
-      "name": "Home & Living",
-      "slug": "home-living",
-      "description": "Useful home, kitchen, and lifestyle products",
-      "image_url": "https://picsum.photos/300/300?random=58",
-      "status": "active",
-      "children": [
-        {
-          "id": 27,
-          "parent_id": 8,
-          "name": "Kitchen",
-          "slug": "kitchen",
-          "image_url": "https://picsum.photos/300/300?random=60",
-          "status": "active"
-        },
-        {
-          "id": 28,
-          "parent_id": 8,
-          "name": "Decor",
-          "slug": "decor",
-          "image_url": "https://picsum.photos/300/300?random=61",
-          "status": "active"
-        },
-        {
-          "id": 29,
-          "parent_id": 8,
-          "name": "Storage",
-          "slug": "storage",
-          "image_url": "https://picsum.photos/300/300?random=62",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "parent_id": null,
-      "name": "Beauty & Personal Care",
-      "slug": "beauty-personal-care",
-      "description": "Beauty, grooming, and personal care essentials",
-      "image_url": "https://picsum.photos/300/300?random=63",
-      "status": "active",
-      "children": [
-        {
-          "id": 30,
-          "parent_id": 9,
-          "name": "Skin Care",
-          "slug": "skin-care",
-          "image_url": "https://picsum.photos/300/300?random=65",
-          "status": "active"
-        },
-        {
-          "id": 31,
-          "parent_id": 9,
-          "name": "Hair Care",
-          "slug": "hair-care",
-          "image_url": "https://picsum.photos/300/300?random=66",
-          "status": "active"
-        },
-        {
-          "id": 32,
-          "parent_id": 9,
-          "name": "Fragrance",
-          "slug": "fragrance",
-          "image_url": "https://picsum.photos/300/300?random=67",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "parent_id": null,
-      "name": "Sports & Outdoors",
-      "slug": "sports-outdoors",
-      "description": "Sports gear, activewear, and outdoor essentials",
-      "image_url": "https://picsum.photos/300/300?random=68",
-      "status": "active",
-      "children": [
-        {
-          "id": 33,
-          "parent_id": 10,
-          "name": "Fitness",
-          "slug": "fitness",
-          "image_url": "https://picsum.photos/300/300?random=70",
-          "status": "active"
-        },
-        {
-          "id": 34,
-          "parent_id": 10,
-          "name": "Cycling",
-          "slug": "cycling",
-          "image_url": "https://picsum.photos/300/300?random=71",
-          "status": "active"
-        },
-        {
-          "id": 35,
-          "parent_id": 10,
-          "name": "Outdoor Gear",
-          "slug": "outdoor-gear",
-          "image_url": "https://picsum.photos/300/300?random=72",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "parent_id": null,
-      "name": "Books & Stationery",
-      "slug": "books-stationery",
-      "description": "Books, notebooks, pens, and office stationery",
-      "image_url": "https://picsum.photos/300/300?random=73",
-      "status": "active",
-      "children": [
-        {
-          "id": 36,
-          "parent_id": 11,
-          "name": "Books",
-          "slug": "books",
-          "image_url": "https://picsum.photos/300/300?random=75",
-          "status": "active"
-        },
-        {
-          "id": 37,
-          "parent_id": 11,
-          "name": "Notebooks",
-          "slug": "notebooks",
-          "image_url": "https://picsum.photos/300/300?random=76",
-          "status": "active"
-        },
-        {
-          "id": 38,
-          "parent_id": 11,
-          "name": "Office Supplies",
-          "slug": "office-supplies",
-          "image_url": "https://picsum.photos/300/300?random=77",
-          "status": "active"
-        }
-      ]
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care",
+      "description": "Eye creams, lip masks, and targeted care essentials.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/eye-lip-care.jpg",
+      "status": "active"
     }
   ]
 }

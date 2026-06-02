@@ -2,26 +2,78 @@
   "success": true,
   "message": "Item added to cart successfully",
   "data": {
-    "cart_item": {
-      "id": 113,
-      "product_id": 113,
-      "variant_id": 33,
-      "name": "Premium Sunglasses",
-      "thumbnail": "https://picsum.photos/400/400?random=23",
-      "variant_name": "Black Frame",
-      "price": 899,
-      "quantity": 1,
-      "subtotal": 899,
-      "stock_status": "in_stock"
+    "id": 1,
+    "user_id": 1,
+    "items": [
+      {
+        "id": 1,
+        "product_id": 101,
+        "variant_id": 1011,
+        "name": "Low pH Good Morning Gel Cleanser",
+        "slug": "low-ph-good-morning-gel-cleanser",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "size": "150 ml",
+        "color": null,
+        "variant_name": "150 ml",
+        "price": 1250,
+        "regular_price": 1450,
+        "quantity": 2,
+        "stock_status": "in_stock",
+        "available_stock": 35,
+        "subtotal": 2500
+      },
+      {
+        "id": 2,
+        "product_id": 104,
+        "variant_id": 1041,
+        "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+        "slug": "birch-juice-moisturizing-sun-cream-spf50",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "size": "50 ml",
+        "color": null,
+        "variant_name": "50 ml",
+        "price": 1750,
+        "regular_price": 1950,
+        "quantity": 1,
+        "stock_status": "in_stock",
+        "available_stock": 22,
+        "subtotal": 1750
+      },
+      {
+        "id": 3,
+        "product_id": 108,
+        "variant_id": 1081,
+        "name": "Lip Sleeping Mask Berry",
+        "slug": "lip-sleeping-mask-berry",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+        "size": "20 g",
+        "color": null,
+        "variant_name": "20 g",
+        "price": 1590,
+        "regular_price": 1750,
+        "quantity": 1,
+        "stock_status": "in_stock",
+        "available_stock": 34,
+        "subtotal": 1590
+      }
+    ],
+    "coupon": {
+      "id": 2,
+      "code": "GLOW250",
+      "type": "fixed",
+      "value": 250,
+      "minimum_order": 2500,
+      "max_discount": 250,
+      "status": "active"
     },
-    "cart_count": 13,
     "summary": {
-      "subtotal": 24182,
-      "discount": 2418,
-      "shipping_charge": 60,
+      "subtotal": 5840,
+      "discount": 250,
+      "delivery_fee": 80,
       "tax": 0,
-      "total": 21824,
-      "total_items": 18
+      "total": 5670,
+      "currency": "BDT",
+      "items_count": 4
     }
   }
 }

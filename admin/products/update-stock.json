@@ -3,18 +3,7 @@
   "message": "Product stock updated successfully",
   "data": {
     "product_id": 101,
-    "stock": 100,
-    "stock_status": "in_stock",
-    "variant_stocks": [
-      {
-        "variant_id": 1,
-        "stock": 40
-      },
-      {
-        "variant_id": 2,
-        "stock": 60
-      }
-    ],
-    "updated_at": "2026-05-18T12:00:00.000Z"
+    "stock": 42,
+    "stock_status": "in_stock"
   }
 }

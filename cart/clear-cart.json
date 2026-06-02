@@ -2,17 +2,17 @@
   "success": true,
   "message": "Cart cleared successfully",
   "data": {
-    "cart_id": 1,
+    "id": 1,
+    "user_id": 1,
     "items": [],
-    "removed_items_count": 12,
     "summary": {
       "subtotal": 0,
       "discount": 0,
-      "shipping_charge": 0,
+      "delivery_fee": 0,
       "tax": 0,
       "total": 0,
-      "total_items": 0
-    },
-    "cleared_at": "2026-05-18T11:45:00.000Z"
+      "currency": "BDT",
+      "items_count": 0
+    }
   }
 }

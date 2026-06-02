@@ -5,417 +5,65 @@
     "items": [
       {
         "id": 1001,
-        "order_number": "ORD-20260518-1001",
-        "customer": {
-          "id": 1,
-          "name": "Rahim Uddin",
-          "email": "rahim@example.com",
-          "phone": "+8801712345678"
-        },
+        "order_number": "ORD-20260601-1001",
+        "customer": "Ayesha Rahman",
         "status": "pending",
         "payment_status": "unpaid",
         "payment_method": "cod",
-        "total": 2037,
-        "items_count": 3,
-        "created_at": "2026-05-18T09:30:00.000Z"
+        "total": 3080,
+        "items_count": 2,
+        "created_at": "2026-06-01T09:30:00.000Z"
       },
       {
         "id": 1002,
-        "order_number": "ORD-20260518-1002",
-        "customer": {
-          "id": 2,
-          "name": "Nusrat Jahan",
-          "email": "nusrat@example.com",
-          "phone": "+8801812345678"
-        },
+        "order_number": "ORD-20260602-1002",
+        "customer": "Ayesha Rahman",
         "status": "delivered",
         "payment_status": "paid",
         "payment_method": "bkash",
-        "total": 2199,
+        "total": 1730,
         "items_count": 1,
-        "created_at": "2026-05-17T11:20:00.000Z"
+        "created_at": "2026-06-02T09:30:00.000Z"
       },
       {
         "id": 1003,
-        "order_number": "ORD-20260518-1003",
-        "customer": {
-          "id": 3,
-          "name": "Tanvir Hasan",
-          "email": "tanvir@example.com",
-          "phone": "+8801912345678"
-        },
+        "order_number": "ORD-20260603-1003",
+        "customer": "Ayesha Rahman",
         "status": "processing",
         "payment_status": "paid",
         "payment_method": "sslcommerz",
-        "total": 5186,
-        "items_count": 4,
-        "created_at": "2026-05-18T12:10:00.000Z"
+        "total": 5070,
+        "items_count": 3,
+        "created_at": "2026-06-03T09:30:00.000Z"
       },
       {
         "id": 1004,
-        "order_number": "ORD-20260517-1004",
-        "customer": {
-          "id": 4,
-          "name": "Ayesha Akter",
-          "email": "ayesha@example.com",
-          "phone": "+8801612345678"
-        },
+        "order_number": "ORD-20260604-1004",
+        "customer": "Ayesha Rahman",
         "status": "shipped",
         "payment_status": "paid",
         "payment_method": "nagad",
-        "total": 3499,
+        "total": 2180,
         "items_count": 1,
-        "created_at": "2026-05-17T15:35:00.000Z"
+        "created_at": "2026-06-04T09:30:00.000Z"
       },
       {
         "id": 1005,
-        "order_number": "ORD-20260517-1005",
-        "customer": {
-          "id": 5,
-          "name": "Sabbir Ahmed",
-          "email": "sabbir@example.com",
-          "phone": "+8801512345678"
-        },
+        "order_number": "ORD-20260605-1005",
+        "customer": "Ayesha Rahman",
         "status": "cancelled",
         "payment_status": "unpaid",
         "payment_method": "cod",
-        "total": 1299,
-        "items_count": 1,
-        "created_at": "2026-05-17T18:45:00.000Z"
-      },
-      {
-        "id": 1006,
-        "order_number": "ORD-20260516-1006",
-        "customer": {
-          "id": 6,
-          "name": "Mim Chowdhury",
-          "email": "mim@example.com",
-          "phone": "+8801312345678"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "card",
-        "total": 7695,
-        "items_count": 5,
-        "created_at": "2026-05-16T10:00:00.000Z"
-      },
-      {
-        "id": 1007,
-        "order_number": "ORD-20260516-1007",
-        "customer": {
-          "id": 7,
-          "name": "Farhan Islam",
-          "email": "farhan@example.com",
-          "phone": "+8801412345678"
-        },
-        "status": "returned",
-        "payment_status": "refunded",
-        "payment_method": "bkash",
-        "total": 1799,
-        "items_count": 1,
-        "created_at": "2026-05-16T18:40:00.000Z"
-      },
-      {
-        "id": 1008,
-        "order_number": "ORD-20260515-1008",
-        "customer": {
-          "id": 8,
-          "name": "Jannatul Ferdous",
-          "email": "jannatul@example.com",
-          "phone": "+8801811122233"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "cod",
-        "total": 4297,
-        "items_count": 3,
-        "created_at": "2026-05-15T09:15:00.000Z"
-      },
-      {
-        "id": 1009,
-        "order_number": "ORD-20260515-1009",
-        "customer": {
-          "id": 9,
-          "name": "Imran Hossain",
-          "email": "imran@example.com",
-          "phone": "+8801711122233"
-        },
-        "status": "refunded",
-        "payment_status": "refunded",
-        "payment_method": "sslcommerz",
-        "total": 2499,
-        "items_count": 1,
-        "created_at": "2026-05-15T20:05:00.000Z"
-      },
-      {
-        "id": 1010,
-        "order_number": "ORD-20260514-1010",
-        "customer": {
-          "id": 10,
-          "name": "Samia Rahman",
-          "email": "samia@example.com",
-          "phone": "+8801911122233"
-        },
-        "status": "confirmed",
-        "payment_status": "pending",
-        "payment_method": "rocket",
-        "total": 3197,
+        "total": 1780,
         "items_count": 2,
-        "created_at": "2026-05-14T13:55:00.000Z"
-      },
-      {
-        "id": 1011,
-        "order_number": "ORD-20260514-1011",
-        "customer": {
-          "id": 11,
-          "name": "Rafiq Islam",
-          "email": "rafiq@example.com",
-          "phone": "+8801719988776"
-        },
-        "status": "processing",
-        "payment_status": "paid",
-        "payment_method": "bkash",
-        "total": 899,
-        "items_count": 1,
-        "created_at": "2026-05-14T16:20:00.000Z"
-      },
-      {
-        "id": 1012,
-        "order_number": "ORD-20260513-1012",
-        "customer": {
-          "id": 12,
-          "name": "Sadia Islam",
-          "email": "sadia@example.com",
-          "phone": "+8801819988776"
-        },
-        "status": "pending",
-        "payment_status": "unpaid",
-        "payment_method": "cod",
-        "total": 5998,
-        "items_count": 2,
-        "created_at": "2026-05-13T15:10:00.000Z"
-      },
-      {
-        "id": 1013,
-        "order_number": "ORD-20260513-1013",
-        "customer": {
-          "id": 13,
-          "name": "Hasan Mahmud",
-          "email": "hasan@example.com",
-          "phone": "+8801919988776"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "nagad",
-        "total": 1499,
-        "items_count": 1,
-        "created_at": "2026-05-13T18:25:00.000Z"
-      },
-      {
-        "id": 1014,
-        "order_number": "ORD-20260512-1014",
-        "customer": {
-          "id": 14,
-          "name": "Tania Sultana",
-          "email": "tania@example.com",
-          "phone": "+8801619988776"
-        },
-        "status": "shipped",
-        "payment_status": "paid",
-        "payment_method": "card",
-        "total": 2899,
-        "items_count": 1,
-        "created_at": "2026-05-12T11:30:00.000Z"
-      },
-      {
-        "id": 1015,
-        "order_number": "ORD-20260512-1015",
-        "customer": {
-          "id": 15,
-          "name": "Mehedi Hasan",
-          "email": "mehedi@example.com",
-          "phone": "+8801519988776"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "bkash",
-        "total": 4797,
-        "items_count": 3,
-        "created_at": "2026-05-12T14:45:00.000Z"
-      },
-      {
-        "id": 1016,
-        "order_number": "ORD-20260511-1016",
-        "customer": {
-          "id": 16,
-          "name": "Nabila Rahman",
-          "email": "nabila@example.com",
-          "phone": "+8801319988776"
-        },
-        "status": "cancelled",
-        "payment_status": "refunded",
-        "payment_method": "sslcommerz",
-        "total": 2199,
-        "items_count": 1,
-        "created_at": "2026-05-11T09:50:00.000Z"
-      },
-      {
-        "id": 1017,
-        "order_number": "ORD-20260511-1017",
-        "customer": {
-          "id": 17,
-          "name": "Arif Hossain",
-          "email": "arif@example.com",
-          "phone": "+8801419988776"
-        },
-        "status": "processing",
-        "payment_status": "paid",
-        "payment_method": "rocket",
-        "total": 6999,
-        "items_count": 4,
-        "created_at": "2026-05-11T17:35:00.000Z"
-      },
-      {
-        "id": 1018,
-        "order_number": "ORD-20260510-1018",
-        "customer": {
-          "id": 18,
-          "name": "Sharmin Akter",
-          "email": "sharmin@example.com",
-          "phone": "+8801718877665"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "cod",
-        "total": 999,
-        "items_count": 1,
-        "created_at": "2026-05-10T12:05:00.000Z"
-      },
-      {
-        "id": 1019,
-        "order_number": "ORD-20260510-1019",
-        "customer": {
-          "id": 19,
-          "name": "Kamrul Hasan",
-          "email": "kamrul@example.com",
-          "phone": "+8801818877665"
-        },
-        "status": "confirmed",
-        "payment_status": "paid",
-        "payment_method": "bkash",
-        "total": 3898,
-        "items_count": 2,
-        "created_at": "2026-05-10T19:15:00.000Z"
-      },
-      {
-        "id": 1020,
-        "order_number": "ORD-20260509-1020",
-        "customer": {
-          "id": 20,
-          "name": "Rima Akter",
-          "email": "rima@example.com",
-          "phone": "+8801918877665"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "nagad",
-        "total": 1599,
-        "items_count": 1,
-        "created_at": "2026-05-09T08:40:00.000Z"
-      },
-      {
-        "id": 1021,
-        "order_number": "ORD-20260509-1021",
-        "customer": {
-          "id": 21,
-          "name": "Nayeem Ahmed",
-          "email": "nayeem@example.com",
-          "phone": "+8801618877665"
-        },
-        "status": "pending",
-        "payment_status": "unpaid",
-        "payment_method": "cod",
-        "total": 2499,
-        "items_count": 1,
-        "created_at": "2026-05-09T13:25:00.000Z"
-      },
-      {
-        "id": 1022,
-        "order_number": "ORD-20260508-1022",
-        "customer": {
-          "id": 22,
-          "name": "Mahir Rahman",
-          "email": "mahir@example.com",
-          "phone": "+8801518877665"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "card",
-        "total": 8297,
-        "items_count": 5,
-        "created_at": "2026-05-08T10:10:00.000Z"
-      },
-      {
-        "id": 1023,
-        "order_number": "ORD-20260508-1023",
-        "customer": {
-          "id": 23,
-          "name": "Lubna Yasmin",
-          "email": "lubna@example.com",
-          "phone": "+8801318877665"
-        },
-        "status": "returned",
-        "payment_status": "refunded",
-        "payment_method": "bkash",
-        "total": 1199,
-        "items_count": 1,
-        "created_at": "2026-05-08T16:55:00.000Z"
-      },
-      {
-        "id": 1024,
-        "order_number": "ORD-20260507-1024",
-        "customer": {
-          "id": 24,
-          "name": "Sohan Ahmed",
-          "email": "sohan@example.com",
-          "phone": "+8801418877665"
-        },
-        "status": "delivered",
-        "payment_status": "paid",
-        "payment_method": "sslcommerz",
-        "total": 3397,
-        "items_count": 2,
-        "created_at": "2026-05-07T15:35:00.000Z"
-      },
-      {
-        "id": 1025,
-        "order_number": "ORD-20260507-1025",
-        "customer": {
-          "id": 25,
-          "name": "Maliha Chowdhury",
-          "email": "maliha@example.com",
-          "phone": "+8801717766554"
-        },
-        "status": "processing",
-        "payment_status": "paid",
-        "payment_method": "nagad",
-        "total": 5296,
-        "items_count": 4,
-        "created_at": "2026-05-07T20:20:00.000Z"
+        "created_at": "2026-06-05T09:30:00.000Z"
       }
     ],
-    "filters": {
-      "status": null,
-      "payment_status": null,
-      "search": "",
-      "from": "2026-05-01",
-      "to": "2026-05-18"
-    },
     "pagination": {
-      "page": 1,
-      "limit": 20,
-      "total_items": 25,
-      "total_pages": 2
+      "current_page": 1,
+      "per_page": 20,
+      "total": 5,
+      "last_page": 1
     }
   }
 }

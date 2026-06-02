@@ -4,291 +4,85 @@
   "data": {
     "category": {
       "id": 1,
-      "name": "Fashion",
-      "slug": "fashion"
+      "parent_id": null,
+      "name": "Cleansers",
+      "slug": "cleansers",
+      "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
+      "image_url": "https://cdn.example.com/kbeauty/categories/cleansers.jpg",
+      "status": "active"
     },
     "items": [
       {
         "id": 101,
         "category_id": 1,
-        "brand_id": 2,
-        "name": "Men Casual T-Shirt",
-        "slug": "men-casual-t-shirt",
-        "short_description": "Comfortable cotton t-shirt",
-        "price": 799,
-        "discount_price": 599,
-        "discount_percentage": 25,
-        "thumbnail": "https://picsum.photos/400/400?random=11",
-        "rating": 4.5,
-        "total_reviews": 120,
-        "stock": 50,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 105,
-        "category_id": 1,
-        "brand_id": 2,
-        "name": "Women Summer Kurti",
-        "slug": "women-summer-kurti",
-        "short_description": "Comfortable printed summer kurti",
-        "price": 1499,
-        "discount_price": 1199,
-        "discount_percentage": 20,
-        "thumbnail": "https://picsum.photos/400/400?random=15",
-        "rating": 4.6,
-        "total_reviews": 45,
-        "stock": 30,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 106,
-        "category_id": 1,
-        "brand_id": 4,
-        "name": "Men Slim Fit Jeans",
-        "slug": "men-slim-fit-jeans",
-        "short_description": "Stretchable denim jeans for everyday wear",
-        "price": 2199,
-        "discount_price": 1799,
-        "discount_percentage": 18,
-        "thumbnail": "https://picsum.photos/400/400?random=78",
-        "rating": 4.4,
-        "total_reviews": 87,
-        "stock": 28,
-        "stock_status": "in_stock",
-        "is_wishlist": true
-      },
-      {
-        "id": 107,
-        "category_id": 1,
-        "brand_id": 5,
-        "name": "Women Cotton Saree",
-        "slug": "women-cotton-saree",
-        "short_description": "Soft cotton saree with elegant print",
-        "price": 2499,
-        "discount_price": 1999,
-        "discount_percentage": 20,
-        "thumbnail": "https://picsum.photos/400/400?random=79",
+        "brand_id": 1,
+        "name": "Low pH Good Morning Gel Cleanser",
+        "slug": "low-ph-good-morning-gel-cleanser",
+        "short_description": "Gentle low-pH daily gel cleanser.",
+        "price": 1450,
+        "discount_price": 1250,
+        "discount_percentage": 14,
+        "currency": "BDT",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
         "rating": 4.7,
-        "total_reviews": 63,
-        "stock": 18,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 108,
-        "category_id": 1,
-        "brand_id": 6,
-        "name": "Cotton Panjabi",
-        "slug": "cotton-panjabi",
-        "short_description": "Traditional cotton panjabi for festive wear",
-        "price": 1899,
-        "discount_price": 1499,
-        "discount_percentage": 21,
-        "thumbnail": "https://picsum.photos/400/400?random=80",
-        "rating": 4.8,
-        "total_reviews": 95,
-        "stock": 14,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 109,
-        "category_id": 1,
-        "brand_id": 2,
-        "name": "Women Denim Jacket",
-        "slug": "women-denim-jacket",
-        "short_description": "Stylish denim jacket with regular fit",
-        "price": 3299,
-        "discount_price": 2799,
-        "discount_percentage": 15,
-        "thumbnail": "https://picsum.photos/400/400?random=81",
-        "rating": 4.3,
-        "total_reviews": 38,
-        "stock": 9,
-        "stock_status": "low_stock",
-        "is_wishlist": true
-      },
-      {
-        "id": 110,
-        "category_id": 1,
-        "brand_id": 7,
-        "name": "Men Formal Shirt",
-        "slug": "men-formal-shirt",
-        "short_description": "Office-ready solid formal shirt",
-        "price": 1699,
-        "discount_price": 1399,
-        "discount_percentage": 18,
-        "thumbnail": "https://picsum.photos/400/400?random=82",
-        "rating": 4.2,
-        "total_reviews": 54,
+        "total_reviews": 214,
         "stock": 35,
         "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 111,
-        "category_id": 1,
-        "brand_id": 8,
-        "name": "Women Palazzo Pants",
-        "slug": "women-palazzo-pants",
-        "short_description": "Relaxed fit palazzo pants for daily wear",
-        "price": 1299,
-        "discount_price": 999,
-        "discount_percentage": 23,
-        "thumbnail": "https://picsum.photos/400/400?random=83",
-        "rating": 4.5,
-        "total_reviews": 41,
-        "stock": 22,
-        "stock_status": "in_stock",
-        "is_wishlist": false
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "acne",
+          "oil_control",
+          "pores"
+        ],
+        "key_ingredients": [
+          "Tea Tree Leaf Oil",
+          "Betaine Salicylate",
+          "Allantoin"
+        ]
       },
       {
         "id": 112,
         "category_id": 1,
-        "brand_id": 9,
-        "name": "Kids Printed T-Shirt",
-        "slug": "kids-printed-t-shirt",
-        "short_description": "Colorful printed t-shirt for kids",
-        "price": 699,
-        "discount_price": 499,
-        "discount_percentage": 29,
-        "thumbnail": "https://picsum.photos/400/400?random=84",
-        "rating": 4.6,
-        "total_reviews": 33,
-        "stock": 40,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 113,
-        "category_id": 1,
-        "brand_id": 10,
-        "name": "Men Hoodie",
-        "slug": "men-hoodie",
-        "short_description": "Warm fleece hoodie for winter",
-        "price": 2599,
-        "discount_price": 2099,
-        "discount_percentage": 19,
-        "thumbnail": "https://picsum.photos/400/400?random=85",
-        "rating": 4.7,
-        "total_reviews": 76,
-        "stock": 12,
-        "stock_status": "in_stock",
-        "is_wishlist": false
-      },
-      {
-        "id": 114,
-        "category_id": 1,
-        "brand_id": 11,
-        "name": "Women Long Dress",
-        "slug": "women-long-dress",
-        "short_description": "Elegant long dress for casual events",
-        "price": 2899,
-        "discount_price": 2399,
-        "discount_percentage": 17,
-        "thumbnail": "https://picsum.photos/400/400?random=86",
-        "rating": 4.4,
-        "total_reviews": 51,
+        "brand_id": 2,
+        "name": "Ginseng Cleansing Oil",
+        "slug": "ginseng-cleansing-oil",
+        "short_description": "Nourishing first cleanser for makeup and SPF.",
+        "price": 2300,
+        "discount_price": 2100,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+        "rating": 4.8,
+        "total_reviews": 134,
         "stock": 16,
         "stock_status": "in_stock",
-        "is_wishlist": true
-      },
-      {
-        "id": 115,
-        "category_id": 1,
-        "brand_id": 12,
-        "name": "Men Jogger Pants",
-        "slug": "men-jogger-pants",
-        "short_description": "Comfort jogger pants with elastic waist",
-        "price": 1599,
-        "discount_price": 1299,
-        "discount_percentage": 19,
-        "thumbnail": "https://picsum.photos/400/400?random=87",
-        "rating": 4.3,
-        "total_reviews": 29,
-        "stock": 7,
-        "stock_status": "low_stock",
-        "is_wishlist": false
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "blackheads",
+          "dryness"
+        ],
+        "key_ingredients": [
+          "Soybean Oil",
+          "Ginseng Seed Oil"
+        ]
       }
     ],
-    "filters": {
-      "sort": "latest",
-      "min_price": 100,
-      "max_price": 5000,
-      "brands": [
-        {
-          "id": 2,
-          "name": "Easy Wear"
-        },
-        {
-          "id": 4,
-          "name": "Denim House"
-        },
-        {
-          "id": 5,
-          "name": "Saree Ghar"
-        },
-        {
-          "id": 6,
-          "name": "Panjabi Palace"
-        },
-        {
-          "id": 7,
-          "name": "Urban Formal"
-        },
-        {
-          "id": 8,
-          "name": "Style Nest"
-        },
-        {
-          "id": 9,
-          "name": "Kids Zone"
-        },
-        {
-          "id": 10,
-          "name": "Winter Club"
-        },
-        {
-          "id": 11,
-          "name": "Elegant Wear"
-        },
-        {
-          "id": 12,
-          "name": "Active Daily"
-        }
-      ],
-      "ratings": [
-        5,
-        4,
-        3,
-        2,
-        1
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "Free Size"
-      ],
-      "colors": [
-        "Black",
-        "White",
-        "Blue",
-        "Maroon",
-        "Green",
-        "Pink",
-        "Brown"
-      ]
-    },
     "pagination": {
-      "page": 1,
-      "limit": 20,
-      "total_items": 12,
-      "total_pages": 1
+      "current_page": 1,
+      "per_page": 20,
+      "total": 2,
+      "last_page": 1
     }
   }
 }

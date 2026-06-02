@@ -1,42 +1,27 @@
 {
   "success": true,
-  "message": "Support ticket details fetched successfully",
+  "message": "Support ticket fetched successfully",
   "data": {
     "id": 1,
-    "ticket_number": "TKT-1001",
-    "subject": "Order issue",
+    "ticket_number": "TCK-20260601-001",
+    "user_id": 1,
+    "subject": "Question about sunscreen texture",
     "status": "open",
     "priority": "medium",
-    "order_id": 1001,
-    "created_at": "2026-05-18T09:30:00.000Z",
-    "updated_at": "2026-05-18T09:30:00.000Z",
     "messages": [
       {
         "id": 1,
-        "sender_type": "customer",
-        "sender": {
-          "id": 1,
-          "name": "Rahim Uddin",
-          "avatar_url": "https://picsum.photos/200/200?random=201"
-        },
-        "message": "I received the wrong product.",
-        "attachments": [
-          "https://picsum.photos/400/400?random=801"
-        ],
-        "created_at": "2026-05-18T09:30:00.000Z"
+        "sender": "customer",
+        "message": "Is Round Lab sunscreen good under makeup?",
+        "created_at": "2026-06-01T12:00:00.000Z"
       },
       {
         "id": 2,
-        "sender_type": "support",
-        "sender": {
-          "id": 10,
-          "name": "Support Agent",
-          "avatar_url": "https://picsum.photos/200/200?random=802"
-        },
-        "message": "We are sorry for the issue. Please share your order item photo.",
-        "attachments": [],
-        "created_at": "2026-05-18T10:00:00.000Z"
+        "sender": "support",
+        "message": "Yes, it has a lightweight finish suitable for daily wear.",
+        "created_at": "2026-06-01T12:20:00.000Z"
       }
-    ]
+    ],
+    "created_at": "2026-06-01T12:00:00.000Z"
   }
 }

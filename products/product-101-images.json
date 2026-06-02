@@ -3,74 +3,22 @@
   "message": "Product images fetched successfully",
   "data": [
     {
-      "id": 1,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=101",
+      "id": 1011,
+      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-1.jpg",
       "is_primary": true,
-      "sort_order": 1
+      "alt": "Low pH Good Morning Gel Cleanser image 1"
     },
     {
-      "id": 2,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=102",
+      "id": 1012,
+      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-2.jpg",
       "is_primary": false,
-      "sort_order": 2
+      "alt": "Low pH Good Morning Gel Cleanser image 2"
     },
     {
-      "id": 3,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=103",
+      "id": 1013,
+      "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-3.jpg",
       "is_primary": false,
-      "sort_order": 3
-    },
-    {
-      "id": 4,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=104",
-      "is_primary": false,
-      "sort_order": 4
-    },
-    {
-      "id": 5,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=105",
-      "is_primary": false,
-      "sort_order": 5
-    },
-    {
-      "id": 6,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=106",
-      "is_primary": false,
-      "sort_order": 6
-    },
-    {
-      "id": 7,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=107",
-      "is_primary": false,
-      "sort_order": 7
-    },
-    {
-      "id": 8,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=108",
-      "is_primary": false,
-      "sort_order": 8
-    },
-    {
-      "id": 9,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=109",
-      "is_primary": false,
-      "sort_order": 9
-    },
-    {
-      "id": 10,
-      "product_id": 101,
-      "image_url": "https://picsum.photos/600/600?random=110",
-      "is_primary": false,
-      "sort_order": 10
+      "alt": "Low pH Good Morning Gel Cleanser image 3"
     }
   ]
 }

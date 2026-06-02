@@ -4,58 +4,128 @@
   "data": {
     "id": 101,
     "category_id": 1,
-    "brand_id": 2,
-    "name": "Men Casual T-Shirt",
-    "slug": "men-casual-t-shirt",
-    "sku": "TSHIRT-001",
-    "short_description": "Comfortable cotton t-shirt",
-    "description": "Premium quality cotton t-shirt for daily use.",
-    "price": 799,
-    "discount_price": 599,
-    "stock": 50,
+    "brand_id": 1,
+    "name": "Low pH Good Morning Gel Cleanser",
+    "slug": "low-ph-good-morning-gel-cleanser",
+    "sku": "COSRX-LPGM-150",
+    "short_description": "Gentle low-pH daily gel cleanser.",
+    "description": "A mild gel cleanser formulated for morning and evening cleansing while supporting the skin barrier.",
+    "price": 1450,
+    "discount_price": 1250,
+    "discount_percentage": 14,
+    "currency": "BDT",
+    "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+    "stock": 35,
     "stock_status": "in_stock",
-    "status": "active",
+    "rating": 4.7,
+    "total_reviews": 214,
     "is_featured": true,
-    "thumbnail": "https://picsum.photos/400/400?random=11",
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "is_wishlist": false,
+    "status": "active",
+    "skin_types": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "acne",
+      "oil_control",
+      "pores"
+    ],
+    "key_ingredients": [
+      "Tea Tree Leaf Oil",
+      "Betaine Salicylate",
+      "Allantoin"
+    ],
+    "how_to_use": [
+      "Apply an appropriate amount to clean skin.",
+      "Gently pat until absorbed.",
+      "Use sunscreen in the morning routine when needed."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
     "images": [
       {
-        "id": 1,
-        "image_url": "https://picsum.photos/600/600?random=101",
-        "is_primary": true
+        "id": 1011,
+        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-1.jpg",
+        "is_primary": true,
+        "alt": "Low pH Good Morning Gel Cleanser image 1"
       },
       {
-        "id": 2,
-        "image_url": "https://picsum.photos/600/600?random=102",
-        "is_primary": false
+        "id": 1012,
+        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-2.jpg",
+        "is_primary": false,
+        "alt": "Low pH Good Morning Gel Cleanser image 2"
+      },
+      {
+        "id": 1013,
+        "image_url": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-3.jpg",
+        "is_primary": false,
+        "alt": "Low pH Good Morning Gel Cleanser image 3"
       }
     ],
     "variants": [
       {
-        "id": 1,
+        "id": 1011,
         "type": "size",
-        "name": "M",
-        "price": 599,
-        "stock": 20
-      },
-      {
-        "id": 2,
-        "type": "size",
-        "name": "L",
-        "price": 599,
-        "stock": 15
+        "name": "150 ml",
+        "sku": "COSRX-LPGM-150",
+        "price": 1250,
+        "stock": 35,
+        "is_default": true
       }
     ],
     "specifications": [
       {
-        "name": "Material",
-        "value": "Cotton"
+        "name": "Origin",
+        "value": "South Korea"
       },
       {
-        "name": "Fit",
-        "value": "Regular"
+        "name": "Skin Type",
+        "value": "Oily, Combination, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Acne, Oil Control, Pores"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
       }
     ],
-    "created_at": "2026-05-18T08:30:00.000Z",
-    "updated_at": "2026-05-18T09:00:00.000Z"
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 214,
+      "rating_count": {
+        "5": 139,
+        "4": 47,
+        "3": 17,
+        "2": 6,
+        "1": 5
+      }
+    },
+    "created_at": "2026-05-01T08:30:00.000Z",
+    "updated_at": "2026-06-02T00:00:00.000Z",
+    "category": {
+      "id": 1,
+      "name": "Cleansers",
+      "slug": "cleansers"
+    },
+    "brand": {
+      "id": 1,
+      "name": "COSRX",
+      "slug": "cosrx",
+      "logo_url": "https://cdn.example.com/kbeauty/brands/cosrx.png"
+    }
   }
 }

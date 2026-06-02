@@ -4,51 +4,79 @@
   "data": {
     "items": [
       {
+        "id": 1,
         "product_id": 101,
-        "variant_id": 1,
-        "name": "Men Casual T-Shirt",
-        "thumbnail": "https://picsum.photos/400/400?random=11",
+        "variant_id": 1011,
+        "name": "Low pH Good Morning Gel Cleanser",
+        "slug": "low-ph-good-morning-gel-cleanser",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "size": "150 ml",
+        "color": null,
+        "variant_name": "150 ml",
+        "price": 1250,
+        "regular_price": 1450,
         "quantity": 2,
-        "price": 599,
-        "subtotal": 1198
+        "stock_status": "in_stock",
+        "available_stock": 35,
+        "subtotal": 2500
       },
       {
+        "id": 2,
         "product_id": 104,
-        "variant_id": null,
-        "name": "Leather Wallet",
-        "thumbnail": "https://picsum.photos/400/400?random=14",
+        "variant_id": 1041,
+        "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+        "slug": "birch-juice-moisturizing-sun-cream-spf50",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "size": "50 ml",
+        "color": null,
+        "variant_name": "50 ml",
+        "price": 1750,
+        "regular_price": 1950,
         "quantity": 1,
-        "price": 999,
-        "subtotal": 999
+        "stock_status": "in_stock",
+        "available_stock": 22,
+        "subtotal": 1750
+      },
+      {
+        "id": 3,
+        "product_id": 108,
+        "variant_id": 1081,
+        "name": "Lip Sleeping Mask Berry",
+        "slug": "lip-sleeping-mask-berry",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+        "size": "20 g",
+        "color": null,
+        "variant_name": "20 g",
+        "price": 1590,
+        "regular_price": 1750,
+        "quantity": 1,
+        "stock_status": "in_stock",
+        "available_stock": 34,
+        "subtotal": 1590
       }
     ],
-    "address": {
+    "pricing": {
+      "subtotal": 5840,
+      "discount": 250,
+      "delivery_fee": 80,
+      "tax": 0,
+      "total": 5670,
+      "currency": "BDT",
+      "items_count": 4
+    },
+    "shipping_address": {
       "id": 1,
-      "name": "Rahim Uddin",
-      "phone": "+8801712345678",
-      "division": "Dhaka",
+      "user_id": 1,
+      "name": "Ayesha Rahman",
+      "phone": "+8801700000000",
+      "address_line": "House 12, Road 5, Mirpur DOHS",
       "city": "Dhaka",
       "area": "Mirpur",
-      "address_line": "House 10, Road 5, Mirpur 10",
-      "postal_code": "1216"
+      "postal_code": "1216",
+      "country": "Bangladesh",
+      "type": "home",
+      "is_default": true
     },
-    "shipping_method": {
-      "id": 1,
-      "name": "Standard Delivery",
-      "charge": 60,
-      "estimated_days": "2-4 days"
-    },
-    "coupon": {
-      "code": "WELCOME10",
-      "discount_amount": 220
-    },
-    "summary": {
-      "subtotal": 2197,
-      "discount": 220,
-      "shipping_charge": 60,
-      "tax": 0,
-      "total": 2037,
-      "currency": "BDT"
-    }
+    "payment_method": "cod"
   }
 }

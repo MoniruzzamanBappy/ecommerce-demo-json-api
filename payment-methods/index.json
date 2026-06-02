@@ -3,44 +3,32 @@
   "message": "Payment methods fetched successfully",
   "data": [
     {
-      "id": 1,
-      "code": "cod",
+      "id": "cod",
       "name": "Cash on Delivery",
-      "description": "Pay with cash after receiving your order",
-      "logo_url": "https://picsum.photos/100/100?random=401",
-      "is_online": false,
-      "is_active": true,
-      "sort_order": 1
+      "type": "offline",
+      "is_enabled": true,
+      "fee": 0
     },
     {
-      "id": 2,
-      "code": "sslcommerz",
-      "name": "SSLCommerz",
-      "description": "Pay using card, mobile banking, or internet banking",
-      "logo_url": "https://picsum.photos/100/100?random=402",
-      "is_online": true,
-      "is_active": true,
-      "sort_order": 2
-    },
-    {
-      "id": 3,
-      "code": "bkash",
+      "id": "bkash",
       "name": "bKash",
-      "description": "Pay securely using bKash",
-      "logo_url": "https://picsum.photos/100/100?random=403",
-      "is_online": true,
-      "is_active": true,
-      "sort_order": 3
+      "type": "mobile_banking",
+      "is_enabled": true,
+      "fee": 0
     },
     {
-      "id": 4,
-      "code": "nagad",
+      "id": "nagad",
       "name": "Nagad",
-      "description": "Pay securely using Nagad",
-      "logo_url": "https://picsum.photos/100/100?random=404",
-      "is_online": true,
-      "is_active": true,
-      "sort_order": 4
+      "type": "mobile_banking",
+      "is_enabled": true,
+      "fee": 0
+    },
+    {
+      "id": "sslcommerz",
+      "name": "SSLCommerz",
+      "type": "gateway",
+      "is_enabled": true,
+      "fee": 0
     }
   ]
 }

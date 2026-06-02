@@ -2,92 +2,81 @@
   "success": true,
   "message": "Search results fetched successfully",
   "data": {
-    "query": "shirt",
+    "query": "sunscreen",
     "items": [
       {
-        "id": 101,
-        "category_id": 1,
-        "name": "Men Casual T-Shirt",
-        "slug": "men-casual-t-shirt",
-        "price": 799,
-        "discount_price": 599,
-        "discount_percentage": 25,
-        "thumbnail": "https://picsum.photos/400/400?random=11",
-        "rating": 4.5,
-        "total_reviews": 120,
-        "stock_status": "in_stock"
+        "id": 104,
+        "category_id": 5,
+        "brand_id": 4,
+        "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+        "slug": "birch-juice-moisturizing-sun-cream-spf50",
+        "short_description": "Hydrating daily Korean sunscreen.",
+        "price": 1950,
+        "discount_price": 1750,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "rating": 4.9,
+        "total_reviews": 251,
+        "stock": 22,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "dry",
+          "normal",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "dryness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Birch Sap",
+          "Hyaluronic Acid",
+          "Niacinamide"
+        ]
       },
       {
         "id": 106,
-        "category_id": 1,
-        "name": "Men Formal Shirt",
-        "slug": "men-formal-shirt",
-        "price": 1599,
-        "discount_price": 1299,
-        "discount_percentage": 19,
-        "thumbnail": "https://picsum.photos/400/400?random=16",
-        "rating": 4.3,
-        "total_reviews": 38,
-        "stock_status": "in_stock"
-      },
-      {
-        "id": 107,
-        "category_id": 1,
-        "name": "Cotton Panjabi",
-        "slug": "cotton-panjabi",
-        "price": 1899,
-        "discount_price": 1499,
-        "discount_percentage": 21,
-        "thumbnail": "https://picsum.photos/400/400?random=17",
-        "rating": 4.8,
-        "total_reviews": 95,
-        "stock_status": "in_stock"
-      },
-      {
-        "id": 110,
-        "category_id": 1,
-        "name": "Denim Jacket",
-        "slug": "denim-jacket",
-        "price": 3299,
-        "discount_price": 2799,
-        "discount_percentage": 15,
-        "thumbnail": "https://picsum.photos/400/400?random=20",
-        "rating": 4.3,
-        "total_reviews": 38,
-        "stock_status": "in_stock"
-      },
-      {
-        "id": 116,
-        "category_id": 1,
-        "name": "Kids Printed T-Shirt",
-        "slug": "kids-printed-t-shirt",
-        "price": 699,
-        "discount_price": 499,
-        "discount_percentage": 29,
-        "thumbnail": "https://picsum.photos/400/400?random=26",
-        "rating": 4.6,
-        "total_reviews": 33,
-        "stock_status": "in_stock"
-      },
-      {
-        "id": 121,
-        "category_id": 1,
-        "name": "Men Slim Fit Jeans",
-        "slug": "men-slim-fit-jeans",
-        "price": 2199,
-        "discount_price": 1799,
-        "discount_percentage": 18,
-        "thumbnail": "https://picsum.photos/400/400?random=31",
-        "rating": 4.4,
-        "total_reviews": 87,
-        "stock_status": "in_stock"
+        "category_id": 5,
+        "brand_id": 2,
+        "name": "Relief Sun Rice + Probiotics SPF50+",
+        "slug": "relief-sun-rice-probiotics-spf50",
+        "short_description": "Creamy sunscreen with rice and probiotics.",
+        "price": 2050,
+        "discount_price": 1850,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+        "rating": 4.9,
+        "total_reviews": 302,
+        "stock": 18,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "brightening",
+          "dryness"
+        ],
+        "key_ingredients": [
+          "Rice Extract",
+          "Probiotics",
+          "Niacinamide"
+        ]
       }
     ],
-    "pagination": {
-      "page": 1,
-      "limit": 20,
-      "total_items": 6,
-      "total_pages": 1
-    }
+    "suggestions": [
+      "sunscreen",
+      "centella ampoule",
+      "heartleaf toner",
+      "cleansing oil"
+    ]
   }
 }

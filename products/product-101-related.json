@@ -3,124 +3,167 @@
   "message": "Related products fetched successfully",
   "data": [
     {
-      "id": 105,
-      "name": "Women Summer Kurti",
-      "slug": "women-summer-kurti",
-      "price": 1499,
-      "discount_price": 1199,
-      "discount_percentage": 20,
-      "thumbnail": "https://picsum.photos/400/400?random=15",
-      "rating": 4.6,
-      "total_reviews": 45,
-      "stock_status": "in_stock"
-    },
-    {
-      "id": 106,
-      "name": "Men Formal Shirt",
-      "slug": "men-formal-shirt",
-      "price": 1599,
-      "discount_price": 1299,
-      "discount_percentage": 19,
-      "thumbnail": "https://picsum.photos/400/400?random=16",
-      "rating": 4.3,
-      "total_reviews": 38,
-      "stock_status": "in_stock"
+      "id": 102,
+      "category_id": 3,
+      "brand_id": 2,
+      "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+      "slug": "glow-deep-serum-rice-alpha-arbutin",
+      "short_description": "Brightening serum for uneven tone.",
+      "price": 1850,
+      "discount_price": 1650,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+      "rating": 4.8,
+      "total_reviews": 186,
+      "stock": 28,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "dullness"
+      ],
+      "key_ingredients": [
+        "Rice Bran Water",
+        "Alpha-Arbutin",
+        "Niacinamide"
+      ]
     },
     {
       "id": 104,
-      "name": "Leather Wallet",
-      "slug": "leather-wallet",
-      "price": 1299,
-      "discount_price": 999,
-      "discount_percentage": 23,
-      "thumbnail": "https://picsum.photos/400/400?random=14",
-      "rating": 4.4,
-      "total_reviews": 65,
-      "stock_status": "low_stock"
+      "category_id": 5,
+      "brand_id": 4,
+      "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+      "slug": "birch-juice-moisturizing-sun-cream-spf50",
+      "short_description": "Hydrating daily Korean sunscreen.",
+      "price": 1950,
+      "discount_price": 1750,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+      "rating": 4.9,
+      "total_reviews": 251,
+      "stock": 22,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "sun_protection",
+        "dryness",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Birch Sap",
+        "Hyaluronic Acid",
+        "Niacinamide"
+      ]
     },
     {
-      "id": 107,
-      "name": "Cotton Panjabi",
-      "slug": "cotton-panjabi",
-      "price": 1899,
-      "discount_price": 1499,
-      "discount_percentage": 21,
-      "thumbnail": "https://picsum.photos/400/400?random=17",
+      "id": 105,
+      "category_id": 3,
+      "brand_id": 5,
+      "name": "Madagascar Centella Ampoule",
+      "slug": "madagascar-centella-ampoule",
+      "short_description": "Centella ampoule for calming care.",
+      "price": 1750,
+      "discount_price": 1550,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
       "rating": 4.8,
-      "total_reviews": 95,
-      "stock_status": "in_stock"
+      "total_reviews": 198,
+      "stock": 31,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "acne_prone",
+        "combination"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Extract"
+      ]
     },
     {
-      "id": 110,
-      "name": "Denim Jacket",
-      "slug": "denim-jacket",
-      "price": 3299,
-      "discount_price": 2799,
-      "discount_percentage": 15,
-      "thumbnail": "https://picsum.photos/400/400?random=20",
-      "rating": 4.3,
-      "total_reviews": 38,
-      "stock_status": "in_stock"
+      "id": 106,
+      "category_id": 5,
+      "brand_id": 2,
+      "name": "Relief Sun Rice + Probiotics SPF50+",
+      "slug": "relief-sun-rice-probiotics-spf50",
+      "short_description": "Creamy sunscreen with rice and probiotics.",
+      "price": 2050,
+      "discount_price": 1850,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+      "rating": 4.9,
+      "total_reviews": 302,
+      "stock": 18,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "sun_protection",
+        "brightening",
+        "dryness"
+      ],
+      "key_ingredients": [
+        "Rice Extract",
+        "Probiotics",
+        "Niacinamide"
+      ]
     },
     {
-      "id": 115,
-      "name": "Women Long Dress",
-      "slug": "women-long-dress",
-      "price": 2899,
-      "discount_price": 2399,
-      "discount_percentage": 17,
-      "thumbnail": "https://picsum.photos/400/400?random=25",
-      "rating": 4.4,
-      "total_reviews": 51,
-      "stock_status": "in_stock"
-    },
-    {
-      "id": 116,
-      "name": "Kids Printed T-Shirt",
-      "slug": "kids-printed-t-shirt",
-      "price": 699,
-      "discount_price": 499,
-      "discount_percentage": 29,
-      "thumbnail": "https://picsum.photos/400/400?random=26",
-      "rating": 4.6,
-      "total_reviews": 33,
-      "stock_status": "in_stock"
-    },
-    {
-      "id": 121,
-      "name": "Men Slim Fit Jeans",
-      "slug": "men-slim-fit-jeans",
-      "price": 2199,
-      "discount_price": 1799,
-      "discount_percentage": 18,
-      "thumbnail": "https://picsum.photos/400/400?random=31",
-      "rating": 4.4,
-      "total_reviews": 87,
-      "stock_status": "in_stock"
-    },
-    {
-      "id": 122,
-      "name": "Women Cotton Saree",
-      "slug": "women-cotton-saree",
-      "price": 2499,
-      "discount_price": 1999,
-      "discount_percentage": 20,
-      "thumbnail": "https://picsum.photos/400/400?random=32",
-      "rating": 4.7,
-      "total_reviews": 63,
-      "stock_status": "in_stock"
-    },
-    {
-      "id": 113,
-      "name": "Premium Sunglasses",
-      "slug": "premium-sunglasses",
-      "price": 1199,
-      "discount_price": 899,
-      "discount_percentage": 25,
-      "thumbnail": "https://picsum.photos/400/400?random=23",
-      "rating": 4.5,
-      "total_reviews": 52,
-      "stock_status": "in_stock"
+      "id": 112,
+      "category_id": 1,
+      "brand_id": 2,
+      "name": "Ginseng Cleansing Oil",
+      "slug": "ginseng-cleansing-oil",
+      "short_description": "Nourishing first cleanser for makeup and SPF.",
+      "price": 2300,
+      "discount_price": 2100,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/ginseng-cleansing-oil-thumb.jpg",
+      "rating": 4.8,
+      "total_reviews": 134,
+      "stock": 16,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "blackheads",
+        "dryness"
+      ],
+      "key_ingredients": [
+        "Soybean Oil",
+        "Ginseng Seed Oil"
+      ]
     }
   ]
 }

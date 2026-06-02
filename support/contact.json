@@ -1,14 +1,8 @@
 {
   "success": true,
-  "message": "Contact message submitted successfully",
+  "message": "Contact request submitted successfully",
   "data": {
-    "id": 1,
-    "name": "Rahim Uddin",
-    "email": "rahim@example.com",
-    "phone": "+8801712345678",
-    "subject": "Order issue",
-    "message": "I need help with my order.",
-    "status": "new",
-    "created_at": "2026-05-18T11:25:00.000Z"
+    "ticket_id": 1,
+    "message": "Thanks for contacting K-Beauty support."
   }
 }

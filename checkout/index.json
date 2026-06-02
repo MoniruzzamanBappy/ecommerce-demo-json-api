@@ -4,312 +4,175 @@
   "data": {
     "cart": {
       "id": 1,
+      "user_id": 1,
       "items": [
         {
           "id": 1,
           "product_id": 101,
-          "variant_id": 1,
-          "name": "Men Casual T-Shirt",
-          "slug": "men-casual-t-shirt",
-          "thumbnail": "https://picsum.photos/400/400?random=11",
-          "size": "M",
-          "color": "Black",
-          "price": 599,
+          "variant_id": 1011,
+          "name": "Low pH Good Morning Gel Cleanser",
+          "slug": "low-ph-good-morning-gel-cleanser",
+          "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+          "size": "150 ml",
+          "color": null,
+          "variant_name": "150 ml",
+          "price": 1250,
+          "regular_price": 1450,
           "quantity": 2,
-          "subtotal": 1198,
-          "stock_status": "in_stock"
+          "stock_status": "in_stock",
+          "available_stock": 35,
+          "subtotal": 2500
         },
         {
           "id": 2,
           "product_id": 104,
-          "variant_id": null,
-          "name": "Leather Wallet",
-          "slug": "leather-wallet",
-          "thumbnail": "https://picsum.photos/400/400?random=14",
-          "size": null,
-          "color": "Brown",
-          "price": 999,
+          "variant_id": 1041,
+          "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+          "slug": "birch-juice-moisturizing-sun-cream-spf50",
+          "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+          "size": "50 ml",
+          "color": null,
+          "variant_name": "50 ml",
+          "price": 1750,
+          "regular_price": 1950,
           "quantity": 1,
-          "subtotal": 999,
-          "stock_status": "low_stock"
+          "stock_status": "in_stock",
+          "available_stock": 22,
+          "subtotal": 1750
         },
         {
           "id": 3,
-          "product_id": 103,
-          "variant_id": 6,
-          "name": "Smart Watch Pro",
-          "slug": "smart-watch-pro",
-          "thumbnail": "https://picsum.photos/400/400?random=13",
-          "size": null,
-          "color": "Black",
-          "price": 3499,
-          "quantity": 1,
-          "subtotal": 3499,
-          "stock_status": "in_stock"
-        },
-        {
-          "id": 4,
-          "product_id": 102,
-          "variant_id": 5,
-          "name": "Women Running Shoes",
-          "slug": "women-running-shoes",
-          "thumbnail": "https://picsum.photos/400/400?random=12",
-          "size": "39",
-          "color": "White",
-          "price": 2199,
-          "quantity": 1,
-          "subtotal": 2199,
-          "stock_status": "in_stock"
-        },
-        {
-          "id": 5,
-          "product_id": 105,
-          "variant_id": 9,
-          "name": "Wireless Earbuds",
-          "slug": "wireless-earbuds",
-          "thumbnail": "https://picsum.photos/400/400?random=15",
-          "size": null,
-          "color": "White",
-          "price": 1899,
-          "quantity": 2,
-          "subtotal": 3798,
-          "stock_status": "in_stock"
-        },
-        {
-          "id": 6,
-          "product_id": 106,
-          "variant_id": 12,
-          "name": "Travel Backpack",
-          "slug": "travel-backpack",
-          "thumbnail": "https://picsum.photos/400/400?random=16",
-          "size": "25L",
-          "color": "Navy Blue",
-          "price": 1599,
-          "quantity": 1,
-          "subtotal": 1599,
-          "stock_status": "in_stock"
-        },
-        {
-          "id": 7,
-          "product_id": 107,
-          "variant_id": 15,
-          "name": "Cotton Panjabi",
-          "slug": "cotton-panjabi",
-          "thumbnail": "https://picsum.photos/400/400?random=17",
-          "size": "L",
-          "color": "Maroon",
-          "price": 1499,
-          "quantity": 1,
-          "subtotal": 1499,
-          "stock_status": "in_stock"
-        },
-        {
-          "id": 8,
           "product_id": 108,
-          "variant_id": 18,
-          "name": "Ceramic Coffee Mug",
-          "slug": "ceramic-coffee-mug",
-          "thumbnail": "https://picsum.photos/400/400?random=18",
-          "size": "350ml",
-          "color": "Matte Black",
-          "price": 399,
-          "quantity": 3,
-          "subtotal": 1197,
-          "stock_status": "in_stock"
+          "variant_id": 1081,
+          "name": "Lip Sleeping Mask Berry",
+          "slug": "lip-sleeping-mask-berry",
+          "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+          "size": "20 g",
+          "color": null,
+          "variant_name": "20 g",
+          "price": 1590,
+          "regular_price": 1750,
+          "quantity": 1,
+          "stock_status": "in_stock",
+          "available_stock": 34,
+          "subtotal": 1590
         }
-      ]
-    },
-    "default_address": {
-      "id": 1,
-      "user_id": 1,
-      "name": "Rahim Uddin",
-      "phone": "+8801712345678",
-      "division": "Dhaka",
-      "city": "Dhaka",
-      "area": "Mirpur",
-      "address_line": "House 10, Road 5, Mirpur 10",
-      "postal_code": "1216",
-      "type": "home",
-      "is_default": true
+      ],
+      "coupon": {
+        "id": 2,
+        "code": "GLOW250",
+        "type": "fixed",
+        "value": 250,
+        "minimum_order": 2500,
+        "max_discount": 250,
+        "status": "active"
+      },
+      "summary": {
+        "subtotal": 5840,
+        "discount": 250,
+        "delivery_fee": 80,
+        "tax": 0,
+        "total": 5670,
+        "currency": "BDT",
+        "items_count": 4
+      }
     },
     "addresses": [
       {
         "id": 1,
         "user_id": 1,
-        "name": "Rahim Uddin",
-        "phone": "+8801712345678",
-        "division": "Dhaka",
+        "name": "Ayesha Rahman",
+        "phone": "+8801700000000",
+        "address_line": "House 12, Road 5, Mirpur DOHS",
         "city": "Dhaka",
         "area": "Mirpur",
-        "address_line": "House 10, Road 5, Mirpur 10",
         "postal_code": "1216",
+        "country": "Bangladesh",
         "type": "home",
         "is_default": true
       },
       {
         "id": 2,
         "user_id": 1,
-        "name": "Rahim Office",
-        "phone": "+8801712345678",
-        "division": "Dhaka",
+        "name": "Ayesha Rahman",
+        "phone": "+8801700000000",
+        "address_line": "Bashundhara R/A, Block C",
         "city": "Dhaka",
-        "area": "Gulshan",
-        "address_line": "Gulshan Avenue, Dhaka",
-        "postal_code": "1212",
+        "area": "Bashundhara",
+        "postal_code": "1229",
+        "country": "Bangladesh",
         "type": "office",
         "is_default": false
+      }
+    ],
+    "payment_methods": [
+      {
+        "id": "cod",
+        "name": "Cash on Delivery",
+        "type": "offline",
+        "is_enabled": true,
+        "fee": 0
       },
       {
-        "id": 3,
-        "user_id": 1,
-        "name": "Rahim Uddin",
-        "phone": "+8801712345678",
-        "division": "Dhaka",
-        "city": "Dhaka",
-        "area": "Dhanmondi",
-        "address_line": "House 22, Road 7, Dhanmondi",
-        "postal_code": "1209",
-        "type": "home",
-        "is_default": false
+        "id": "bkash",
+        "name": "bKash",
+        "type": "mobile_banking",
+        "is_enabled": true,
+        "fee": 0
       },
       {
-        "id": 4,
-        "user_id": 1,
-        "name": "Rahim Warehouse",
-        "phone": "+8801811122233",
-        "division": "Dhaka",
-        "city": "Savar",
-        "area": "Hemayetpur",
-        "address_line": "Block B, Industrial Area, Hemayetpur",
-        "postal_code": "1340",
-        "type": "office",
-        "is_default": false
+        "id": "nagad",
+        "name": "Nagad",
+        "type": "mobile_banking",
+        "is_enabled": true,
+        "fee": 0
       },
       {
-        "id": 5,
-        "user_id": 1,
-        "name": "Rahim Uddin",
-        "phone": "+8801912345678",
-        "division": "Chattogram",
-        "city": "Chattogram",
-        "area": "Agrabad",
-        "address_line": "Flat 4B, Road 2, Agrabad",
-        "postal_code": "4100",
-        "type": "home",
-        "is_default": false
+        "id": "sslcommerz",
+        "name": "SSLCommerz",
+        "type": "gateway",
+        "is_enabled": true,
+        "fee": 0
       }
     ],
     "shipping_methods": [
       {
         "id": 1,
-        "name": "Standard Delivery",
-        "code": "standard",
-        "charge": 60,
-        "estimated_days": "2-4 days",
-        "description": "Regular delivery inside Dhaka",
-        "is_available": true
+        "name": "Inside Dhaka",
+        "description": "Delivery within Dhaka city",
+        "delivery_time": "1-2 business days",
+        "fee": 80,
+        "is_enabled": true
       },
       {
         "id": 2,
-        "name": "Express Delivery",
-        "code": "express",
-        "charge": 120,
-        "estimated_days": "1-2 days",
-        "description": "Fast delivery inside selected areas",
-        "is_available": true
+        "name": "Outside Dhaka",
+        "description": "Nationwide delivery outside Dhaka",
+        "delivery_time": "2-5 business days",
+        "fee": 130,
+        "is_enabled": true
       },
       {
         "id": 3,
-        "name": "Same Day Delivery",
-        "code": "same_day",
-        "charge": 180,
-        "estimated_days": "Same day",
-        "description": "Available for selected Dhaka metro areas before 2 PM",
-        "is_available": true
-      },
-      {
-        "id": 4,
-        "name": "Outside Dhaka Delivery",
-        "code": "outside_dhaka",
-        "charge": 130,
-        "estimated_days": "3-6 days",
-        "description": "Courier delivery outside Dhaka city",
-        "is_available": true
-      },
-      {
-        "id": 5,
-        "name": "Store Pickup",
-        "code": "store_pickup",
-        "charge": 0,
-        "estimated_days": "Ready within 24 hours",
-        "description": "Pick up from selected store location",
-        "is_available": true
+        "name": "Express Dhaka",
+        "description": "Same-day delivery for selected areas",
+        "delivery_time": "Same day",
+        "fee": 150,
+        "is_enabled": true
       }
     ],
-    "payment_methods": [
-      {
-        "id": 1,
-        "code": "cod",
-        "name": "Cash on Delivery",
-        "description": "Pay with cash after receiving your order",
-        "is_online": false,
-        "is_active": true
-      },
-      {
-        "id": 2,
-        "code": "sslcommerz",
-        "name": "SSLCommerz",
-        "description": "Pay using card, mobile banking, or internet banking",
-        "is_online": true,
-        "is_active": true
-      },
-      {
-        "id": 3,
-        "code": "bkash",
-        "name": "bKash",
-        "description": "Pay securely using bKash",
-        "is_online": true,
-        "is_active": true
-      },
-      {
-        "id": 4,
-        "code": "nagad",
-        "name": "Nagad",
-        "description": "Pay securely using Nagad wallet",
-        "is_online": true,
-        "is_active": true
-      },
-      {
-        "id": 5,
-        "code": "rocket",
-        "name": "Rocket",
-        "description": "Pay using Rocket mobile banking",
-        "is_online": true,
-        "is_active": true
-      },
-      {
-        "id": 6,
-        "code": "card",
-        "name": "Debit/Credit Card",
-        "description": "Pay with Visa, Mastercard, or AMEX",
-        "is_online": true,
-        "is_active": true
-      }
-    ],
-    "coupon": {
-      "code": "WELCOME10",
-      "type": "percentage",
-      "value": 10,
-      "discount_amount": 1599
-    },
-    "summary": {
-      "subtotal": 15988,
-      "discount": 1599,
-      "shipping_charge": 60,
-      "tax": 0,
-      "total": 14449,
-      "total_items": 12,
-      "currency": "BDT"
+    "default_address": {
+      "id": 1,
+      "user_id": 1,
+      "name": "Ayesha Rahman",
+      "phone": "+8801700000000",
+      "address_line": "House 12, Road 5, Mirpur DOHS",
+      "city": "Dhaka",
+      "area": "Mirpur",
+      "postal_code": "1216",
+      "country": "Bangladesh",
+      "type": "home",
+      "is_default": true
     }
   }
 }

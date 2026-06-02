@@ -1,428 +1,177 @@
 {
   "success": true,
-  "message": "Dashboard data fetched successfully",
+  "message": "Admin dashboard fetched successfully",
   "data": {
-    "summary": {
-      "total_sales": 250000,
-      "total_orders": 350,
-      "total_customers": 1200,
-      "total_products": 500,
-      "pending_orders": 25,
-      "completed_orders": 280,
-      "cancelled_orders": 45,
-      "low_stock_products": 12,
-      "processing_orders": 35,
-      "shipped_orders": 42,
-      "returned_orders": 10,
-      "refunded_orders": 12,
-      "active_products": 460,
-      "inactive_products": 25,
-      "draft_products": 15,
-      "out_of_stock_products": 8,
-      "total_categories": 30,
-      "total_brands": 45,
-      "total_reviews": 2450,
-      "average_rating": 4.5,
-      "total_coupons": 18,
-      "active_coupons": 11,
-      "open_support_tickets": 14,
-      "resolved_support_tickets": 86
-    },
-    "today": {
-      "sales": 15000,
-      "orders": 20,
-      "new_customers": 8,
-      "pending_orders": 5,
-      "completed_orders": 12,
-      "cancelled_orders": 2,
-      "average_order_value": 750,
-      "total_discount": 1250,
-      "shipping_collected": 720,
-      "new_reviews": 6,
-      "new_support_tickets": 3
+    "stats": {
+      "total_sales": 8980,
+      "total_orders": 5,
+      "total_products": 12,
+      "total_customers": 2,
+      "pending_orders": 1,
+      "low_stock_products": 0
     },
     "recent_orders": [
       {
         "id": 1001,
-        "order_number": "ORD-20260518-1001",
-        "customer_name": "Rahim Uddin",
-        "customer_phone": "+8801712345678",
-        "total": 2037,
+        "order_number": "ORD-20260601-1001",
+        "customer": "Ayesha Rahman",
+        "total": 3080,
         "status": "pending",
-        "payment_status": "unpaid",
-        "created_at": "2026-05-18T09:30:00.000Z"
+        "created_at": "2026-06-01T09:30:00.000Z"
       },
       {
         "id": 1002,
-        "order_number": "ORD-20260518-1002",
-        "customer_name": "Nusrat Jahan",
-        "customer_phone": "+8801812345678",
-        "total": 2199,
+        "order_number": "ORD-20260602-1002",
+        "customer": "Ayesha Rahman",
+        "total": 1730,
         "status": "delivered",
-        "payment_status": "paid",
-        "created_at": "2026-05-17T11:20:00.000Z"
+        "created_at": "2026-06-02T09:30:00.000Z"
       },
       {
         "id": 1003,
-        "order_number": "ORD-20260518-1003",
-        "customer_name": "Tanvir Hasan",
-        "customer_phone": "+8801912345678",
-        "total": 5186,
+        "order_number": "ORD-20260603-1003",
+        "customer": "Ayesha Rahman",
+        "total": 5070,
         "status": "processing",
-        "payment_status": "paid",
-        "created_at": "2026-05-18T12:10:00.000Z"
+        "created_at": "2026-06-03T09:30:00.000Z"
       },
       {
         "id": 1004,
-        "order_number": "ORD-20260517-1004",
-        "customer_name": "Ayesha Akter",
-        "customer_phone": "+8801612345678",
-        "total": 3499,
+        "order_number": "ORD-20260604-1004",
+        "customer": "Ayesha Rahman",
+        "total": 2180,
         "status": "shipped",
-        "payment_status": "paid",
-        "created_at": "2026-05-17T15:35:00.000Z"
+        "created_at": "2026-06-04T09:30:00.000Z"
       },
       {
         "id": 1005,
-        "order_number": "ORD-20260517-1005",
-        "customer_name": "Sabbir Ahmed",
-        "customer_phone": "+8801512345678",
-        "total": 1299,
+        "order_number": "ORD-20260605-1005",
+        "customer": "Ayesha Rahman",
+        "total": 1780,
         "status": "cancelled",
-        "payment_status": "unpaid",
-        "created_at": "2026-05-17T18:45:00.000Z"
-      },
-      {
-        "id": 1006,
-        "order_number": "ORD-20260516-1006",
-        "customer_name": "Mim Chowdhury",
-        "customer_phone": "+8801312345678",
-        "total": 7695,
-        "status": "delivered",
-        "payment_status": "paid",
-        "created_at": "2026-05-16T10:00:00.000Z"
-      },
-      {
-        "id": 1007,
-        "order_number": "ORD-20260516-1007",
-        "customer_name": "Farhan Islam",
-        "customer_phone": "+8801412345678",
-        "total": 1799,
-        "status": "returned",
-        "payment_status": "refunded",
-        "created_at": "2026-05-16T18:40:00.000Z"
-      },
-      {
-        "id": 1008,
-        "order_number": "ORD-20260515-1008",
-        "customer_name": "Jannatul Ferdous",
-        "customer_phone": "+8801811122233",
-        "total": 4297,
-        "status": "delivered",
-        "payment_status": "paid",
-        "created_at": "2026-05-15T09:15:00.000Z"
-      },
-      {
-        "id": 1009,
-        "order_number": "ORD-20260515-1009",
-        "customer_name": "Imran Hossain",
-        "customer_phone": "+8801711122233",
-        "total": 2499,
-        "status": "refunded",
-        "payment_status": "refunded",
-        "created_at": "2026-05-15T20:05:00.000Z"
-      },
-      {
-        "id": 1010,
-        "order_number": "ORD-20260514-1010",
-        "customer_name": "Samia Rahman",
-        "customer_phone": "+8801911122233",
-        "total": 3197,
-        "status": "confirmed",
-        "payment_status": "pending",
-        "created_at": "2026-05-14T13:55:00.000Z"
+        "created_at": "2026-06-05T09:30:00.000Z"
       }
     ],
-    "sales_chart": [
+    "top_products": [
       {
-        "date": "2026-05-01",
-        "sales": 9000,
-        "orders": 11
+        "id": 101,
+        "name": "Low pH Good Morning Gel Cleanser",
+        "slug": "low-ph-good-morning-gel-cleanser",
+        "sku": "COSRX-LPGM-150",
+        "category_id": 1,
+        "category_name": "Cleansers",
+        "brand_id": 1,
+        "brand_name": "COSRX",
+        "price": 1450,
+        "discount_price": 1250,
+        "stock": 35,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+        "created_at": "2026-05-01T08:30:00.000Z"
       },
       {
-        "date": "2026-05-02",
-        "sales": 11500,
-        "orders": 15
+        "id": 102,
+        "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+        "slug": "glow-deep-serum-rice-alpha-arbutin",
+        "sku": "BOJ-GDS-30",
+        "category_id": 3,
+        "category_name": "Serums & Ampoules",
+        "brand_id": 2,
+        "brand_name": "Beauty of Joseon",
+        "price": 1850,
+        "discount_price": 1650,
+        "stock": 28,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+        "created_at": "2026-05-02T08:30:00.000Z"
       },
       {
-        "date": "2026-05-03",
-        "sales": 8700,
-        "orders": 10
+        "id": 104,
+        "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+        "slug": "birch-juice-moisturizing-sun-cream-spf50",
+        "sku": "RL-BJSC-50",
+        "category_id": 5,
+        "category_name": "Sunscreens",
+        "brand_id": 4,
+        "brand_name": "Round Lab",
+        "price": 1950,
+        "discount_price": 1750,
+        "stock": 22,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+        "created_at": "2026-05-04T08:30:00.000Z"
       },
       {
-        "date": "2026-05-04",
-        "sales": 13200,
-        "orders": 17
+        "id": 105,
+        "name": "Madagascar Centella Ampoule",
+        "slug": "madagascar-centella-ampoule",
+        "sku": "SK1004-MCA-55",
+        "category_id": 3,
+        "category_name": "Serums & Ampoules",
+        "brand_id": 5,
+        "brand_name": "SKIN1004",
+        "price": 1750,
+        "discount_price": 1550,
+        "stock": 31,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": false,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
+        "created_at": "2026-05-05T08:30:00.000Z"
       },
       {
-        "date": "2026-05-05",
-        "sales": 15800,
-        "orders": 21
+        "id": 106,
+        "name": "Relief Sun Rice + Probiotics SPF50+",
+        "slug": "relief-sun-rice-probiotics-spf50",
+        "sku": "BOJ-RSUN-50",
+        "category_id": 5,
+        "category_name": "Sunscreens",
+        "brand_id": 2,
+        "brand_name": "Beauty of Joseon",
+        "price": 2050,
+        "discount_price": 1850,
+        "stock": 18,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": true,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+        "created_at": "2026-05-06T08:30:00.000Z"
       },
       {
-        "date": "2026-05-06",
-        "sales": 12400,
-        "orders": 16
-      },
-      {
-        "date": "2026-05-07",
-        "sales": 14200,
-        "orders": 19
-      },
-      {
-        "date": "2026-05-08",
-        "sales": 9800,
-        "orders": 13
-      },
-      {
-        "date": "2026-05-09",
-        "sales": 16800,
-        "orders": 23
-      },
-      {
-        "date": "2026-05-10",
-        "sales": 11000,
-        "orders": 15
-      },
-      {
-        "date": "2026-05-11",
-        "sales": 13500,
-        "orders": 18
-      },
-      {
-        "date": "2026-05-12",
-        "sales": 14700,
-        "orders": 20
-      },
-      {
-        "date": "2026-05-13",
-        "sales": 16000,
-        "orders": 22
-      },
-      {
-        "date": "2026-05-14",
-        "sales": 12000,
-        "orders": 14
-      },
-      {
-        "date": "2026-05-15",
-        "sales": 18000,
-        "orders": 22
-      },
-      {
-        "date": "2026-05-16",
-        "sales": 10000,
-        "orders": 12
-      },
-      {
-        "date": "2026-05-17",
-        "sales": 22000,
-        "orders": 28
-      },
-      {
-        "date": "2026-05-18",
-        "sales": 15000,
-        "orders": 20
-      }
-    ],
-    "top_selling_products": [
-      {
-        "product_id": 101,
-        "name": "Men Casual T-Shirt",
-        "sku": "TSHIRT-001",
-        "sold_quantity": 250,
-        "revenue": 149750,
-        "thumbnail": "https://picsum.photos/400/400?random=11"
-      },
-      {
-        "product_id": 103,
-        "name": "Smart Watch Pro",
-        "sku": "WATCH-001",
-        "sold_quantity": 120,
-        "revenue": 419880,
-        "thumbnail": "https://picsum.photos/400/400?random=13"
-      },
-      {
-        "product_id": 102,
-        "name": "Women Running Shoes",
-        "sku": "SHOE-001",
-        "sold_quantity": 105,
-        "revenue": 230895,
-        "thumbnail": "https://picsum.photos/400/400?random=12"
-      },
-      {
-        "product_id": 108,
-        "name": "Wireless Earbuds",
-        "sku": "EARBUD-001",
-        "sold_quantity": 98,
-        "revenue": 186102,
-        "thumbnail": "https://picsum.photos/400/400?random=108"
-      },
-      {
-        "product_id": 107,
-        "name": "Cotton Panjabi",
-        "sku": "PANJABI-001",
-        "sold_quantity": 92,
-        "revenue": 137908,
-        "thumbnail": "https://picsum.photos/400/400?random=107"
-      }
-    ],
-    "low_stock_products": [
-      {
-        "product_id": 104,
-        "name": "Leather Wallet",
-        "sku": "WALLET-001",
-        "stock": 5,
-        "stock_status": "low_stock",
-        "thumbnail": "https://picsum.photos/400/400?random=14"
-      },
-      {
-        "product_id": 108,
-        "name": "Wireless Earbuds",
-        "sku": "EARBUD-001",
-        "stock": 3,
-        "stock_status": "low_stock",
-        "thumbnail": "https://picsum.photos/400/400?random=108"
-      },
-      {
-        "product_id": 126,
-        "name": "Classic Wrist Watch",
-        "sku": "WATCH-CLASSIC-001",
-        "stock": 5,
-        "stock_status": "low_stock",
-        "thumbnail": "https://picsum.photos/400/400?random=126"
-      },
-      {
-        "product_id": 109,
-        "name": "Bluetooth Speaker",
-        "sku": "SPEAKER-001",
-        "stock": 4,
-        "stock_status": "low_stock",
-        "thumbnail": "https://picsum.photos/400/400?random=109"
-      },
-      {
-        "product_id": 115,
-        "name": "Women Long Dress",
-        "sku": "DRESS-001",
-        "stock": 6,
-        "stock_status": "low_stock",
-        "thumbnail": "https://picsum.photos/400/400?random=115"
-      }
-    ],
-    "payment_summary": [
-      {
-        "payment_method": "cod",
-        "orders": 180,
-        "amount": 120000
-      },
-      {
-        "payment_method": "bkash",
-        "orders": 100,
-        "amount": 75000
-      },
-      {
-        "payment_method": "sslcommerz",
-        "orders": 70,
-        "amount": 55000
-      },
-      {
-        "payment_method": "nagad",
-        "orders": 42,
-        "amount": 31500
-      },
-      {
-        "payment_method": "rocket",
-        "orders": 28,
-        "amount": 20500
-      },
-      {
-        "payment_method": "card",
-        "orders": 35,
-        "amount": 40200
-      }
-    ],
-    "customer_chart": [
-      {
-        "date": "2026-05-01",
-        "new_customers": 4
-      },
-      {
-        "date": "2026-05-02",
-        "new_customers": 7
-      },
-      {
-        "date": "2026-05-03",
-        "new_customers": 5
-      },
-      {
-        "date": "2026-05-04",
-        "new_customers": 9
-      },
-      {
-        "date": "2026-05-05",
-        "new_customers": 11
-      },
-      {
-        "date": "2026-05-06",
-        "new_customers": 8
-      },
-      {
-        "date": "2026-05-07",
-        "new_customers": 10
-      },
-      {
-        "date": "2026-05-08",
-        "new_customers": 6
-      },
-      {
-        "date": "2026-05-09",
-        "new_customers": 13
-      },
-      {
-        "date": "2026-05-10",
-        "new_customers": 7
-      },
-      {
-        "date": "2026-05-11",
-        "new_customers": 9
-      },
-      {
-        "date": "2026-05-12",
-        "new_customers": 10
-      },
-      {
-        "date": "2026-05-13",
-        "new_customers": 11
-      },
-      {
-        "date": "2026-05-14",
-        "new_customers": 6
-      },
-      {
-        "date": "2026-05-15",
-        "new_customers": 12
-      },
-      {
-        "date": "2026-05-16",
-        "new_customers": 9
-      },
-      {
-        "date": "2026-05-17",
-        "new_customers": 15
-      },
-      {
-        "date": "2026-05-18",
-        "new_customers": 8
+        "id": 108,
+        "name": "Lip Sleeping Mask Berry",
+        "slug": "lip-sleeping-mask-berry",
+        "sku": "LAN-LSMB-20",
+        "category_id": 8,
+        "category_name": "Eye & Lip Care",
+        "brand_id": 8,
+        "brand_name": "Laneige",
+        "price": 1750,
+        "discount_price": 1590,
+        "stock": 34,
+        "stock_status": "in_stock",
+        "status": "active",
+        "is_featured": false,
+        "is_best_selling": true,
+        "is_new_arrival": false,
+        "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+        "created_at": "2026-05-08T08:30:00.000Z"
       }
     ]
   }

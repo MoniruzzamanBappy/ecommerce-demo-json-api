@@ -1,4 +1,5 @@
 {
   "success": true,
-  "message": "Logout successful"
+  "message": "Logged out successfully",
+  "data": null
 }

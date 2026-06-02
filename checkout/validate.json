@@ -3,31 +3,15 @@
   "message": "Checkout validated successfully",
   "data": {
     "is_valid": true,
-    "address_id": 1,
-    "shipping_method_id": 1,
-    "payment_method": "cod",
-    "unavailable_items": [],
-    "warnings": [
-      {
-        "type": "stock",
-        "product_id": 104,
-        "message": "Leather Wallet has limited stock available."
-      },
-      {
-        "type": "delivery",
-        "shipping_method_id": 1,
-        "message": "Standard delivery may take longer during campaign periods."
-      }
-    ],
+    "errors": [],
     "summary": {
-      "subtotal": 15988,
-      "discount": 1599,
-      "shipping_charge": 60,
+      "subtotal": 5840,
+      "discount": 250,
+      "delivery_fee": 80,
       "tax": 0,
-      "total": 14449,
-      "total_items": 12,
-      "currency": "BDT"
-    },
-    "validated_at": "2026-05-18T11:55:00.000Z"
+      "total": 5670,
+      "currency": "BDT",
+      "items_count": 4
+    }
   }
 }

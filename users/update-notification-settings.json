@@ -2,13 +2,12 @@
   "success": true,
   "message": "Notification settings updated successfully",
   "data": {
-    "push_notification": true,
-    "email_notification": true,
-    "sms_notification": false,
+    "user_id": 1,
     "order_updates": true,
-    "promotional_offers": false,
-    "wishlist_updates": true,
-    "support_updates": true,
-    "updated_at": "2026-05-18T11:00:00.000Z"
+    "promotions": true,
+    "new_arrivals": true,
+    "email": true,
+    "sms": false,
+    "push": true
   }
 }

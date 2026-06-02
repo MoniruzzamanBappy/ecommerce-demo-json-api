@@ -2,21 +2,12 @@
   "success": true,
   "message": "Cart summary fetched successfully",
   "data": {
-    "subtotal": 23283,
-    "discount": 2328,
-    "shipping_charge": 60,
+    "subtotal": 5840,
+    "discount": 250,
+    "delivery_fee": 80,
     "tax": 0,
-    "total": 21015,
-    "total_items": 17,
+    "total": 5670,
     "currency": "BDT",
-    "coupon_code": "WELCOME10",
-    "savings": 4900,
-    "items_count": 12,
-    "available_payment_methods": [
-      "cod",
-      "bkash",
-      "sslcommerz",
-      "nagad"
-    ]
+    "items_count": 4
   }
 }

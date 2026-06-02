@@ -3,160 +3,198 @@
   "message": "Best selling products fetched successfully",
   "data": [
     {
-      "id": 103,
-      "name": "Smart Watch Pro",
-      "slug": "smart-watch-pro",
-      "price": 3999,
-      "discount_price": 3499,
-      "discount_percentage": 13,
-      "thumbnail": "https://picsum.photos/400/400?random=13",
-      "rating": 4.8,
-      "total_reviews": 75,
-      "stock_status": "in_stock",
-      "sold_count": 560
-    },
-    {
       "id": 101,
-      "name": "Men Casual T-Shirt",
-      "slug": "men-casual-t-shirt",
-      "price": 799,
-      "discount_price": 599,
-      "discount_percentage": 25,
-      "thumbnail": "https://picsum.photos/400/400?random=11",
-      "rating": 4.5,
-      "total_reviews": 120,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "Low pH Good Morning Gel Cleanser",
+      "slug": "low-ph-good-morning-gel-cleanser",
+      "short_description": "Gentle low-pH daily gel cleanser.",
+      "price": 1450,
+      "discount_price": 1250,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/low-ph-good-morning-gel-cleanser-thumb.jpg",
+      "rating": 4.7,
+      "total_reviews": 214,
+      "stock": 35,
       "stock_status": "in_stock",
-      "sold_count": 420
-    },
-    {
-      "id": 108,
-      "name": "Wireless Earbuds",
-      "slug": "wireless-earbuds",
-      "price": 2299,
-      "discount_price": 1899,
-      "discount_percentage": 17,
-      "thumbnail": "https://picsum.photos/400/400?random=18",
-      "rating": 4.5,
-      "total_reviews": 110,
-      "stock_status": "in_stock",
-      "sold_count": 395
-    },
-    {
-      "id": 123,
-      "name": "Gaming Mouse",
-      "slug": "gaming-mouse",
-      "price": 1499,
-      "discount_price": 1199,
-      "discount_percentage": 20,
-      "thumbnail": "https://picsum.photos/400/400?random=33",
-      "rating": 4.6,
-      "total_reviews": 104,
-      "stock_status": "in_stock",
-      "sold_count": 372
-    },
-    {
-      "id": 107,
-      "name": "Cotton Panjabi",
-      "slug": "cotton-panjabi",
-      "price": 1899,
-      "discount_price": 1499,
-      "discount_percentage": 21,
-      "thumbnail": "https://picsum.photos/400/400?random=17",
-      "rating": 4.8,
-      "total_reviews": 95,
-      "stock_status": "in_stock",
-      "sold_count": 348
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "acne",
+        "oil_control",
+        "pores"
+      ],
+      "key_ingredients": [
+        "Tea Tree Leaf Oil",
+        "Betaine Salicylate",
+        "Allantoin"
+      ]
     },
     {
       "id": 102,
-      "name": "Women Running Shoes",
-      "slug": "women-running-shoes",
-      "price": 2499,
-      "discount_price": 2199,
-      "discount_percentage": 12,
-      "thumbnail": "https://picsum.photos/400/400?random=12",
-      "rating": 4.7,
-      "total_reviews": 90,
+      "category_id": 3,
+      "brand_id": 2,
+      "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+      "slug": "glow-deep-serum-rice-alpha-arbutin",
+      "short_description": "Brightening serum for uneven tone.",
+      "price": 1850,
+      "discount_price": 1650,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+      "rating": 4.8,
+      "total_reviews": 186,
+      "stock": 28,
       "stock_status": "in_stock",
-      "sold_count": 330
-    },
-    {
-      "id": 126,
-      "name": "Classic Wrist Watch",
-      "slug": "classic-wrist-watch",
-      "price": 3499,
-      "discount_price": 2999,
-      "discount_percentage": 14,
-      "thumbnail": "https://picsum.photos/400/400?random=36",
-      "rating": 4.7,
-      "total_reviews": 89,
-      "stock_status": "low_stock",
-      "sold_count": 315
-    },
-    {
-      "id": 121,
-      "name": "Men Slim Fit Jeans",
-      "slug": "men-slim-fit-jeans",
-      "price": 2199,
-      "discount_price": 1799,
-      "discount_percentage": 18,
-      "thumbnail": "https://picsum.photos/400/400?random=31",
-      "rating": 4.4,
-      "total_reviews": 87,
-      "stock_status": "in_stock",
-      "sold_count": 296
-    },
-    {
-      "id": 125,
-      "name": "Face Wash Combo",
-      "slug": "face-wash-combo",
-      "price": 899,
-      "discount_price": 699,
-      "discount_percentage": 22,
-      "thumbnail": "https://picsum.photos/400/400?random=35",
-      "rating": 4.4,
-      "total_reviews": 71,
-      "stock_status": "in_stock",
-      "sold_count": 270
-    },
-    {
-      "id": 117,
-      "name": "Mobile Fast Charger",
-      "slug": "mobile-fast-charger",
-      "price": 999,
-      "discount_price": 799,
-      "discount_percentage": 20,
-      "thumbnail": "https://picsum.photos/400/400?random=27",
-      "rating": 4.5,
-      "total_reviews": 69,
-      "stock_status": "in_stock",
-      "sold_count": 248
-    },
-    {
-      "id": 130,
-      "name": "Men Sneakers",
-      "slug": "men-sneakers",
-      "price": 2699,
-      "discount_price": 2199,
-      "discount_percentage": 19,
-      "thumbnail": "https://picsum.photos/400/400?random=40",
-      "rating": 4.5,
-      "total_reviews": 73,
-      "stock_status": "in_stock",
-      "sold_count": 230
+      "is_wishlist": true,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "dullness"
+      ],
+      "key_ingredients": [
+        "Rice Bran Water",
+        "Alpha-Arbutin",
+        "Niacinamide"
+      ]
     },
     {
       "id": 104,
-      "name": "Leather Wallet",
-      "slug": "leather-wallet",
-      "price": 1299,
-      "discount_price": 999,
-      "discount_percentage": 23,
-      "thumbnail": "https://picsum.photos/400/400?random=14",
-      "rating": 4.4,
-      "total_reviews": 65,
-      "stock_status": "low_stock",
-      "sold_count": 210
+      "category_id": 5,
+      "brand_id": 4,
+      "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+      "slug": "birch-juice-moisturizing-sun-cream-spf50",
+      "short_description": "Hydrating daily Korean sunscreen.",
+      "price": 1950,
+      "discount_price": 1750,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/birch-juice-moisturizing-sun-cream-spf50-thumb.jpg",
+      "rating": 4.9,
+      "total_reviews": 251,
+      "stock": 22,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "sun_protection",
+        "dryness",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Birch Sap",
+        "Hyaluronic Acid",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 105,
+      "category_id": 3,
+      "brand_id": 5,
+      "name": "Madagascar Centella Ampoule",
+      "slug": "madagascar-centella-ampoule",
+      "short_description": "Centella ampoule for calming care.",
+      "price": 1750,
+      "discount_price": 1550,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/madagascar-centella-ampoule-thumb.jpg",
+      "rating": 4.8,
+      "total_reviews": 198,
+      "stock": 31,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "acne_prone",
+        "combination"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Extract"
+      ]
+    },
+    {
+      "id": 106,
+      "category_id": 5,
+      "brand_id": 2,
+      "name": "Relief Sun Rice + Probiotics SPF50+",
+      "slug": "relief-sun-rice-probiotics-spf50",
+      "short_description": "Creamy sunscreen with rice and probiotics.",
+      "price": 2050,
+      "discount_price": 1850,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/relief-sun-rice-probiotics-spf50-thumb.jpg",
+      "rating": 4.9,
+      "total_reviews": 302,
+      "stock": 18,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "sun_protection",
+        "brightening",
+        "dryness"
+      ],
+      "key_ingredients": [
+        "Rice Extract",
+        "Probiotics",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 108,
+      "category_id": 8,
+      "brand_id": 8,
+      "name": "Lip Sleeping Mask Berry",
+      "slug": "lip-sleeping-mask-berry",
+      "short_description": "Overnight lip mask for soft lips.",
+      "price": 1750,
+      "discount_price": 1590,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://cdn.example.com/kbeauty/products/lip-sleeping-mask-berry-thumb.jpg",
+      "rating": 4.7,
+      "total_reviews": 219,
+      "stock": 34,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "all"
+      ],
+      "skin_concerns": [
+        "dry_lips",
+        "overnight_care"
+      ],
+      "key_ingredients": [
+        "Berry Complex",
+        "Shea Butter",
+        "Vitamin C"
+      ]
     }
   ]
 }

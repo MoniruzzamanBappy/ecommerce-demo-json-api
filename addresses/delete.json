@@ -1,8 +1,5 @@
 {
   "success": true,
   "message": "Address deleted successfully",
-  "data": {
-    "deleted_address_id": 2,
-    "deleted_at": "2026-05-18T10:45:00.000Z"
-  }
+  "data": null
 }

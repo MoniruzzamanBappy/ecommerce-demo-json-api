@@ -1,20 +1,37 @@
 {
   "success": true,
-  "message": "Product added to wishlist",
+  "message": "Product added to wishlist successfully",
   "data": {
-    "id": 3,
-    "user_id": 1,
-    "product_id": 101,
-    "product": {
-      "id": 101,
-      "name": "Men Casual T-Shirt",
-      "slug": "men-casual-t-shirt",
-      "price": 799,
-      "discount_price": 599,
-      "thumbnail": "https://picsum.photos/400/400?random=11",
-      "stock_status": "in_stock"
-    },
-    "wishlist_count": 3,
-    "created_at": "2026-05-18T10:10:00.000Z"
+    "id": 102,
+    "category_id": 3,
+    "brand_id": 2,
+    "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+    "slug": "glow-deep-serum-rice-alpha-arbutin",
+    "short_description": "Brightening serum for uneven tone.",
+    "price": 1850,
+    "discount_price": 1650,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://cdn.example.com/kbeauty/products/glow-deep-serum-rice-alpha-arbutin-thumb.jpg",
+    "rating": 4.8,
+    "total_reviews": 186,
+    "stock": 28,
+    "stock_status": "in_stock",
+    "is_wishlist": true,
+    "skin_types": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "skin_concerns": [
+      "dark_spots",
+      "brightening",
+      "dullness"
+    ],
+    "key_ingredients": [
+      "Rice Bran Water",
+      "Alpha-Arbutin",
+      "Niacinamide"
+    ]
   }
 }

@@ -1,15 +1,20 @@
 {
   "success": true,
-  "message": "Stock checked successfully",
+  "message": "Product stock fetched successfully",
   "data": {
     "product_id": 101,
-    "product_name": "Men Casual T-Shirt",
-    "variant_id": 1,
-    "variant_name": "M",
-    "requested_quantity": 2,
-    "available_stock": 20,
+    "stock": 35,
     "stock_status": "in_stock",
-    "is_available": true,
-    "max_order_quantity": 5
+    "variants": [
+      {
+        "id": 1011,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "COSRX-LPGM-150",
+        "price": 1250,
+        "stock": 35,
+        "is_default": true
+      }
+    ]
   }
 }

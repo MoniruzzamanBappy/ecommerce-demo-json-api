@@ -1,9 +1,7 @@
 {
   "success": true,
-  "message": "Account deleted successfully",
+  "message": "Account deletion request submitted successfully",
   "data": {
-    "user_id": 1,
-    "status": "deleted",
-    "deleted_at": "2026-05-18T11:05:00.000Z"
+    "scheduled_delete_at": "2026-07-02T00:00:00.000Z"
   }
 }

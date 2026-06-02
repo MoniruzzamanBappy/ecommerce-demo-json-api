@@ -2,9 +2,6 @@
   "success": true,
   "message": "OTP verified successfully",
   "data": {
-    "email": "rahim@example.com",
-    "otp_verified": true,
-    "reset_token": "dummy_password_reset_token_123456",
-    "reset_token_expires_in": 900
+    "verification_token": "dev_verification_token"
   }
 }

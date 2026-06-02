@@ -2,8 +2,6 @@
   "success": true,
   "message": "Avatar uploaded successfully",
   "data": {
-    "user_id": 1,
-    "avatar_url": "https://picsum.photos/200/200?random=701",
-    "updated_at": "2026-05-18T10:50:00.000Z"
+    "avatar_url": "https://cdn.example.com/kbeauty/users/ayesha-updated.jpg"
   }
 }
