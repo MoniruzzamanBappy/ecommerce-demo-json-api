@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 183,
+    "stock": 28,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1831,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "COSRX-183-25ml-1",
+        "price": 2460,
+        "stock": 28,
+        "is_default": true
+      },
+      {
+        "id": 1832,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "COSRX-183-25ml-2",
+        "price": 2640,
+        "stock": 25,
+        "is_default": false
+      }
+    ]
+  }
+}

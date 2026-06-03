@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 133,
+    "stock": 12,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1331,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "COSRX-133-70ml-1",
+        "price": 1510,
+        "stock": 12,
+        "is_default": true
+      },
+      {
+        "id": 1332,
+        "type": "size",
+        "name": "70 ml",
+        "sku": "COSRX-133-70ml-2",
+        "price": 1690,
+        "stock": 9,
+        "is_default": false
+      }
+    ]
+  }
+}

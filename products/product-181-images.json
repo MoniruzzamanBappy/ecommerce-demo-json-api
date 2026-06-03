@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1811,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-matte-airy-sun-stick-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Innisfree Matte Airy Sun Stick SPF50+ image 1"
+    },
+    {
+      "id": 1812,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-matte-airy-sun-stick-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Matte Airy Sun Stick SPF50+ image 2"
+    },
+    {
+      "id": 1813,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-matte-airy-sun-stick-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Matte Airy Sun Stick SPF50+ image 3"
+    },
+    {
+      "id": 1814,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-matte-airy-sun-stick-spf50-4/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Matte Airy Sun Stick SPF50+ image 4"
+    }
+  ]
+}

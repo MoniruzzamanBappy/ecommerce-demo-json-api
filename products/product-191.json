@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 191,
+    "category_id": 7,
+    "brand_id": 9,
+    "name": "Innisfree Enzyme Powder Wash",
+    "slug": "innisfree-enzyme-powder-wash",
+    "short_description": "Powder exfoliating cleanser for smooth texture.",
+    "price": 1350,
+    "discount_price": 1150,
+    "discount_percentage": 15,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-thumb/800/800",
+    "rating": 4.5,
+    "total_reviews": 219,
+    "stock": 14,
+    "stock_status": "in_stock",
+    "is_wishlist": true,
+    "skin_types": [
+      "acne_prone",
+      "combination"
+    ],
+    "skin_concerns": [
+      "texture",
+      "dullness",
+      "pores"
+    ],
+    "key_ingredients": [
+      "Rice Enzyme",
+      "Papain",
+      "Allantoin"
+    ],
+    "sku": "INNISFREE-191-100ml",
+    "description": "Innisfree Enzyme Powder Wash is part of a Korean beauty routine. A targeted treatment designed to support texture, pores, redness, or spot-care routines. It features Rice Enzyme, Papain, Allantoin and is recommended for acne_prone, combination skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount to targeted areas.",
+      "Start 2-3 times weekly if using active ingredients.",
+      "Follow with moisturizer and SPF in the morning."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "100 ml",
+    "images": [
+      {
+        "id": 1911,
+        "image_url": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-1/800/800",
+        "is_primary": true,
+        "alt": "Innisfree Enzyme Powder Wash image 1"
+      },
+      {
+        "id": 1912,
+        "image_url": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-2/800/800",
+        "is_primary": false,
+        "alt": "Innisfree Enzyme Powder Wash image 2"
+      },
+      {
+        "id": 1913,
+        "image_url": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-3/800/800",
+        "is_primary": false,
+        "alt": "Innisfree Enzyme Powder Wash image 3"
+      },
+      {
+        "id": 1914,
+        "image_url": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-4/800/800",
+        "is_primary": false,
+        "alt": "Innisfree Enzyme Powder Wash image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1911,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "INNISFREE-191-100ml-1",
+        "price": 1150,
+        "stock": 14,
+        "is_default": true
+      },
+      {
+        "id": 1912,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "INNISFREE-191-100ml-2",
+        "price": 1330,
+        "stock": 11,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Acne Prone, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Texture, Dullness, Pores"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Rice Enzyme, Papain, Allantoin"
+      },
+      {
+        "name": "Size",
+        "value": "100 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.5,
+      "total_reviews": 219,
+      "rating_count": {
+        "5": 116,
+        "4": 65,
+        "3": 26,
+        "2": 8,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-01T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 9,
+      "name": "Innisfree",
+      "slug": "innisfree",
+      "logo_url": "https://picsum.photos/seed/kbeauty-innisfree/300/300"
+    }
+  }
+}

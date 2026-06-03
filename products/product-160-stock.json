@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 160,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1601,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "LANEIGE-160-30ml-1",
+        "price": 1600,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1602,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "LANEIGE-160-30ml-2",
+        "price": 1780,
+        "stock": 24,
+        "is_default": false
+      }
+    ]
+  }
+}

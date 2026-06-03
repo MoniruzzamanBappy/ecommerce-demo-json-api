@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1951,
+      "image_url": "https://picsum.photos/seed/kbeauty-vitamin-c-brightening-ampoule-195-1/800/800",
+      "is_primary": true,
+      "alt": "Vitamin C Brightening Ampoule 195 image 1"
+    },
+    {
+      "id": 1952,
+      "image_url": "https://picsum.photos/seed/kbeauty-vitamin-c-brightening-ampoule-195-2/800/800",
+      "is_primary": false,
+      "alt": "Vitamin C Brightening Ampoule 195 image 2"
+    },
+    {
+      "id": 1953,
+      "image_url": "https://picsum.photos/seed/kbeauty-vitamin-c-brightening-ampoule-195-3/800/800",
+      "is_primary": false,
+      "alt": "Vitamin C Brightening Ampoule 195 image 3"
+    },
+    {
+      "id": 1954,
+      "image_url": "https://picsum.photos/seed/kbeauty-vitamin-c-brightening-ampoule-195-4/800/800",
+      "is_primary": false,
+      "alt": "Vitamin C Brightening Ampoule 195 image 4"
+    }
+  ]
+}

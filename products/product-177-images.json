@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1771,
+      "image_url": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-1/800/800",
+      "is_primary": true,
+      "alt": "SKIN1004 BHA Blackhead Cleansing Gel image 1"
+    },
+    {
+      "id": 1772,
+      "image_url": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-2/800/800",
+      "is_primary": false,
+      "alt": "SKIN1004 BHA Blackhead Cleansing Gel image 2"
+    },
+    {
+      "id": 1773,
+      "image_url": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-3/800/800",
+      "is_primary": false,
+      "alt": "SKIN1004 BHA Blackhead Cleansing Gel image 3"
+    },
+    {
+      "id": 1774,
+      "image_url": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-4/800/800",
+      "is_primary": false,
+      "alt": "SKIN1004 BHA Blackhead Cleansing Gel image 4"
+    }
+  ]
+}

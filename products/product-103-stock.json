@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 103,
+    "stock": 40,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1031,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "ANUA-H77-250",
+        "price": 1890,
+        "stock": 40,
+        "is_default": true
+      }
+    ]
+  }
+}

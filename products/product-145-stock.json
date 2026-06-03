@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 145,
+    "stock": 37,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1451,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "ANUA-145-200ml-1",
+        "price": 1060,
+        "stock": 37,
+        "is_default": true
+      },
+      {
+        "id": 1452,
+        "type": "size",
+        "name": "200 ml",
+        "sku": "ANUA-145-200ml-2",
+        "price": 1240,
+        "stock": 34,
+        "is_default": false
+      }
+    ]
+  }
+}

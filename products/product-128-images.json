@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1281,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-lip-balm-1/800/800",
+      "is_primary": true,
+      "alt": "Ceramide Lip Balm image 1"
+    },
+    {
+      "id": 1282,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-lip-balm-2/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Lip Balm image 2"
+    },
+    {
+      "id": 1283,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-lip-balm-3/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Lip Balm image 3"
+    },
+    {
+      "id": 1284,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-lip-balm-4/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Lip Balm image 4"
+    }
+  ]
+}

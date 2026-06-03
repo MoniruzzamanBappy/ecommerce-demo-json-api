@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1661,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-rice-glow-wash-off-mask-1/800/800",
+      "is_primary": true,
+      "alt": "Round Lab Rice Glow Wash-Off Mask image 1"
+    },
+    {
+      "id": 1662,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-rice-glow-wash-off-mask-2/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Rice Glow Wash-Off Mask image 2"
+    },
+    {
+      "id": 1663,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-rice-glow-wash-off-mask-3/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Rice Glow Wash-Off Mask image 3"
+    },
+    {
+      "id": 1664,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-rice-glow-wash-off-mask-4/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Rice Glow Wash-Off Mask image 4"
+    }
+  ]
+}

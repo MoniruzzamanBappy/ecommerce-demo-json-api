@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 182,
+    "stock": 35,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1821,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "SOMEBYMI-182-70pcs-1",
+        "price": 2160,
+        "stock": 35,
+        "is_default": true
+      },
+      {
+        "id": 1822,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "SOMEBYMI-182-70pcs-2",
+        "price": 2340,
+        "stock": 32,
+        "is_default": false
+      }
+    ]
+  }
+}

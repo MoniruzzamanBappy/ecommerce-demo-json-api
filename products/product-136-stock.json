@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 136,
+    "stock": 34,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1361,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "ROUNDLAB-136-30ml-1",
+        "price": 1760,
+        "stock": 34,
+        "is_default": true
+      },
+      {
+        "id": 1362,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "ROUNDLAB-136-30ml-2",
+        "price": 1940,
+        "stock": 31,
+        "is_default": false
+      }
+    ]
+  }
+}

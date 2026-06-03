@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1211,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-1/800/800",
+      "is_primary": true,
+      "alt": "Green Plum Refreshing Cleanser image 1"
+    },
+    {
+      "id": 1212,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-2/800/800",
+      "is_primary": false,
+      "alt": "Green Plum Refreshing Cleanser image 2"
+    },
+    {
+      "id": 1213,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-3/800/800",
+      "is_primary": false,
+      "alt": "Green Plum Refreshing Cleanser image 3"
+    },
+    {
+      "id": 1214,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-4/800/800",
+      "is_primary": false,
+      "alt": "Green Plum Refreshing Cleanser image 4"
+    }
+  ]
+}

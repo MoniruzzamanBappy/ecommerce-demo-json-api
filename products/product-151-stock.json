@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 151,
+    "stock": 61,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1511,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "INNISFREE-151-80ml-1",
+        "price": 2440,
+        "stock": 61,
+        "is_default": true
+      },
+      {
+        "id": 1512,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "INNISFREE-151-80ml-2",
+        "price": 2620,
+        "stock": 58,
+        "is_default": false
+      }
+    ]
+  }
+}

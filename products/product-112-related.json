@@ -1,0 +1,401 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 101,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "Low pH Good Morning Gel Cleanser",
+      "slug": "low-ph-good-morning-gel-cleanser",
+      "short_description": "Gentle low-pH daily gel cleanser.",
+      "price": 1450,
+      "discount_price": 1250,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 214,
+      "stock": 35,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "acne",
+        "oil_control",
+        "pores"
+      ],
+      "key_ingredients": [
+        "Tea Tree Leaf Oil",
+        "Betaine Salicylate",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 113,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "Rice Water Bright Cleansing Foam",
+      "slug": "rice-water-bright-cleansing-foam",
+      "short_description": "Creamy foam cleanser for clear daily cleansing.",
+      "price": 1300,
+      "discount_price": 1200,
+      "discount_percentage": 8,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 391,
+      "stock": 55,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "sensitive",
+        "normal"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Extract",
+        "Glycerin",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 121,
+      "category_id": 1,
+      "brand_id": 9,
+      "name": "Green Plum Refreshing Cleanser",
+      "slug": "green-plum-refreshing-cleanser",
+      "short_description": "Mild gel cleanser for morning and night routines.",
+      "price": 2650,
+      "discount_price": 2360,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 157,
+      "stock": 18,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "oily",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "oil_control",
+        "pores",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Green Plum Water",
+        "Mung Bean Extract",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 129,
+      "category_id": 1,
+      "brand_id": 7,
+      "name": "Calming Cica Cleansing Balm",
+      "slug": "calming-cica-cleansing-balm",
+      "short_description": "Soft balm cleanser that melts makeup and SPF.",
+      "price": 2100,
+      "discount_price": 1890,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-calming-cica-cleansing-balm-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 230,
+      "stock": 42,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "oily",
+        "dry",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "barrier_care",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Sunflower Seed Oil",
+        "Shea Butter"
+      ]
+    },
+    {
+      "id": 137,
+      "category_id": 1,
+      "brand_id": 5,
+      "name": "BHA Blackhead Cleansing Gel",
+      "slug": "bha-blackhead-cleansing-gel",
+      "short_description": "Deep cleansing gel for pores and excess oil.",
+      "price": 1550,
+      "discount_price": 1300,
+      "discount_percentage": 16,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-bha-blackhead-cleansing-gel-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 172,
+      "stock": 36,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "dry"
+      ],
+      "skin_concerns": [
+        "blackheads",
+        "pores",
+        "oil_control"
+      ],
+      "key_ingredients": [
+        "BHA",
+        "Tea Tree",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 145,
+      "category_id": 1,
+      "brand_id": 3,
+      "name": "Propolis Honey Foam Cleanser",
+      "slug": "propolis-honey-foam-cleanser",
+      "short_description": "Gentle honey cleanser for smooth hydrated skin.",
+      "price": 1150,
+      "discount_price": 1060,
+      "discount_percentage": 8,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 112,
+      "stock": 37,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "normal",
+        "combination",
+        "oily"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Propolis",
+        "Honey Extract",
+        "Ceramide"
+      ]
+    },
+    {
+      "id": 153,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "COSRX Rice Water Bright Cleansing Foam",
+      "slug": "cosrx-rice-water-bright-cleansing-foam",
+      "short_description": "Creamy foam cleanser for clear daily cleansing.",
+      "price": 1400,
+      "discount_price": 1250,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-rice-water-bright-cleansing-foam-thumb/800/800",
+      "rating": 4.2,
+      "total_reviews": 215,
+      "stock": 63,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Extract",
+        "Glycerin",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 161,
+      "category_id": 1,
+      "brand_id": 9,
+      "name": "Innisfree Green Plum Refreshing Cleanser",
+      "slug": "innisfree-green-plum-refreshing-cleanser",
+      "short_description": "Mild gel cleanser for morning and night routines.",
+      "price": 1500,
+      "discount_price": 1230,
+      "discount_percentage": 18,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 265,
+      "stock": 44,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "normal",
+        "dry"
+      ],
+      "skin_concerns": [
+        "oil_control",
+        "pores",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Green Plum Water",
+        "Mung Bean Extract",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 169,
+      "category_id": 1,
+      "brand_id": 7,
+      "name": "Torriden Calming Cica Cleansing Balm",
+      "slug": "torriden-calming-cica-cleansing-balm",
+      "short_description": "Soft balm cleanser that melts makeup and SPF.",
+      "price": 2350,
+      "discount_price": 2140,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 321,
+      "stock": 53,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "dry",
+        "oily",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "barrier_care",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Sunflower Seed Oil",
+        "Shea Butter"
+      ]
+    },
+    {
+      "id": 177,
+      "category_id": 1,
+      "brand_id": 5,
+      "name": "SKIN1004 BHA Blackhead Cleansing Gel",
+      "slug": "skin1004-bha-blackhead-cleansing-gel",
+      "short_description": "Deep cleansing gel for pores and excess oil.",
+      "price": 1550,
+      "discount_price": 1430,
+      "discount_percentage": 8,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 103,
+      "stock": 47,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "blackheads",
+        "pores",
+        "oil_control"
+      ],
+      "key_ingredients": [
+        "BHA",
+        "Tea Tree",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 185,
+      "category_id": 1,
+      "brand_id": 3,
+      "name": "Anua Propolis Honey Foam Cleanser",
+      "slug": "anua-propolis-honey-foam-cleanser",
+      "short_description": "Gentle honey cleanser for smooth hydrated skin.",
+      "price": 1750,
+      "discount_price": 1520,
+      "discount_percentage": 13,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-anua-propolis-honey-foam-cleanser-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 413,
+      "stock": 25,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "normal",
+        "sensitive",
+        "combination"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Propolis",
+        "Honey Extract",
+        "Ceramide"
+      ]
+    },
+    {
+      "id": 193,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "Rice Water Bright Cleansing Foam 193",
+      "slug": "rice-water-bright-cleansing-foam-193",
+      "short_description": "Creamy foam cleanser for clear daily cleansing.",
+      "price": 1400,
+      "discount_price": 1150,
+      "discount_percentage": 18,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 258,
+      "stock": 27,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "skin_concerns": [
+        "makeup_removal",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Extract",
+        "Glycerin",
+        "Panthenol"
+      ]
+    }
+  ]
+}

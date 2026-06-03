@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 172,
+    "category_id": 4,
+    "brand_id": 10,
+    "name": "Some By Mi Cica Recovery Cream",
+    "slug": "some-by-mi-cica-recovery-cream",
+    "short_description": "Calming cream for sensitive and acne-prone skin.",
+    "price": 950,
+    "discount_price": 830,
+    "discount_percentage": 13,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-thumb/800/800",
+    "rating": 4.4,
+    "total_reviews": 268,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dehydrated",
+      "normal",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "redness",
+      "acne",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "Centella",
+      "Madecassoside",
+      "Allantoin"
+    ],
+    "sku": "SOMEBYMI-172-80ml",
+    "description": "Some By Mi Cica Recovery Cream is part of a Korean beauty routine. A moisturizing cream that supports the skin barrier while leaving a comfortable daily finish. It features Centella, Madecassoside, Allantoin and is recommended for dehydrated, normal, sensitive skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a moderate amount as the last skincare step.",
+      "Massage gently over face and neck.",
+      "Use daily morning and night."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "80 ml",
+    "images": [
+      {
+        "id": 1721,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-1/800/800",
+        "is_primary": true,
+        "alt": "Some By Mi Cica Recovery Cream image 1"
+      },
+      {
+        "id": 1722,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-2/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cica Recovery Cream image 2"
+      },
+      {
+        "id": 1723,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-3/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cica Recovery Cream image 3"
+      },
+      {
+        "id": 1724,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-4/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cica Recovery Cream image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1721,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "SOMEBYMI-172-80ml-1",
+        "price": 830,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1722,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "SOMEBYMI-172-80ml-2",
+        "price": 1010,
+        "stock": 24,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dehydrated, Normal, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Redness, Acne, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Centella, Madecassoside, Allantoin"
+      },
+      {
+        "name": "Size",
+        "value": "80 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.4,
+      "total_reviews": 268,
+      "rating_count": {
+        "5": 141,
+        "4": 80,
+        "3": 32,
+        "2": 10,
+        "1": 5
+      }
+    },
+    "created_at": "2026-05-12T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 4,
+      "name": "Moisturizers",
+      "slug": "moisturizers"
+    },
+    "brand": {
+      "id": 10,
+      "name": "Some By Mi",
+      "slug": "some-by-mi",
+      "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300"
+    }
+  }
+}

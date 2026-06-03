@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 114,
+    "category_id": 2,
+    "brand_id": 2,
+    "name": "Propolis Synergy Toner",
+    "slug": "propolis-synergy-toner",
+    "short_description": "Nourishing toner for glow and barrier care.",
+    "price": 2650,
+    "discount_price": 2410,
+    "discount_percentage": 9,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-thumb/800/800",
+    "rating": 4.4,
+    "total_reviews": 303,
+    "stock": 45,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "normal",
+      "dehydrated",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "glow",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "Propolis Extract",
+      "Honey Extract",
+      "Betaine"
+    ],
+    "sku": "BEAUTYOFJOSEON-114-150ml",
+    "description": "Propolis Synergy Toner is part of a Korean beauty routine. A lightweight toner/essence step made to hydrate, refresh, and prepare skin for serum and cream. It features Propolis Extract, Honey Extract, Betaine and is recommended for normal, dehydrated, sensitive skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "After cleansing, pour a small amount onto palms or cotton pad.",
+      "Pat gently over face and neck until absorbed.",
+      "Follow with serum and moisturizer."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1141,
+        "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-1/800/800",
+        "is_primary": true,
+        "alt": "Propolis Synergy Toner image 1"
+      },
+      {
+        "id": 1142,
+        "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-2/800/800",
+        "is_primary": false,
+        "alt": "Propolis Synergy Toner image 2"
+      },
+      {
+        "id": 1143,
+        "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-3/800/800",
+        "is_primary": false,
+        "alt": "Propolis Synergy Toner image 3"
+      },
+      {
+        "id": 1144,
+        "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-4/800/800",
+        "is_primary": false,
+        "alt": "Propolis Synergy Toner image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1141,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "BEAUTYOFJOSEON-114-150ml-1",
+        "price": 2410,
+        "stock": 45,
+        "is_default": true
+      },
+      {
+        "id": 1142,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "BEAUTYOFJOSEON-114-150ml-2",
+        "price": 2590,
+        "stock": 42,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Normal, Dehydrated, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Glow, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Propolis Extract, Honey Extract, Betaine"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.4,
+      "total_reviews": 303,
+      "rating_count": {
+        "5": 159,
+        "4": 90,
+        "3": 36,
+        "2": 12,
+        "1": 6
+      }
+    },
+    "created_at": "2026-05-14T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 2,
+      "name": "Toners & Essences",
+      "slug": "toners-essences"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

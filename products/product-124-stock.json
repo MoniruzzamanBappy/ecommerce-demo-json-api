@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 124,
+    "stock": 55,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1241,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "BEAUTYOFJOSEON-124-80ml-1",
+        "price": 2330,
+        "stock": 55,
+        "is_default": true
+      },
+      {
+        "id": 1242,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "BEAUTYOFJOSEON-124-80ml-2",
+        "price": 2510,
+        "stock": 52,
+        "is_default": false
+      }
+    ]
+  }
+}

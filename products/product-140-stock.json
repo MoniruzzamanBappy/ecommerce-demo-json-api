@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 140,
+    "stock": 35,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1401,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "LANEIGE-140-100ml-1",
+        "price": 2110,
+        "stock": 35,
+        "is_default": true
+      },
+      {
+        "id": 1402,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "LANEIGE-140-100ml-2",
+        "price": 2290,
+        "stock": 32,
+        "is_default": false
+      }
+    ]
+  }
+}

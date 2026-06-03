@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 106,
+    "category_id": 5,
+    "brand_id": 2,
+    "name": "Relief Sun Rice + Probiotics SPF50+",
+    "slug": "relief-sun-rice-probiotics-spf50",
+    "short_description": "Creamy sunscreen with rice and probiotics.",
+    "price": 2050,
+    "discount_price": 1850,
+    "discount_percentage": 10,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-thumb/800/800",
+    "rating": 4.9,
+    "total_reviews": 302,
+    "stock": 18,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "skin_concerns": [
+      "sun_protection",
+      "brightening",
+      "dryness"
+    ],
+    "key_ingredients": [
+      "Rice Extract",
+      "Probiotics",
+      "Niacinamide"
+    ],
+    "sku": "BOJ-RSUN-50",
+    "description": "A comfortable daily sunscreen with a skin-care-like texture for healthy glow.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply an appropriate amount to clean skin.",
+      "Gently pat until absorbed.",
+      "Use sunscreen in the morning routine when needed."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "50 ml",
+    "images": [
+      {
+        "id": 1061,
+        "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-1/800/800",
+        "is_primary": true,
+        "alt": "Relief Sun Rice + Probiotics SPF50+ image 1"
+      },
+      {
+        "id": 1062,
+        "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-2/800/800",
+        "is_primary": false,
+        "alt": "Relief Sun Rice + Probiotics SPF50+ image 2"
+      },
+      {
+        "id": 1063,
+        "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-3/800/800",
+        "is_primary": false,
+        "alt": "Relief Sun Rice + Probiotics SPF50+ image 3"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1061,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "BOJ-RSUN-50",
+        "price": 1850,
+        "stock": 18,
+        "is_default": true
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Normal, Dry, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Sun Protection, Brightening, Dryness"
+      },
+      {
+        "name": "Size",
+        "value": "50 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.9,
+      "total_reviews": 302,
+      "rating_count": {
+        "5": 196,
+        "4": 66,
+        "3": 24,
+        "2": 9,
+        "1": 7
+      }
+    },
+    "created_at": "2026-05-06T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 5,
+      "name": "Sunscreens",
+      "slug": "sunscreens"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1451,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-1/800/800",
+      "is_primary": true,
+      "alt": "Propolis Honey Foam Cleanser image 1"
+    },
+    {
+      "id": 1452,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-2/800/800",
+      "is_primary": false,
+      "alt": "Propolis Honey Foam Cleanser image 2"
+    },
+    {
+      "id": 1453,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-3/800/800",
+      "is_primary": false,
+      "alt": "Propolis Honey Foam Cleanser image 3"
+    },
+    {
+      "id": 1454,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-4/800/800",
+      "is_primary": false,
+      "alt": "Propolis Honey Foam Cleanser image 4"
+    }
+  ]
+}

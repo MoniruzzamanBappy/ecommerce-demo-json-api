@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 102,
+    "stock": 28,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1021,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "BOJ-GDS-30",
+        "price": 1650,
+        "stock": 28,
+        "is_default": true
+      }
+    ]
+  }
+}

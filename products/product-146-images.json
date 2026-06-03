@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1461,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Green Tea Balancing Toner image 1"
+    },
+    {
+      "id": 1462,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Green Tea Balancing Toner image 2"
+    },
+    {
+      "id": 1463,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Green Tea Balancing Toner image 3"
+    },
+    {
+      "id": 1464,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Green Tea Balancing Toner image 4"
+    }
+  ]
+}

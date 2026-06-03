@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1981,
+      "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-1/800/800",
+      "is_primary": true,
+      "alt": "Tea Tree Calming Sheet Mask Set 198 image 1"
+    },
+    {
+      "id": 1982,
+      "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-2/800/800",
+      "is_primary": false,
+      "alt": "Tea Tree Calming Sheet Mask Set 198 image 2"
+    },
+    {
+      "id": 1983,
+      "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-3/800/800",
+      "is_primary": false,
+      "alt": "Tea Tree Calming Sheet Mask Set 198 image 3"
+    },
+    {
+      "id": 1984,
+      "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-4/800/800",
+      "is_primary": false,
+      "alt": "Tea Tree Calming Sheet Mask Set 198 image 4"
+    }
+  ]
+}

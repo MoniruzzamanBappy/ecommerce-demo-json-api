@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 138,
+    "stock": 59,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1381,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "ISNTREE-138-150ml-1",
+        "price": 980,
+        "stock": 59,
+        "is_default": true
+      },
+      {
+        "id": 1382,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "ISNTREE-138-150ml-2",
+        "price": 1160,
+        "stock": 56,
+        "is_default": false
+      }
+    ]
+  }
+}

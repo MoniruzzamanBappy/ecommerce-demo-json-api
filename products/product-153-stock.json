@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 153,
+    "stock": 63,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1531,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "COSRX-153-150ml-1",
+        "price": 1250,
+        "stock": 63,
+        "is_default": true
+      },
+      {
+        "id": 1532,
+        "type": "size",
+        "name": "200 ml",
+        "sku": "COSRX-153-150ml-2",
+        "price": 1430,
+        "stock": 60,
+        "is_default": false
+      }
+    ]
+  }
+}

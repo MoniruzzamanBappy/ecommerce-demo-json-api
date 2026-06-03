@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1421,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-hydrogel-mask-set-1/800/800",
+      "is_primary": true,
+      "alt": "Hyaluronic Hydrogel Mask Set image 1"
+    },
+    {
+      "id": 1422,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-hydrogel-mask-set-2/800/800",
+      "is_primary": false,
+      "alt": "Hyaluronic Hydrogel Mask Set image 2"
+    },
+    {
+      "id": 1423,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-hydrogel-mask-set-3/800/800",
+      "is_primary": false,
+      "alt": "Hyaluronic Hydrogel Mask Set image 3"
+    },
+    {
+      "id": 1424,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-hydrogel-mask-set-4/800/800",
+      "is_primary": false,
+      "alt": "Hyaluronic Hydrogel Mask Set image 4"
+    }
+  ]
+}

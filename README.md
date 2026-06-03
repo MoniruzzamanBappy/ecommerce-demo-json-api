@@ -40,3 +40,8 @@ support/
 
 All image URLs are placeholder CDN paths using `https://cdn.example.com/kbeauty/...`.
 Replace these with Firebase Storage, Cloudinary, or GitHub-hosted image URLs when you add real assets.
+
+
+## Expanded mock data update
+
+This version includes 100 product list items, 100 full product detail JSON files, expanded category product files, product image/review/stock/related files for every product, expanded home sections, admin product lists/details, cart, wishlist, and db.json product data.

@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 162,
+    "stock": 37,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1621,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "SOMEBYMI-162-150ml-1",
+        "price": 2480,
+        "stock": 37,
+        "is_default": true
+      },
+      {
+        "id": 1622,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "SOMEBYMI-162-150ml-2",
+        "price": 2660,
+        "stock": 34,
+        "is_default": false
+      }
+    ]
+  }
+}

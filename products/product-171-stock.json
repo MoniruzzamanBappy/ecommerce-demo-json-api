@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 171,
+    "stock": 61,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1711,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "INNISFREE-171-50ml-1",
+        "price": 980,
+        "stock": 61,
+        "is_default": true
+      },
+      {
+        "id": 1712,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "INNISFREE-171-50ml-2",
+        "price": 1160,
+        "stock": 58,
+        "is_default": false
+      }
+    ]
+  }
+}

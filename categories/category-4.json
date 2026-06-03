@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 4,
+    "parent_id": null,
+    "name": "Moisturizers",
+    "slug": "moisturizers",
+    "description": "Creams, gels, lotions, and sleeping masks for daily hydration.",
+    "image_url": "https://picsum.photos/seed/kbeauty-moisturizers/600/400",
+    "status": "active"
+  }
+}

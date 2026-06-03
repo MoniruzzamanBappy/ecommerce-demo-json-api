@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 152,
+    "category_id": 8,
+    "brand_id": 10,
+    "name": "Cooling Eye Gel Patches",
+    "slug": "cooling-eye-gel-patches",
+    "short_description": "Hydrating gel patches for tired eyes.",
+    "price": 1050,
+    "discount_price": 910,
+    "discount_percentage": 13,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-thumb/800/800",
+    "rating": 4.8,
+    "total_reviews": 253,
+    "stock": 21,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dry",
+      "normal",
+      "all",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "dullness",
+      "plumping"
+    ],
+    "key_ingredients": [
+      "Hyaluronic Acid",
+      "Caffeine",
+      "Green Tea"
+    ],
+    "sku": "SOMEBYMI-152-30ml",
+    "description": "Cooling Eye Gel Patches is part of a Korean beauty routine. An eye care product for hydration, brightness, and early firming support around the eye area. It features Hyaluronic Acid, Caffeine, Green Tea and is recommended for dry, normal, all skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount around the eye area.",
+      "Tap gently with ring finger until absorbed.",
+      "Use morning and evening."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1521,
+        "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-1/800/800",
+        "is_primary": true,
+        "alt": "Cooling Eye Gel Patches image 1"
+      },
+      {
+        "id": 1522,
+        "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-2/800/800",
+        "is_primary": false,
+        "alt": "Cooling Eye Gel Patches image 2"
+      },
+      {
+        "id": 1523,
+        "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-3/800/800",
+        "is_primary": false,
+        "alt": "Cooling Eye Gel Patches image 3"
+      },
+      {
+        "id": 1524,
+        "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-4/800/800",
+        "is_primary": false,
+        "alt": "Cooling Eye Gel Patches image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1521,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "SOMEBYMI-152-30ml-1",
+        "price": 910,
+        "stock": 21,
+        "is_default": true
+      },
+      {
+        "id": 1522,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "SOMEBYMI-152-30ml-2",
+        "price": 1090,
+        "stock": 18,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dry, Normal, All, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Dullness, Plumping"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Hyaluronic Acid, Caffeine, Green Tea"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.8,
+      "total_reviews": 253,
+      "rating_count": {
+        "5": 184,
+        "4": 50,
+        "3": 15,
+        "2": 3,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-22T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 8,
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care"
+    },
+    "brand": {
+      "id": 10,
+      "name": "Some By Mi",
+      "slug": "some-by-mi",
+      "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300"
+    }
+  }
+}

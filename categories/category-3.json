@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 3,
+    "parent_id": null,
+    "name": "Serums & Ampoules",
+    "slug": "serums-ampoules",
+    "description": "Targeted treatments for glow, acne, spots, pores, and barrier repair.",
+    "image_url": "https://picsum.photos/seed/kbeauty-serums-ampoules/600/400",
+    "status": "active"
+  }
+}

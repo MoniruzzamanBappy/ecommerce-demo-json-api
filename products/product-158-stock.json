@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 158,
+    "stock": 40,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1581,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "ISNTREE-158-70pcs-1",
+        "price": 1890,
+        "stock": 40,
+        "is_default": true
+      },
+      {
+        "id": 1582,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "ISNTREE-158-70pcs-2",
+        "price": 2070,
+        "stock": 37,
+        "is_default": false
+      }
+    ]
+  }
+}

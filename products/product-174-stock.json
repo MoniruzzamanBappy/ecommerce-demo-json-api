@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 174,
+    "stock": 44,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1741,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "BEAUTYOFJOSEON-174-70pcs-1",
+        "price": 1800,
+        "stock": 44,
+        "is_default": true
+      },
+      {
+        "id": 1742,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "BEAUTYOFJOSEON-174-70pcs-2",
+        "price": 1980,
+        "stock": 41,
+        "is_default": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 178,
+    "category_id": 2,
+    "brand_id": 6,
+    "name": "Isntree Hyaluronic Acid Toner Plus",
+    "slug": "isntree-hyaluronic-acid-toner-plus",
+    "short_description": "Hydrating toner for plump dewy skin.",
+    "price": 1600,
+    "discount_price": 1360,
+    "discount_percentage": 15,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-thumb/800/800",
+    "rating": 4.6,
+    "total_reviews": 412,
+    "stock": 52,
+    "stock_status": "in_stock",
+    "is_wishlist": true,
+    "skin_types": [
+      "combination",
+      "dry",
+      "dehydrated"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "plumping",
+      "glow"
+    ],
+    "key_ingredients": [
+      "Hyaluronic Acid",
+      "Betaine",
+      "Aloe Vera"
+    ],
+    "sku": "ISNTREE-178-150ml",
+    "description": "Isntree Hyaluronic Acid Toner Plus is part of a Korean beauty routine. A lightweight toner/essence step made to hydrate, refresh, and prepare skin for serum and cream. It features Hyaluronic Acid, Betaine, Aloe Vera and is recommended for combination, dry, dehydrated skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "After cleansing, pour a small amount onto palms or cotton pad.",
+      "Pat gently over face and neck until absorbed.",
+      "Follow with serum and moisturizer."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1781,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-1/800/800",
+        "is_primary": true,
+        "alt": "Isntree Hyaluronic Acid Toner Plus image 1"
+      },
+      {
+        "id": 1782,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-2/800/800",
+        "is_primary": false,
+        "alt": "Isntree Hyaluronic Acid Toner Plus image 2"
+      },
+      {
+        "id": 1783,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-3/800/800",
+        "is_primary": false,
+        "alt": "Isntree Hyaluronic Acid Toner Plus image 3"
+      },
+      {
+        "id": 1784,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-4/800/800",
+        "is_primary": false,
+        "alt": "Isntree Hyaluronic Acid Toner Plus image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1781,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "ISNTREE-178-150ml-1",
+        "price": 1360,
+        "stock": 52,
+        "is_default": true
+      },
+      {
+        "id": 1782,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "ISNTREE-178-150ml-2",
+        "price": 1540,
+        "stock": 49,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Combination, Dry, Dehydrated"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Plumping, Glow"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Hyaluronic Acid, Betaine, Aloe Vera"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.6,
+      "total_reviews": 412,
+      "rating_count": {
+        "5": 256,
+        "4": 103,
+        "3": 37,
+        "2": 12,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-18T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 2,
+      "name": "Toners & Essences",
+      "slug": "toners-essences"
+    },
+    "brand": {
+      "id": 6,
+      "name": "Isntree",
+      "slug": "isntree",
+      "logo_url": "https://picsum.photos/seed/kbeauty-isntree/300/300"
+    }
+  }
+}

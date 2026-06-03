@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 104,
+    "stock": 22,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1041,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "RL-BJSC-50",
+        "price": 1750,
+        "stock": 22,
+        "is_default": true
+      }
+    ]
+  }
+}

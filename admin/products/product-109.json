@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 109,
+    "category_id": 7,
+    "brand_id": 10,
+    "name": "AHA BHA PHA 30 Days Miracle Toner",
+    "slug": "aha-bha-pha-miracle-toner",
+    "short_description": "Gentle exfoliating toner for texture.",
+    "price": 1900,
+    "discount_price": 1690,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-thumb/800/800",
+    "rating": 4.5,
+    "total_reviews": 167,
+    "stock": 20,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "oily",
+      "combination",
+      "acne_prone"
+    ],
+    "skin_concerns": [
+      "acne",
+      "pores",
+      "texture"
+    ],
+    "key_ingredients": [
+      "AHA",
+      "BHA",
+      "PHA"
+    ],
+    "sku": "SBM-ABP-150",
+    "description": "A toner with AHA, BHA, and PHA designed for rough texture and pore care.",
+    "is_featured": true,
+    "is_best_selling": false,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply an appropriate amount to clean skin.",
+      "Gently pat until absorbed.",
+      "Use sunscreen in the morning routine when needed."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1091,
+        "image_url": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-1/800/800",
+        "is_primary": true,
+        "alt": "AHA BHA PHA 30 Days Miracle Toner image 1"
+      },
+      {
+        "id": 1092,
+        "image_url": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-2/800/800",
+        "is_primary": false,
+        "alt": "AHA BHA PHA 30 Days Miracle Toner image 2"
+      },
+      {
+        "id": 1093,
+        "image_url": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-3/800/800",
+        "is_primary": false,
+        "alt": "AHA BHA PHA 30 Days Miracle Toner image 3"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1091,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "SBM-ABP-150",
+        "price": 1690,
+        "stock": 20,
+        "is_default": true
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Oily, Combination, Acne Prone"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Acne, Pores, Texture"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.5,
+      "total_reviews": 167,
+      "rating_count": {
+        "5": 108,
+        "4": 36,
+        "3": 13,
+        "2": 5,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-09T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 10,
+      "name": "Some By Mi",
+      "slug": "some-by-mi",
+      "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300"
+    }
+  }
+}

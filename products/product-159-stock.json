@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 159,
+    "stock": 31,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1591,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "TORRIDEN-159-25ml-1",
+        "price": 2360,
+        "stock": 31,
+        "is_default": true
+      },
+      {
+        "id": 1592,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "TORRIDEN-159-25ml-2",
+        "price": 2540,
+        "stock": 28,
+        "is_default": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 164,
+    "category_id": 4,
+    "brand_id": 2,
+    "name": "Beauty of Joseon Water Bank Gel Moisturizer",
+    "slug": "beauty-of-joseon-water-bank-gel-moisturizer",
+    "short_description": "Light gel cream for fresh hydration.",
+    "price": 1400,
+    "discount_price": 1290,
+    "discount_percentage": 8,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-thumb/800/800",
+    "rating": 4.5,
+    "total_reviews": 367,
+    "stock": 10,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dehydrated",
+      "dry"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "oil_control",
+      "plumping"
+    ],
+    "key_ingredients": [
+      "Hyaluronic Acid",
+      "Green Tea",
+      "Betaine"
+    ],
+    "sku": "BEAUTYOFJOSEON-164-100ml",
+    "description": "Beauty of Joseon Water Bank Gel Moisturizer is part of a Korean beauty routine. A moisturizing cream that supports the skin barrier while leaving a comfortable daily finish. It features Hyaluronic Acid, Green Tea, Betaine and is recommended for dehydrated, dry skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a moderate amount as the last skincare step.",
+      "Massage gently over face and neck.",
+      "Use daily morning and night."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "100 ml",
+    "images": [
+      {
+        "id": 1641,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-1/800/800",
+        "is_primary": true,
+        "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 1"
+      },
+      {
+        "id": 1642,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-2/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 2"
+      },
+      {
+        "id": 1643,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-3/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 3"
+      },
+      {
+        "id": 1644,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-4/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1641,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "BEAUTYOFJOSEON-164-100ml-1",
+        "price": 1290,
+        "stock": 10,
+        "is_default": true
+      },
+      {
+        "id": 1642,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "BEAUTYOFJOSEON-164-100ml-2",
+        "price": 1470,
+        "stock": 7,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dehydrated, Dry"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Oil Control, Plumping"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Hyaluronic Acid, Green Tea, Betaine"
+      },
+      {
+        "name": "Size",
+        "value": "100 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.5,
+      "total_reviews": 367,
+      "rating_count": {
+        "5": 192,
+        "4": 110,
+        "3": 44,
+        "2": 14,
+        "1": 7
+      }
+    },
+    "created_at": "2026-05-04T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 4,
+      "name": "Moisturizers",
+      "slug": "moisturizers"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

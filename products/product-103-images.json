@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1031,
+      "image_url": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Heartleaf 77 Soothing Toner image 1"
+    },
+    {
+      "id": 1032,
+      "image_url": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Heartleaf 77 Soothing Toner image 2"
+    },
+    {
+      "id": 1033,
+      "image_url": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Heartleaf 77 Soothing Toner image 3"
+    }
+  ]
+}

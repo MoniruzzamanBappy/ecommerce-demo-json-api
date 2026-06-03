@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 146,
+    "category_id": 2,
+    "brand_id": 4,
+    "name": "Green Tea Balancing Toner",
+    "slug": "green-tea-balancing-toner",
+    "short_description": "Refreshing toner for oily and combination skin.",
+    "price": 1150,
+    "discount_price": 1020,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 358,
+    "stock": 31,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dry",
+      "sensitive",
+      "combination"
+    ],
+    "skin_concerns": [
+      "oil_control",
+      "pores",
+      "texture"
+    ],
+    "key_ingredients": [
+      "Green Tea",
+      "Willow Bark",
+      "Panthenol"
+    ],
+    "sku": "ROUNDLAB-146-150ml",
+    "description": "Green Tea Balancing Toner is part of a Korean beauty routine. A lightweight toner/essence step made to hydrate, refresh, and prepare skin for serum and cream. It features Green Tea, Willow Bark, Panthenol and is recommended for dry, sensitive, combination skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "After cleansing, pour a small amount onto palms or cotton pad.",
+      "Pat gently over face and neck until absorbed.",
+      "Follow with serum and moisturizer."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1461,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-1/800/800",
+        "is_primary": true,
+        "alt": "Green Tea Balancing Toner image 1"
+      },
+      {
+        "id": 1462,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-2/800/800",
+        "is_primary": false,
+        "alt": "Green Tea Balancing Toner image 2"
+      },
+      {
+        "id": 1463,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-3/800/800",
+        "is_primary": false,
+        "alt": "Green Tea Balancing Toner image 3"
+      },
+      {
+        "id": 1464,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-tea-balancing-toner-4/800/800",
+        "is_primary": false,
+        "alt": "Green Tea Balancing Toner image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1461,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "ROUNDLAB-146-150ml-1",
+        "price": 1020,
+        "stock": 31,
+        "is_default": true
+      },
+      {
+        "id": 1462,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "ROUNDLAB-146-150ml-2",
+        "price": 1200,
+        "stock": 28,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dry, Sensitive, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Oil Control, Pores, Texture"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Green Tea, Willow Bark, Panthenol"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 358,
+      "rating_count": {
+        "5": 224,
+        "4": 89,
+        "3": 32,
+        "2": 10,
+        "1": 3
+      }
+    },
+    "created_at": "2026-05-16T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 2,
+      "name": "Toners & Essences",
+      "slug": "toners-essences"
+    },
+    "brand": {
+      "id": 4,
+      "name": "Round Lab",
+      "slug": "round-lab",
+      "logo_url": "https://picsum.photos/seed/kbeauty-round-lab/300/300"
+    }
+  }
+}

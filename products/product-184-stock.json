@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 184,
+    "stock": 50,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1841,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "BEAUTYOFJOSEON-184-30ml-1",
+        "price": 2260,
+        "stock": 50,
+        "is_default": true
+      },
+      {
+        "id": 1842,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "BEAUTYOFJOSEON-184-30ml-2",
+        "price": 2440,
+        "stock": 47,
+        "is_default": false
+      }
+    ]
+  }
+}

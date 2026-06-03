@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 197,
+    "stock": 26,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1971,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "SKIN1004-197-70ml-1",
+        "price": 930,
+        "stock": 26,
+        "is_default": true
+      },
+      {
+        "id": 1972,
+        "type": "size",
+        "name": "70 ml",
+        "sku": "SKIN1004-197-70ml-2",
+        "price": 1110,
+        "stock": 23,
+        "is_default": false
+      }
+    ]
+  }
+}

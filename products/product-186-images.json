@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1861,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-green-tea-balancing-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Round Lab Green Tea Balancing Toner image 1"
+    },
+    {
+      "id": 1862,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-green-tea-balancing-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Green Tea Balancing Toner image 2"
+    },
+    {
+      "id": 1863,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-green-tea-balancing-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Green Tea Balancing Toner image 3"
+    },
+    {
+      "id": 1864,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-green-tea-balancing-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Green Tea Balancing Toner image 4"
+    }
+  ]
+}

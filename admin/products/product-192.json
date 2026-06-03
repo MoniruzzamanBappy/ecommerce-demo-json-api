@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 192,
+    "category_id": 8,
+    "brand_id": 10,
+    "name": "Some By Mi Cooling Eye Gel Patches",
+    "slug": "some-by-mi-cooling-eye-gel-patches",
+    "short_description": "Hydrating gel patches for tired eyes.",
+    "price": 1100,
+    "discount_price": 970,
+    "discount_percentage": 12,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-some-by-mi-cooling-eye-gel-patches-thumb/800/800",
+    "rating": 4.6,
+    "total_reviews": 396,
+    "stock": 63,
+    "stock_status": "in_stock",
+    "is_wishlist": true,
+    "skin_types": [
+      "all",
+      "sensitive",
+      "dry"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "dullness",
+      "plumping"
+    ],
+    "key_ingredients": [
+      "Hyaluronic Acid",
+      "Caffeine",
+      "Green Tea"
+    ],
+    "sku": "SOMEBYMI-192-30ml",
+    "description": "Some By Mi Cooling Eye Gel Patches is part of a Korean beauty routine. An eye care product for hydration, brightness, and early firming support around the eye area. It features Hyaluronic Acid, Caffeine, Green Tea and is recommended for all, sensitive, dry skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount around the eye area.",
+      "Tap gently with ring finger until absorbed.",
+      "Use morning and evening."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1921,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cooling-eye-gel-patches-1/800/800",
+        "is_primary": true,
+        "alt": "Some By Mi Cooling Eye Gel Patches image 1"
+      },
+      {
+        "id": 1922,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cooling-eye-gel-patches-2/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cooling Eye Gel Patches image 2"
+      },
+      {
+        "id": 1923,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cooling-eye-gel-patches-3/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cooling Eye Gel Patches image 3"
+      },
+      {
+        "id": 1924,
+        "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-cooling-eye-gel-patches-4/800/800",
+        "is_primary": false,
+        "alt": "Some By Mi Cooling Eye Gel Patches image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1921,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "SOMEBYMI-192-30ml-1",
+        "price": 970,
+        "stock": 63,
+        "is_default": true
+      },
+      {
+        "id": 1922,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "SOMEBYMI-192-30ml-2",
+        "price": 1150,
+        "stock": 60,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All, Sensitive, Dry"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Dullness, Plumping"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Hyaluronic Acid, Caffeine, Green Tea"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.6,
+      "total_reviews": 396,
+      "rating_count": {
+        "5": 248,
+        "4": 99,
+        "3": 35,
+        "2": 11,
+        "1": 3
+      }
+    },
+    "created_at": "2026-05-02T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 8,
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care"
+    },
+    "brand": {
+      "id": 10,
+      "name": "Some By Mi",
+      "slug": "some-by-mi",
+      "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300"
+    }
+  }
+}

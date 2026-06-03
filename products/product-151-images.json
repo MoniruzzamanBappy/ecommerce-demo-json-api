@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1511,
+      "image_url": "https://picsum.photos/seed/kbeauty-enzyme-powder-wash-1/800/800",
+      "is_primary": true,
+      "alt": "Enzyme Powder Wash image 1"
+    },
+    {
+      "id": 1512,
+      "image_url": "https://picsum.photos/seed/kbeauty-enzyme-powder-wash-2/800/800",
+      "is_primary": false,
+      "alt": "Enzyme Powder Wash image 2"
+    },
+    {
+      "id": 1513,
+      "image_url": "https://picsum.photos/seed/kbeauty-enzyme-powder-wash-3/800/800",
+      "is_primary": false,
+      "alt": "Enzyme Powder Wash image 3"
+    },
+    {
+      "id": 1514,
+      "image_url": "https://picsum.photos/seed/kbeauty-enzyme-powder-wash-4/800/800",
+      "is_primary": false,
+      "alt": "Enzyme Powder Wash image 4"
+    }
+  ]
+}

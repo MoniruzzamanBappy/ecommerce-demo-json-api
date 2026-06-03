@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1781,
+      "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-1/800/800",
+      "is_primary": true,
+      "alt": "Isntree Hyaluronic Acid Toner Plus image 1"
+    },
+    {
+      "id": 1782,
+      "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-2/800/800",
+      "is_primary": false,
+      "alt": "Isntree Hyaluronic Acid Toner Plus image 2"
+    },
+    {
+      "id": 1783,
+      "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-3/800/800",
+      "is_primary": false,
+      "alt": "Isntree Hyaluronic Acid Toner Plus image 3"
+    },
+    {
+      "id": 1784,
+      "image_url": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-4/800/800",
+      "is_primary": false,
+      "alt": "Isntree Hyaluronic Acid Toner Plus image 4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1701,
+      "image_url": "https://picsum.photos/seed/kbeauty-laneige-cica-calming-essence-1/800/800",
+      "is_primary": true,
+      "alt": "Laneige Cica Calming Essence image 1"
+    },
+    {
+      "id": 1702,
+      "image_url": "https://picsum.photos/seed/kbeauty-laneige-cica-calming-essence-2/800/800",
+      "is_primary": false,
+      "alt": "Laneige Cica Calming Essence image 2"
+    },
+    {
+      "id": 1703,
+      "image_url": "https://picsum.photos/seed/kbeauty-laneige-cica-calming-essence-3/800/800",
+      "is_primary": false,
+      "alt": "Laneige Cica Calming Essence image 3"
+    },
+    {
+      "id": 1704,
+      "image_url": "https://picsum.photos/seed/kbeauty-laneige-cica-calming-essence-4/800/800",
+      "is_primary": false,
+      "alt": "Laneige Cica Calming Essence image 4"
+    }
+  ]
+}

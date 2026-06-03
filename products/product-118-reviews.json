@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "message": "Product reviews fetched successfully",
+  "data": {
+    "items": [
+      {
+        "id": 11801,
+        "product_id": 118,
+        "user_id": 9,
+        "user_name": "Mahin Rahman",
+        "rating": 4,
+        "comment": "Great option for beginners building a K-beauty routine.",
+        "images": [],
+        "is_verified_purchase": false,
+        "created_at": "2026-05-23T10:00:00.000Z"
+      },
+      {
+        "id": 11802,
+        "product_id": 118,
+        "user_id": 10,
+        "user_name": "Sharmin Sultana",
+        "rating": 4,
+        "comment": "The product matches the description and arrived in good condition.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-24T11:00:00.000Z"
+      },
+      {
+        "id": 11803,
+        "product_id": 118,
+        "user_id": 1,
+        "user_name": "Ayesha Rahman",
+        "rating": 4,
+        "comment": "Works well in my daily routine and feels comfortable on skin.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-25T12:00:00.000Z"
+      },
+      {
+        "id": 11804,
+        "product_id": 118,
+        "user_id": 2,
+        "user_name": "Nusrat Jahan",
+        "rating": 4,
+        "comment": "Nice texture, absorbs quickly, and layers well with other products.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-26T13:00:00.000Z"
+      },
+      {
+        "id": 11805,
+        "product_id": 118,
+        "user_id": 3,
+        "user_name": "Farhana Islam",
+        "rating": 4,
+        "comment": "I noticed my skin looked calmer after regular use.",
+        "images": [],
+        "is_verified_purchase": false,
+        "created_at": "2026-05-27T14:00:00.000Z"
+      },
+      {
+        "id": 11806,
+        "product_id": 118,
+        "user_id": 4,
+        "user_name": "Sadia Akter",
+        "rating": 4,
+        "comment": "Good value for the price and packaging feels premium.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-28T15:00:00.000Z"
+      },
+      {
+        "id": 11807,
+        "product_id": 118,
+        "user_id": 5,
+        "user_name": "Maliha Chowdhury",
+        "rating": 4,
+        "comment": "Suitable for humid weather and does not feel heavy.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-29T16:00:00.000Z"
+      },
+      {
+        "id": 11808,
+        "product_id": 118,
+        "user_id": 6,
+        "user_name": "Nabila Hasan",
+        "rating": 4,
+        "comment": "A gentle formula that did not irritate my sensitive skin.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-05T17:00:00.000Z"
+      },
+      {
+        "id": 11809,
+        "product_id": 118,
+        "user_id": 7,
+        "user_name": "Tanvir Ahmed",
+        "rating": 4,
+        "comment": "Bought it again because it fits my Korean skincare routine.",
+        "images": [],
+        "is_verified_purchase": false,
+        "created_at": "2026-05-06T18:00:00.000Z"
+      },
+      {
+        "id": 11810,
+        "product_id": 118,
+        "user_id": 8,
+        "user_name": "Rafiq Karim",
+        "rating": 4,
+        "comment": "The finish is clean and my skin feels soft after use.",
+        "images": [],
+        "is_verified_purchase": true,
+        "created_at": "2026-05-07T19:00:00.000Z"
+      }
+    ],
+    "summary": {
+      "average_rating": 4.2,
+      "total_reviews": 383,
+      "rating_count": {
+        "5": 175,
+        "4": 122,
+        "3": 57,
+        "2": 22,
+        "1": 7
+      }
+    },
+    "pagination": {
+      "current_page": 1,
+      "per_page": 10,
+      "total": 10,
+      "last_page": 1
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 163,
+    "category_id": 3,
+    "brand_id": 1,
+    "name": "COSRX Cica Repair Serum",
+    "slug": "cosrx-cica-repair-serum",
+    "short_description": "Soothing serum for redness and barrier support.",
+    "price": 1850,
+    "discount_price": 1550,
+    "discount_percentage": 16,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 160,
+    "stock": 50,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "acne_prone",
+      "oily",
+      "normal",
+      "combination"
+    ],
+    "skin_concerns": [
+      "redness",
+      "barrier_care",
+      "acne"
+    ],
+    "key_ingredients": [
+      "Centella",
+      "Ceramide",
+      "Panthenol"
+    ],
+    "sku": "COSRX-163-50ml",
+    "description": "COSRX Cica Repair Serum is part of a Korean beauty routine. A concentrated serum or ampoule that targets visible skin concerns with Korean skincare actives. It features Centella, Ceramide, Panthenol and is recommended for acne_prone, oily, normal skin.",
+    "is_featured": false,
+    "is_best_selling": false,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply 2-3 drops after toner.",
+      "Gently spread over face and pat until absorbed.",
+      "Use sunscreen in the morning routine."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "50 ml",
+    "images": [
+      {
+        "id": 1631,
+        "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-1/800/800",
+        "is_primary": true,
+        "alt": "COSRX Cica Repair Serum image 1"
+      },
+      {
+        "id": 1632,
+        "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-2/800/800",
+        "is_primary": false,
+        "alt": "COSRX Cica Repair Serum image 2"
+      },
+      {
+        "id": 1633,
+        "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-3/800/800",
+        "is_primary": false,
+        "alt": "COSRX Cica Repair Serum image 3"
+      },
+      {
+        "id": 1634,
+        "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-4/800/800",
+        "is_primary": false,
+        "alt": "COSRX Cica Repair Serum image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1631,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "COSRX-163-50ml-1",
+        "price": 1550,
+        "stock": 50,
+        "is_default": true
+      },
+      {
+        "id": 1632,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "COSRX-163-50ml-2",
+        "price": 1730,
+        "stock": 47,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Acne Prone, Oily, Normal, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Redness, Barrier Care, Acne"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Centella, Ceramide, Panthenol"
+      },
+      {
+        "name": "Size",
+        "value": "50 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 160,
+      "rating_count": {
+        "5": 101,
+        "4": 40,
+        "3": 14,
+        "2": 4,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-03T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 3,
+      "name": "Serums & Ampoules",
+      "slug": "serums-ampoules"
+    },
+    "brand": {
+      "id": 1,
+      "name": "COSRX",
+      "slug": "cosrx",
+      "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300"
+    }
+  }
+}

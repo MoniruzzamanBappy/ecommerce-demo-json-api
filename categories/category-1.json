@@ -8,7 +8,6 @@
     "slug": "cleansers",
     "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
     "image_url": "https://picsum.photos/seed/kbeauty-cleansers/600/400",
-    "status": "active",
-    "children": []
+    "status": "active"
   }
 }

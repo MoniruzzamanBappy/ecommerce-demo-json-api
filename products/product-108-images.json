@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1081,
+      "image_url": "https://picsum.photos/seed/kbeauty-lip-sleeping-mask-berry-1/800/800",
+      "is_primary": true,
+      "alt": "Lip Sleeping Mask Berry image 1"
+    },
+    {
+      "id": 1082,
+      "image_url": "https://picsum.photos/seed/kbeauty-lip-sleeping-mask-berry-2/800/800",
+      "is_primary": false,
+      "alt": "Lip Sleeping Mask Berry image 2"
+    },
+    {
+      "id": 1083,
+      "image_url": "https://picsum.photos/seed/kbeauty-lip-sleeping-mask-berry-3/800/800",
+      "is_primary": false,
+      "alt": "Lip Sleeping Mask Berry image 3"
+    }
+  ]
+}

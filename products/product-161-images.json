@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1611,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-1/800/800",
+      "is_primary": true,
+      "alt": "Innisfree Green Plum Refreshing Cleanser image 1"
+    },
+    {
+      "id": 1612,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-2/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Green Plum Refreshing Cleanser image 2"
+    },
+    {
+      "id": 1613,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-3/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Green Plum Refreshing Cleanser image 3"
+    },
+    {
+      "id": 1614,
+      "image_url": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-4/800/800",
+      "is_primary": false,
+      "alt": "Innisfree Green Plum Refreshing Cleanser image 4"
+    }
+  ]
+}

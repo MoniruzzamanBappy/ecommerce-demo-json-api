@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 133,
+    "category_id": 5,
+    "brand_id": 1,
+    "name": "Tone-Up Bright Sun Cream SPF50+",
+    "slug": "tone-up-bright-sun-cream-spf50",
+    "short_description": "Tone-up sunscreen for a fresh bright look.",
+    "price": 1700,
+    "discount_price": 1510,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-thumb/800/800",
+    "rating": 4.4,
+    "total_reviews": 81,
+    "stock": 12,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "skin_concerns": [
+      "sun_protection",
+      "brightening",
+      "dullness"
+    ],
+    "key_ingredients": [
+      "Niacinamide",
+      "Rice Extract",
+      "Vitamin E"
+    ],
+    "sku": "COSRX-133-70ml",
+    "description": "Tone-Up Bright Sun Cream SPF50+ is part of a Korean beauty routine. A daily SPF product made for comfortable sun protection in humid weather. It features Niacinamide, Rice Extract, Vitamin E and is recommended for normal, dry, combination skin.",
+    "is_featured": true,
+    "is_best_selling": false,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply generously as the final morning skincare step.",
+      "Reapply every 2-3 hours when outdoors.",
+      "Use before makeup for daily protection."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "70 ml",
+    "images": [
+      {
+        "id": 1331,
+        "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-1/800/800",
+        "is_primary": true,
+        "alt": "Tone-Up Bright Sun Cream SPF50+ image 1"
+      },
+      {
+        "id": 1332,
+        "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-2/800/800",
+        "is_primary": false,
+        "alt": "Tone-Up Bright Sun Cream SPF50+ image 2"
+      },
+      {
+        "id": 1333,
+        "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-3/800/800",
+        "is_primary": false,
+        "alt": "Tone-Up Bright Sun Cream SPF50+ image 3"
+      },
+      {
+        "id": 1334,
+        "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-4/800/800",
+        "is_primary": false,
+        "alt": "Tone-Up Bright Sun Cream SPF50+ image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1331,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "COSRX-133-70ml-1",
+        "price": 1510,
+        "stock": 12,
+        "is_default": true
+      },
+      {
+        "id": 1332,
+        "type": "size",
+        "name": "70 ml",
+        "sku": "COSRX-133-70ml-2",
+        "price": 1690,
+        "stock": 9,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Normal, Dry, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Sun Protection, Brightening, Dullness"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Niacinamide, Rice Extract, Vitamin E"
+      },
+      {
+        "name": "Size",
+        "value": "70 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.4,
+      "total_reviews": 81,
+      "rating_count": {
+        "5": 44,
+        "4": 24,
+        "3": 9,
+        "2": 3,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-03T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 5,
+      "name": "Sunscreens",
+      "slug": "sunscreens"
+    },
+    "brand": {
+      "id": 1,
+      "name": "COSRX",
+      "slug": "cosrx",
+      "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300"
+    }
+  }
+}

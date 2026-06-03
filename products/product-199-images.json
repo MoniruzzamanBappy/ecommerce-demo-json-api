@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1991,
+      "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-1/800/800",
+      "is_primary": true,
+      "alt": "BHA Pore Renewal Liquid 199 image 1"
+    },
+    {
+      "id": 1992,
+      "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-2/800/800",
+      "is_primary": false,
+      "alt": "BHA Pore Renewal Liquid 199 image 2"
+    },
+    {
+      "id": 1993,
+      "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-3/800/800",
+      "is_primary": false,
+      "alt": "BHA Pore Renewal Liquid 199 image 3"
+    },
+    {
+      "id": 1994,
+      "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-4/800/800",
+      "is_primary": false,
+      "alt": "BHA Pore Renewal Liquid 199 image 4"
+    }
+  ]
+}

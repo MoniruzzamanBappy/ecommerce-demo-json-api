@@ -1,0 +1,129 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 105,
+    "category_id": 3,
+    "brand_id": 5,
+    "name": "Madagascar Centella Ampoule",
+    "slug": "madagascar-centella-ampoule",
+    "short_description": "Centella ampoule for calming care.",
+    "price": 1750,
+    "discount_price": 1550,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-thumb/800/800",
+    "rating": 4.8,
+    "total_reviews": 198,
+    "stock": 31,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "sensitive",
+      "acne_prone",
+      "combination"
+    ],
+    "skin_concerns": [
+      "redness",
+      "barrier_care",
+      "acne"
+    ],
+    "key_ingredients": [
+      "Centella Asiatica Extract"
+    ],
+    "sku": "SK1004-MCA-55",
+    "description": "A minimal ampoule made with centella asiatica extract to soothe and support irritated skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply an appropriate amount to clean skin.",
+      "Gently pat until absorbed.",
+      "Use sunscreen in the morning routine when needed."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "55 ml",
+    "images": [
+      {
+        "id": 1051,
+        "image_url": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-1/800/800",
+        "is_primary": true,
+        "alt": "Madagascar Centella Ampoule image 1"
+      },
+      {
+        "id": 1052,
+        "image_url": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-2/800/800",
+        "is_primary": false,
+        "alt": "Madagascar Centella Ampoule image 2"
+      },
+      {
+        "id": 1053,
+        "image_url": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-3/800/800",
+        "is_primary": false,
+        "alt": "Madagascar Centella Ampoule image 3"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1051,
+        "type": "size",
+        "name": "55 ml",
+        "sku": "SK1004-MCA-55",
+        "price": 1550,
+        "stock": 31,
+        "is_default": true
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Sensitive, Acne Prone, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Redness, Barrier Care, Acne"
+      },
+      {
+        "name": "Size",
+        "value": "55 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.8,
+      "total_reviews": 198,
+      "rating_count": {
+        "5": 128,
+        "4": 43,
+        "3": 15,
+        "2": 5,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-05T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 3,
+      "name": "Serums & Ampoules",
+      "slug": "serums-ampoules"
+    },
+    "brand": {
+      "id": 5,
+      "name": "SKIN1004",
+      "slug": "skin1004",
+      "logo_url": "https://picsum.photos/seed/kbeauty-skin1004/300/300"
+    }
+  }
+}

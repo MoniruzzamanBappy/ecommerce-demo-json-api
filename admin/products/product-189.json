@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 189,
+    "category_id": 5,
+    "brand_id": 7,
+    "name": "Torriden Probiotic Barrier Sun Lotion SPF50+",
+    "slug": "torriden-probiotic-barrier-sun-lotion-spf50",
+    "short_description": "Creamy sunscreen for dry and normal skin.",
+    "price": 1500,
+    "discount_price": 1340,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-thumb/800/800",
+    "rating": 4.9,
+    "total_reviews": 144,
+    "stock": 21,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "sensitive",
+      "combination",
+      "oily",
+      "dry"
+    ],
+    "skin_concerns": [
+      "sun_protection",
+      "dryness",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "Probiotics",
+      "Ceramide",
+      "Rice Extract"
+    ],
+    "sku": "TORRIDEN-189-70ml",
+    "description": "Torriden Probiotic Barrier Sun Lotion SPF50+ is part of a Korean beauty routine. A daily SPF product made for comfortable sun protection in humid weather. It features Probiotics, Ceramide, Rice Extract and is recommended for sensitive, combination, oily skin.",
+    "is_featured": true,
+    "is_best_selling": false,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply generously as the final morning skincare step.",
+      "Reapply every 2-3 hours when outdoors.",
+      "Use before makeup for daily protection."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "70 ml",
+    "images": [
+      {
+        "id": 1891,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-1/800/800",
+        "is_primary": true,
+        "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 1"
+      },
+      {
+        "id": 1892,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-2/800/800",
+        "is_primary": false,
+        "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 2"
+      },
+      {
+        "id": 1893,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-3/800/800",
+        "is_primary": false,
+        "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 3"
+      },
+      {
+        "id": 1894,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-4/800/800",
+        "is_primary": false,
+        "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1891,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "TORRIDEN-189-70ml-1",
+        "price": 1340,
+        "stock": 21,
+        "is_default": true
+      },
+      {
+        "id": 1892,
+        "type": "size",
+        "name": "70 ml",
+        "sku": "TORRIDEN-189-70ml-2",
+        "price": 1520,
+        "stock": 18,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Sensitive, Combination, Oily, Dry"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Sun Protection, Dryness, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Probiotics, Ceramide, Rice Extract"
+      },
+      {
+        "name": "Size",
+        "value": "70 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.9,
+      "total_reviews": 144,
+      "rating_count": {
+        "5": 106,
+        "4": 28,
+        "3": 8,
+        "2": 2,
+        "1": 0
+      }
+    },
+    "created_at": "2026-05-29T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 5,
+      "name": "Sunscreens",
+      "slug": "sunscreens"
+    },
+    "brand": {
+      "id": 7,
+      "name": "Torriden",
+      "slug": "torriden",
+      "logo_url": "https://picsum.photos/seed/kbeauty-torriden/300/300"
+    }
+  }
+}

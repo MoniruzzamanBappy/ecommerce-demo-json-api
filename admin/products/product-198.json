@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 198,
+    "category_id": 6,
+    "brand_id": 6,
+    "name": "Tea Tree Calming Sheet Mask Set 198",
+    "slug": "tea-tree-calming-sheet-mask-set-198",
+    "short_description": "Sheet mask bundle for troubled skin days.",
+    "price": 1550,
+    "discount_price": 1330,
+    "discount_percentage": 14,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-thumb/800/800",
+    "rating": 4.3,
+    "total_reviews": 202,
+    "stock": 15,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "all"
+    ],
+    "skin_concerns": [
+      "acne",
+      "redness",
+      "oil_control"
+    ],
+    "key_ingredients": [
+      "Tea Tree",
+      "Centella",
+      "Allantoin"
+    ],
+    "sku": "ISNTREE-198-70pcs",
+    "description": "Tea Tree Calming Sheet Mask Set 198 is part of a Korean beauty routine. A skincare mask/pad treatment made for quick glow, calming, and hydration care. It features Tea Tree, Centella, Allantoin and is recommended for all skin.",
+    "is_featured": false,
+    "is_best_selling": false,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply mask or pad after cleansing/toning.",
+      "Leave on for the recommended time.",
+      "Pat remaining essence into skin."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "70 pcs",
+    "images": [
+      {
+        "id": 1981,
+        "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-1/800/800",
+        "is_primary": true,
+        "alt": "Tea Tree Calming Sheet Mask Set 198 image 1"
+      },
+      {
+        "id": 1982,
+        "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-2/800/800",
+        "is_primary": false,
+        "alt": "Tea Tree Calming Sheet Mask Set 198 image 2"
+      },
+      {
+        "id": 1983,
+        "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-3/800/800",
+        "is_primary": false,
+        "alt": "Tea Tree Calming Sheet Mask Set 198 image 3"
+      },
+      {
+        "id": 1984,
+        "image_url": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-4/800/800",
+        "is_primary": false,
+        "alt": "Tea Tree Calming Sheet Mask Set 198 image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1981,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "ISNTREE-198-70pcs-1",
+        "price": 1330,
+        "stock": 15,
+        "is_default": true
+      },
+      {
+        "id": 1982,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "ISNTREE-198-70pcs-2",
+        "price": 1510,
+        "stock": 12,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Acne, Redness, Oil Control"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Tea Tree, Centella, Allantoin"
+      },
+      {
+        "name": "Size",
+        "value": "70 pcs"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.3,
+      "total_reviews": 202,
+      "rating_count": {
+        "5": 92,
+        "4": 64,
+        "3": 30,
+        "2": 12,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-08T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 6,
+      "name": "Masks & Treatments",
+      "slug": "masks-treatments"
+    },
+    "brand": {
+      "id": 6,
+      "name": "Isntree",
+      "slug": "isntree",
+      "logo_url": "https://picsum.photos/seed/kbeauty-isntree/300/300"
+    }
+  }
+}

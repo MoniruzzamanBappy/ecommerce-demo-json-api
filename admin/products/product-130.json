@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 130,
+    "category_id": 2,
+    "brand_id": 8,
+    "name": "Cica Calming Essence",
+    "slug": "cica-calming-essence",
+    "short_description": "Light essence for stressed and sensitive skin.",
+    "price": 1900,
+    "discount_price": 1690,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-cica-calming-essence-thumb/800/800",
+    "rating": 4.3,
+    "total_reviews": 293,
+    "stock": 11,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dehydrated",
+      "normal"
+    ],
+    "skin_concerns": [
+      "redness",
+      "barrier_care",
+      "acne"
+    ],
+    "key_ingredients": [
+      "Centella",
+      "Madecassoside",
+      "Allantoin"
+    ],
+    "sku": "LANEIGE-130-150ml",
+    "description": "Cica Calming Essence is part of a Korean beauty routine. A lightweight toner/essence step made to hydrate, refresh, and prepare skin for serum and cream. It features Centella, Madecassoside, Allantoin and is recommended for dehydrated, normal skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "After cleansing, pour a small amount onto palms or cotton pad.",
+      "Pat gently over face and neck until absorbed.",
+      "Follow with serum and moisturizer."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1301,
+        "image_url": "https://picsum.photos/seed/kbeauty-cica-calming-essence-1/800/800",
+        "is_primary": true,
+        "alt": "Cica Calming Essence image 1"
+      },
+      {
+        "id": 1302,
+        "image_url": "https://picsum.photos/seed/kbeauty-cica-calming-essence-2/800/800",
+        "is_primary": false,
+        "alt": "Cica Calming Essence image 2"
+      },
+      {
+        "id": 1303,
+        "image_url": "https://picsum.photos/seed/kbeauty-cica-calming-essence-3/800/800",
+        "is_primary": false,
+        "alt": "Cica Calming Essence image 3"
+      },
+      {
+        "id": 1304,
+        "image_url": "https://picsum.photos/seed/kbeauty-cica-calming-essence-4/800/800",
+        "is_primary": false,
+        "alt": "Cica Calming Essence image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1301,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "LANEIGE-130-150ml-1",
+        "price": 1690,
+        "stock": 11,
+        "is_default": true
+      },
+      {
+        "id": 1302,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "LANEIGE-130-150ml-2",
+        "price": 1870,
+        "stock": 8,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dehydrated, Normal"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Redness, Barrier Care, Acne"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Centella, Madecassoside, Allantoin"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.3,
+      "total_reviews": 293,
+      "rating_count": {
+        "5": 135,
+        "4": 93,
+        "3": 43,
+        "2": 17,
+        "1": 5
+      }
+    },
+    "created_at": "2026-05-30T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 2,
+      "name": "Toners & Essences",
+      "slug": "toners-essences"
+    },
+    "brand": {
+      "id": 8,
+      "name": "Laneige",
+      "slug": "laneige",
+      "logo_url": "https://picsum.photos/seed/kbeauty-laneige/300/300"
+    }
+  }
+}

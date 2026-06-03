@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1041,
+      "image_url": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Birch Juice Moisturizing Sun Cream SPF50+ image 1"
+    },
+    {
+      "id": 1042,
+      "image_url": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Birch Juice Moisturizing Sun Cream SPF50+ image 2"
+    },
+    {
+      "id": 1043,
+      "image_url": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Birch Juice Moisturizing Sun Cream SPF50+ image 3"
+    }
+  ]
+}

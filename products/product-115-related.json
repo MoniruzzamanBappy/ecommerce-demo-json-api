@@ -1,0 +1,404 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 102,
+      "category_id": 3,
+      "brand_id": 2,
+      "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+      "slug": "glow-deep-serum-rice-alpha-arbutin",
+      "short_description": "Brightening serum for uneven tone.",
+      "price": 1850,
+      "discount_price": 1650,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
+      "rating": 4.8,
+      "total_reviews": 186,
+      "stock": 28,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "dullness"
+      ],
+      "key_ingredients": [
+        "Rice Bran Water",
+        "Alpha-Arbutin",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 105,
+      "category_id": 3,
+      "brand_id": 5,
+      "name": "Madagascar Centella Ampoule",
+      "slug": "madagascar-centella-ampoule",
+      "short_description": "Centella ampoule for calming care.",
+      "price": 1750,
+      "discount_price": 1550,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-thumb/800/800",
+      "rating": 4.8,
+      "total_reviews": 198,
+      "stock": 31,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "acne_prone",
+        "combination"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Extract"
+      ]
+    },
+    {
+      "id": 123,
+      "category_id": 3,
+      "brand_id": 1,
+      "name": "Cica Repair Serum",
+      "slug": "cica-repair-serum",
+      "short_description": "Soothing serum for redness and barrier support.",
+      "price": 2750,
+      "discount_price": 2390,
+      "discount_percentage": 13,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cica-repair-serum-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 171,
+      "stock": 21,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "sensitive",
+        "acne_prone",
+        "normal"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Ceramide",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 131,
+      "category_id": 3,
+      "brand_id": 9,
+      "name": "Hyaluronic Plump Serum",
+      "slug": "hyaluronic-plump-serum",
+      "short_description": "Hydrating serum for dehydrated skin.",
+      "price": 2650,
+      "discount_price": 2380,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-plump-serum-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 355,
+      "stock": 16,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "acne_prone",
+        "dry",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "plumping",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "5D Hyaluronic Acid",
+        "Betaine",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 139,
+      "category_id": 3,
+      "brand_id": 7,
+      "name": "Pore Zero Niacinamide Serum",
+      "slug": "pore-zero-niacinamide-serum",
+      "short_description": "Pore care serum for oily skin.",
+      "price": 2500,
+      "discount_price": 2120,
+      "discount_percentage": 15,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-pore-zero-niacinamide-serum-thumb/800/800",
+      "rating": 4.2,
+      "total_reviews": 244,
+      "stock": 21,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "pores",
+        "oil_control",
+        "texture"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Zinc PCA",
+        "Green Tea"
+      ]
+    },
+    {
+      "id": 147,
+      "category_id": 3,
+      "brand_id": 5,
+      "name": "Dark Spot Correcting Serum",
+      "slug": "dark-spot-correcting-serum",
+      "short_description": "Tone-evening serum for post-acne marks.",
+      "price": 2600,
+      "discount_price": 2390,
+      "discount_percentage": 8,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-dark-spot-correcting-serum-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 99,
+      "stock": 50,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Alpha-Arbutin",
+        "Tranexamic Acid",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 155,
+      "category_id": 3,
+      "brand_id": 3,
+      "name": "Anua Vitamin C Brightening Ampoule",
+      "slug": "anua-vitamin-c-brightening-ampoule",
+      "short_description": "Daily brightening ampoule for dark spots.",
+      "price": 2400,
+      "discount_price": 2090,
+      "discount_percentage": 13,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-anua-vitamin-c-brightening-ampoule-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 249,
+      "stock": 27,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "normal"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "dullness"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Ferulic Acid",
+        "Vitamin E"
+      ]
+    },
+    {
+      "id": 163,
+      "category_id": 3,
+      "brand_id": 1,
+      "name": "COSRX Cica Repair Serum",
+      "slug": "cosrx-cica-repair-serum",
+      "short_description": "Soothing serum for redness and barrier support.",
+      "price": 1850,
+      "discount_price": 1550,
+      "discount_percentage": 16,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 160,
+      "stock": 50,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "acne_prone",
+        "oily",
+        "normal",
+        "combination"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Ceramide",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 171,
+      "category_id": 3,
+      "brand_id": 9,
+      "name": "Innisfree Hyaluronic Plump Serum",
+      "slug": "innisfree-hyaluronic-plump-serum",
+      "short_description": "Hydrating serum for dehydrated skin.",
+      "price": 1100,
+      "discount_price": 980,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-hyaluronic-plump-serum-thumb/800/800",
+      "rating": 4.8,
+      "total_reviews": 339,
+      "stock": 61,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "acne_prone",
+        "normal"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "plumping",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "5D Hyaluronic Acid",
+        "Betaine",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 179,
+      "category_id": 3,
+      "brand_id": 7,
+      "name": "Torriden Pore Zero Niacinamide Serum",
+      "slug": "torriden-pore-zero-niacinamide-serum",
+      "short_description": "Pore care serum for oily skin.",
+      "price": 1450,
+      "discount_price": 1280,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 146,
+      "stock": 14,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination",
+        "dry"
+      ],
+      "skin_concerns": [
+        "pores",
+        "oil_control",
+        "texture"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Zinc PCA",
+        "Green Tea"
+      ]
+    },
+    {
+      "id": 187,
+      "category_id": 3,
+      "brand_id": 5,
+      "name": "SKIN1004 Dark Spot Correcting Serum",
+      "slug": "skin1004-dark-spot-correcting-serum",
+      "short_description": "Tone-evening serum for post-acne marks.",
+      "price": 1700,
+      "discount_price": 1500,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 326,
+      "stock": 50,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "combination",
+        "sensitive",
+        "dry"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Alpha-Arbutin",
+        "Tranexamic Acid",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 195,
+      "category_id": 3,
+      "brand_id": 3,
+      "name": "Vitamin C Brightening Ampoule 195",
+      "slug": "vitamin-c-brightening-ampoule-195",
+      "short_description": "Daily brightening ampoule for dark spots.",
+      "price": 1100,
+      "discount_price": 900,
+      "discount_percentage": 18,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-vitamin-c-brightening-ampoule-195-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 86,
+      "stock": 55,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "dry",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "dark_spots",
+        "brightening",
+        "dullness"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Ferulic Acid",
+        "Vitamin E"
+      ]
+    }
+  ]
+}

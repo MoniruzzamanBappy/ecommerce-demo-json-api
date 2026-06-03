@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 190,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1901,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "LANEIGE-190-70pcs-1",
+        "price": 1890,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1902,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "LANEIGE-190-70pcs-2",
+        "price": 2070,
+        "stock": 24,
+        "is_default": false
+      }
+    ]
+  }
+}

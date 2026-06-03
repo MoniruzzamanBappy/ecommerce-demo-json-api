@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1841,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-honey-lip-sleeping-mask-1/800/800",
+      "is_primary": true,
+      "alt": "Beauty of Joseon Honey Lip Sleeping Mask image 1"
+    },
+    {
+      "id": 1842,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-honey-lip-sleeping-mask-2/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Honey Lip Sleeping Mask image 2"
+    },
+    {
+      "id": 1843,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-honey-lip-sleeping-mask-3/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Honey Lip Sleeping Mask image 3"
+    },
+    {
+      "id": 1844,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-honey-lip-sleeping-mask-4/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Honey Lip Sleeping Mask image 4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1261,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-glow-wash-off-mask-1/800/800",
+      "is_primary": true,
+      "alt": "Rice Glow Wash-Off Mask image 1"
+    },
+    {
+      "id": 1262,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-glow-wash-off-mask-2/800/800",
+      "is_primary": false,
+      "alt": "Rice Glow Wash-Off Mask image 2"
+    },
+    {
+      "id": 1263,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-glow-wash-off-mask-3/800/800",
+      "is_primary": false,
+      "alt": "Rice Glow Wash-Off Mask image 3"
+    },
+    {
+      "id": 1264,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-glow-wash-off-mask-4/800/800",
+      "is_primary": false,
+      "alt": "Rice Glow Wash-Off Mask image 4"
+    }
+  ]
+}

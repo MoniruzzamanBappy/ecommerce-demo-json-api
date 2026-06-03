@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 199,
+    "category_id": 7,
+    "brand_id": 7,
+    "name": "BHA Pore Renewal Liquid 199",
+    "slug": "bha-pore-renewal-liquid-199",
+    "short_description": "Leave-on exfoliant for blackheads and pores.",
+    "price": 2750,
+    "discount_price": 2420,
+    "discount_percentage": 12,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-thumb/800/800",
+    "rating": 4.4,
+    "total_reviews": 251,
+    "stock": 36,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "sensitive",
+      "acne_prone"
+    ],
+    "skin_concerns": [
+      "pores",
+      "blackheads",
+      "texture"
+    ],
+    "key_ingredients": [
+      "BHA",
+      "Willow Bark",
+      "Panthenol"
+    ],
+    "sku": "TORRIDEN-199-80ml",
+    "description": "BHA Pore Renewal Liquid 199 is part of a Korean beauty routine. A targeted treatment designed to support texture, pores, redness, or spot-care routines. It features BHA, Willow Bark, Panthenol and is recommended for sensitive, acne_prone skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount to targeted areas.",
+      "Start 2-3 times weekly if using active ingredients.",
+      "Follow with moisturizer and SPF in the morning."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "80 ml",
+    "images": [
+      {
+        "id": 1991,
+        "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-1/800/800",
+        "is_primary": true,
+        "alt": "BHA Pore Renewal Liquid 199 image 1"
+      },
+      {
+        "id": 1992,
+        "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-2/800/800",
+        "is_primary": false,
+        "alt": "BHA Pore Renewal Liquid 199 image 2"
+      },
+      {
+        "id": 1993,
+        "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-3/800/800",
+        "is_primary": false,
+        "alt": "BHA Pore Renewal Liquid 199 image 3"
+      },
+      {
+        "id": 1994,
+        "image_url": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-4/800/800",
+        "is_primary": false,
+        "alt": "BHA Pore Renewal Liquid 199 image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1991,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "TORRIDEN-199-80ml-1",
+        "price": 2420,
+        "stock": 36,
+        "is_default": true
+      },
+      {
+        "id": 1992,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "TORRIDEN-199-80ml-2",
+        "price": 2600,
+        "stock": 33,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Sensitive, Acne Prone"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Pores, Blackheads, Texture"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "BHA, Willow Bark, Panthenol"
+      },
+      {
+        "name": "Size",
+        "value": "80 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.4,
+      "total_reviews": 251,
+      "rating_count": {
+        "5": 131,
+        "4": 75,
+        "3": 30,
+        "2": 10,
+        "1": 5
+      }
+    },
+    "created_at": "2026-05-09T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 7,
+      "name": "Torriden",
+      "slug": "torriden",
+      "logo_url": "https://picsum.photos/seed/kbeauty-torriden/300/300"
+    }
+  }
+}

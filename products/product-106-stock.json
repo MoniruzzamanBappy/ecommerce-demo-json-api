@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 106,
+    "stock": 18,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1061,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "BOJ-RSUN-50",
+        "price": 1850,
+        "stock": 18,
+        "is_default": true
+      }
+    ]
+  }
+}

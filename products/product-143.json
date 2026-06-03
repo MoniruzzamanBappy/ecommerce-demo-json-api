@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 143,
+    "category_id": 7,
+    "brand_id": 1,
+    "name": "LHA Clarifying Pads",
+    "slug": "lha-clarifying-pads",
+    "short_description": "Pre-soaked pads for acne-prone skin.",
+    "price": 2750,
+    "discount_price": 2450,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 334,
+    "stock": 45,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "oily",
+      "acne_prone",
+      "sensitive",
+      "combination"
+    ],
+    "skin_concerns": [
+      "acne",
+      "pores",
+      "oil_control"
+    ],
+    "key_ingredients": [
+      "LHA",
+      "Tea Tree",
+      "Niacinamide"
+    ],
+    "sku": "COSRX-143-100ml",
+    "description": "LHA Clarifying Pads is part of a Korean beauty routine. A targeted treatment designed to support texture, pores, redness, or spot-care routines. It features LHA, Tea Tree, Niacinamide and is recommended for oily, acne_prone, sensitive skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount to targeted areas.",
+      "Start 2-3 times weekly if using active ingredients.",
+      "Follow with moisturizer and SPF in the morning."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "100 ml",
+    "images": [
+      {
+        "id": 1431,
+        "image_url": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-1/800/800",
+        "is_primary": true,
+        "alt": "LHA Clarifying Pads image 1"
+      },
+      {
+        "id": 1432,
+        "image_url": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-2/800/800",
+        "is_primary": false,
+        "alt": "LHA Clarifying Pads image 2"
+      },
+      {
+        "id": 1433,
+        "image_url": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-3/800/800",
+        "is_primary": false,
+        "alt": "LHA Clarifying Pads image 3"
+      },
+      {
+        "id": 1434,
+        "image_url": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-4/800/800",
+        "is_primary": false,
+        "alt": "LHA Clarifying Pads image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1431,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "COSRX-143-100ml-1",
+        "price": 2450,
+        "stock": 45,
+        "is_default": true
+      },
+      {
+        "id": 1432,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "COSRX-143-100ml-2",
+        "price": 2630,
+        "stock": 42,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Oily, Acne Prone, Sensitive, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Acne, Pores, Oil Control"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "LHA, Tea Tree, Niacinamide"
+      },
+      {
+        "name": "Size",
+        "value": "100 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 334,
+      "rating_count": {
+        "5": 208,
+        "4": 83,
+        "3": 30,
+        "2": 10,
+        "1": 3
+      }
+    },
+    "created_at": "2026-05-13T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 1,
+      "name": "COSRX",
+      "slug": "cosrx",
+      "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1521,
+      "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-1/800/800",
+      "is_primary": true,
+      "alt": "Cooling Eye Gel Patches image 1"
+    },
+    {
+      "id": 1522,
+      "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-2/800/800",
+      "is_primary": false,
+      "alt": "Cooling Eye Gel Patches image 2"
+    },
+    {
+      "id": 1523,
+      "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-3/800/800",
+      "is_primary": false,
+      "alt": "Cooling Eye Gel Patches image 3"
+    },
+    {
+      "id": 1524,
+      "image_url": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-4/800/800",
+      "is_primary": false,
+      "alt": "Cooling Eye Gel Patches image 4"
+    }
+  ]
+}

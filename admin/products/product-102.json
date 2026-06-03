@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 102,
+    "category_id": 3,
+    "brand_id": 2,
+    "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+    "slug": "glow-deep-serum-rice-alpha-arbutin",
+    "short_description": "Brightening serum for uneven tone.",
+    "price": 1850,
+    "discount_price": 1650,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
+    "rating": 4.8,
+    "total_reviews": 186,
+    "stock": 28,
+    "stock_status": "in_stock",
+    "is_wishlist": true,
+    "skin_types": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "skin_concerns": [
+      "dark_spots",
+      "brightening",
+      "dullness"
+    ],
+    "key_ingredients": [
+      "Rice Bran Water",
+      "Alpha-Arbutin",
+      "Niacinamide"
+    ],
+    "sku": "BOJ-GDS-30",
+    "description": "A lightweight serum with rice extract and alpha-arbutin for glow and dark spot care.",
+    "is_featured": true,
+    "is_best_selling": false,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply an appropriate amount to clean skin.",
+      "Gently pat until absorbed.",
+      "Use sunscreen in the morning routine when needed."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1021,
+        "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-1/800/800",
+        "is_primary": true,
+        "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 1"
+      },
+      {
+        "id": 1022,
+        "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-2/800/800",
+        "is_primary": false,
+        "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 2"
+      },
+      {
+        "id": 1023,
+        "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-3/800/800",
+        "is_primary": false,
+        "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 3"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1021,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "BOJ-GDS-30",
+        "price": 1650,
+        "stock": 28,
+        "is_default": true
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Normal, Dry, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dark Spots, Brightening, Dullness"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.8,
+      "total_reviews": 186,
+      "rating_count": {
+        "5": 120,
+        "4": 40,
+        "3": 14,
+        "2": 5,
+        "1": 4
+      }
+    },
+    "created_at": "2026-05-02T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 3,
+      "name": "Serums & Ampoules",
+      "slug": "serums-ampoules"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

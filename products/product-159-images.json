@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1591,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-1/800/800",
+      "is_primary": true,
+      "alt": "Torriden BHA Pore Renewal Liquid image 1"
+    },
+    {
+      "id": 1592,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-2/800/800",
+      "is_primary": false,
+      "alt": "Torriden BHA Pore Renewal Liquid image 2"
+    },
+    {
+      "id": 1593,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-3/800/800",
+      "is_primary": false,
+      "alt": "Torriden BHA Pore Renewal Liquid image 3"
+    },
+    {
+      "id": 1594,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-4/800/800",
+      "is_primary": false,
+      "alt": "Torriden BHA Pore Renewal Liquid image 4"
+    }
+  ]
+}

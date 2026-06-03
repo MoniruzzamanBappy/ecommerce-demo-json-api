@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 168,
+    "category_id": 8,
+    "brand_id": 6,
+    "name": "Isntree Ceramide Lip Balm",
+    "slug": "isntree-ceramide-lip-balm",
+    "short_description": "Barrier lip balm for dry lips.",
+    "price": 1450,
+    "discount_price": 1230,
+    "discount_percentage": 15,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-isntree-ceramide-lip-balm-thumb/800/800",
+    "rating": 4.6,
+    "total_reviews": 365,
+    "stock": 36,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "dry_lips",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "Ceramide",
+      "Shea Butter",
+      "Vitamin E"
+    ],
+    "sku": "ISNTREE-168-30ml",
+    "description": "Isntree Ceramide Lip Balm is part of a Korean beauty routine. An eye care product for hydration, brightness, and early firming support around the eye area. It features Ceramide, Shea Butter, Vitamin E and is recommended for dry, normal, sensitive skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount around the eye area.",
+      "Tap gently with ring finger until absorbed.",
+      "Use morning and evening."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1681,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-ceramide-lip-balm-1/800/800",
+        "is_primary": true,
+        "alt": "Isntree Ceramide Lip Balm image 1"
+      },
+      {
+        "id": 1682,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-ceramide-lip-balm-2/800/800",
+        "is_primary": false,
+        "alt": "Isntree Ceramide Lip Balm image 2"
+      },
+      {
+        "id": 1683,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-ceramide-lip-balm-3/800/800",
+        "is_primary": false,
+        "alt": "Isntree Ceramide Lip Balm image 3"
+      },
+      {
+        "id": 1684,
+        "image_url": "https://picsum.photos/seed/kbeauty-isntree-ceramide-lip-balm-4/800/800",
+        "is_primary": false,
+        "alt": "Isntree Ceramide Lip Balm image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1681,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "ISNTREE-168-30ml-1",
+        "price": 1230,
+        "stock": 36,
+        "is_default": true
+      },
+      {
+        "id": 1682,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "ISNTREE-168-30ml-2",
+        "price": 1410,
+        "stock": 33,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dry, Normal, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dry Lips, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Ceramide, Shea Butter, Vitamin E"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.6,
+      "total_reviews": 365,
+      "rating_count": {
+        "5": 229,
+        "4": 91,
+        "3": 32,
+        "2": 10,
+        "1": 3
+      }
+    },
+    "created_at": "2026-05-08T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 8,
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care"
+    },
+    "brand": {
+      "id": 6,
+      "name": "Isntree",
+      "slug": "isntree",
+      "logo_url": "https://picsum.photos/seed/kbeauty-isntree/300/300"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1361,
+      "image_url": "https://picsum.photos/seed/kbeauty-retinol-eye-serum-1/800/800",
+      "is_primary": true,
+      "alt": "Retinol Eye Serum image 1"
+    },
+    {
+      "id": 1362,
+      "image_url": "https://picsum.photos/seed/kbeauty-retinol-eye-serum-2/800/800",
+      "is_primary": false,
+      "alt": "Retinol Eye Serum image 2"
+    },
+    {
+      "id": 1363,
+      "image_url": "https://picsum.photos/seed/kbeauty-retinol-eye-serum-3/800/800",
+      "is_primary": false,
+      "alt": "Retinol Eye Serum image 3"
+    },
+    {
+      "id": 1364,
+      "image_url": "https://picsum.photos/seed/kbeauty-retinol-eye-serum-4/800/800",
+      "is_primary": false,
+      "alt": "Retinol Eye Serum image 4"
+    }
+  ]
+}

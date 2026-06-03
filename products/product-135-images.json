@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1351,
+      "image_url": "https://picsum.photos/seed/kbeauty-pha-daily-refining-toner-1/800/800",
+      "is_primary": true,
+      "alt": "PHA Daily Refining Toner image 1"
+    },
+    {
+      "id": 1352,
+      "image_url": "https://picsum.photos/seed/kbeauty-pha-daily-refining-toner-2/800/800",
+      "is_primary": false,
+      "alt": "PHA Daily Refining Toner image 2"
+    },
+    {
+      "id": 1353,
+      "image_url": "https://picsum.photos/seed/kbeauty-pha-daily-refining-toner-3/800/800",
+      "is_primary": false,
+      "alt": "PHA Daily Refining Toner image 3"
+    },
+    {
+      "id": 1354,
+      "image_url": "https://picsum.photos/seed/kbeauty-pha-daily-refining-toner-4/800/800",
+      "is_primary": false,
+      "alt": "PHA Daily Refining Toner image 4"
+    }
+  ]
+}

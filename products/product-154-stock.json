@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 154,
+    "stock": 25,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1541,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "BEAUTYOFJOSEON-154-150ml-1",
+        "price": 2000,
+        "stock": 25,
+        "is_default": true
+      },
+      {
+        "id": 1542,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "BEAUTYOFJOSEON-154-150ml-2",
+        "price": 2180,
+        "stock": 22,
+        "is_default": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 160,
+    "category_id": 8,
+    "brand_id": 8,
+    "name": "Laneige Peptide Eye Cream",
+    "slug": "laneige-peptide-eye-cream",
+    "short_description": "Firming eye cream for daily care.",
+    "price": 1900,
+    "discount_price": 1600,
+    "discount_percentage": 16,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-laneige-peptide-eye-cream-thumb/800/800",
+    "rating": 4.3,
+    "total_reviews": 385,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "sensitive",
+      "dry",
+      "normal",
+      "all"
+    ],
+    "skin_concerns": [
+      "firming",
+      "brightening",
+      "dryness"
+    ],
+    "key_ingredients": [
+      "Peptides",
+      "Niacinamide",
+      "Adenosine"
+    ],
+    "sku": "LANEIGE-160-30ml",
+    "description": "Laneige Peptide Eye Cream is part of a Korean beauty routine. An eye care product for hydration, brightness, and early firming support around the eye area. It features Peptides, Niacinamide, Adenosine and is recommended for sensitive, dry, normal skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount around the eye area.",
+      "Tap gently with ring finger until absorbed.",
+      "Use morning and evening."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1601,
+        "image_url": "https://picsum.photos/seed/kbeauty-laneige-peptide-eye-cream-1/800/800",
+        "is_primary": true,
+        "alt": "Laneige Peptide Eye Cream image 1"
+      },
+      {
+        "id": 1602,
+        "image_url": "https://picsum.photos/seed/kbeauty-laneige-peptide-eye-cream-2/800/800",
+        "is_primary": false,
+        "alt": "Laneige Peptide Eye Cream image 2"
+      },
+      {
+        "id": 1603,
+        "image_url": "https://picsum.photos/seed/kbeauty-laneige-peptide-eye-cream-3/800/800",
+        "is_primary": false,
+        "alt": "Laneige Peptide Eye Cream image 3"
+      },
+      {
+        "id": 1604,
+        "image_url": "https://picsum.photos/seed/kbeauty-laneige-peptide-eye-cream-4/800/800",
+        "is_primary": false,
+        "alt": "Laneige Peptide Eye Cream image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1601,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "LANEIGE-160-30ml-1",
+        "price": 1600,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1602,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "LANEIGE-160-30ml-2",
+        "price": 1780,
+        "stock": 24,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Sensitive, Dry, Normal, All"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Firming, Brightening, Dryness"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Peptides, Niacinamide, Adenosine"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.3,
+      "total_reviews": 385,
+      "rating_count": {
+        "5": 175,
+        "4": 123,
+        "3": 57,
+        "2": 23,
+        "1": 7
+      }
+    },
+    "created_at": "2026-05-30T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 8,
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care"
+    },
+    "brand": {
+      "id": 8,
+      "name": "Laneige",
+      "slug": "laneige",
+      "logo_url": "https://picsum.photos/seed/kbeauty-laneige/300/300"
+    }
+  }
+}

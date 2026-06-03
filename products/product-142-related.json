@@ -1,0 +1,393 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 110,
+      "category_id": 6,
+      "brand_id": 9,
+      "name": "Green Tea Seed Hyaluronic Sheet Mask Set",
+      "slug": "green-tea-seed-hyaluronic-sheet-mask-set",
+      "short_description": "Hydrating sheet mask bundle.",
+      "price": 990,
+      "discount_price": 850,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 89,
+      "stock": 55,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "all",
+        "dry",
+        "normal"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "dullness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Green Tea Extract",
+        "Hyaluronic Acid"
+      ]
+    },
+    {
+      "id": 118,
+      "category_id": 6,
+      "brand_id": 6,
+      "name": "Tea Tree Calming Sheet Mask Set",
+      "slug": "tea-tree-calming-sheet-mask-set",
+      "short_description": "Sheet mask bundle for troubled skin days.",
+      "price": 2150,
+      "discount_price": 1960,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-thumb/800/800",
+      "rating": 4.2,
+      "total_reviews": 383,
+      "stock": 43,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "normal",
+        "combination"
+      ],
+      "skin_concerns": [
+        "acne",
+        "redness",
+        "oil_control"
+      ],
+      "key_ingredients": [
+        "Tea Tree",
+        "Centella",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 126,
+      "category_id": 6,
+      "brand_id": 4,
+      "name": "Rice Glow Wash-Off Mask",
+      "slug": "rice-glow-wash-off-mask",
+      "short_description": "Soft wash-off mask for bright smooth skin.",
+      "price": 2150,
+      "discount_price": 1850,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-rice-glow-wash-off-mask-thumb/800/800",
+      "rating": 4.2,
+      "total_reviews": 414,
+      "stock": 46,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "sensitive",
+        "normal",
+        "combination"
+      ],
+      "skin_concerns": [
+        "brightening",
+        "texture",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Powder",
+        "Honey",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 134,
+      "category_id": 6,
+      "brand_id": 2,
+      "name": "Cica Sleeping Mask",
+      "slug": "cica-sleeping-mask",
+      "short_description": "Overnight calming mask for sensitive skin.",
+      "price": 1100,
+      "discount_price": 980,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cica-sleeping-mask-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 293,
+      "stock": 12,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "all"
+      ],
+      "skin_concerns": [
+        "overnight_care",
+        "redness",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 150,
+      "category_id": 6,
+      "brand_id": 8,
+      "name": "Charcoal Pore Clay Mask",
+      "slug": "charcoal-pore-clay-mask",
+      "short_description": "Wash-off clay mask for oily skin.",
+      "price": 1750,
+      "discount_price": 1580,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-charcoal-pore-clay-mask-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 398,
+      "stock": 55,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "all"
+      ],
+      "skin_concerns": [
+        "pores",
+        "oil_control",
+        "blackheads"
+      ],
+      "key_ingredients": [
+        "Charcoal",
+        "Kaolin",
+        "BHA"
+      ]
+    },
+    {
+      "id": 158,
+      "category_id": 6,
+      "brand_id": 6,
+      "name": "Isntree Tea Tree Calming Sheet Mask Set",
+      "slug": "isntree-tea-tree-calming-sheet-mask-set",
+      "short_description": "Sheet mask bundle for troubled skin days.",
+      "price": 2300,
+      "discount_price": 1890,
+      "discount_percentage": 18,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-isntree-tea-tree-calming-sheet-mask-set-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 45,
+      "stock": 40,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "dry"
+      ],
+      "skin_concerns": [
+        "acne",
+        "redness",
+        "oil_control"
+      ],
+      "key_ingredients": [
+        "Tea Tree",
+        "Centella",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 166,
+      "category_id": 6,
+      "brand_id": 4,
+      "name": "Round Lab Rice Glow Wash-Off Mask",
+      "slug": "round-lab-rice-glow-wash-off-mask",
+      "short_description": "Soft wash-off mask for bright smooth skin.",
+      "price": 1650,
+      "discount_price": 1480,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-round-lab-rice-glow-wash-off-mask-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 113,
+      "stock": 59,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "combination",
+        "all",
+        "normal"
+      ],
+      "skin_concerns": [
+        "brightening",
+        "texture",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Powder",
+        "Honey",
+        "Niacinamide"
+      ]
+    },
+    {
+      "id": 174,
+      "category_id": 6,
+      "brand_id": 2,
+      "name": "Beauty of Joseon Cica Sleeping Mask",
+      "slug": "beauty-of-joseon-cica-sleeping-mask",
+      "short_description": "Overnight calming mask for sensitive skin.",
+      "price": 2200,
+      "discount_price": 1800,
+      "discount_percentage": 18,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-cica-sleeping-mask-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 70,
+      "stock": 44,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "all"
+      ],
+      "skin_concerns": [
+        "overnight_care",
+        "redness",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 182,
+      "category_id": 6,
+      "brand_id": 10,
+      "name": "Some By Mi Hyaluronic Hydrogel Mask Set",
+      "slug": "some-by-mi-hyaluronic-hydrogel-mask-set",
+      "short_description": "Cooling masks for deep hydration.",
+      "price": 2400,
+      "discount_price": 2160,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-some-by-mi-hyaluronic-hydrogel-mask-set-thumb/800/800",
+      "rating": 4.8,
+      "total_reviews": 292,
+      "stock": 35,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "normal"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "plumping",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Aloe Vera",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 190,
+      "category_id": 6,
+      "brand_id": 8,
+      "name": "Laneige Charcoal Pore Clay Mask",
+      "slug": "laneige-charcoal-pore-clay-mask",
+      "short_description": "Wash-off clay mask for oily skin.",
+      "price": 2100,
+      "discount_price": 1890,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-laneige-charcoal-pore-clay-mask-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 328,
+      "stock": 27,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "dry"
+      ],
+      "skin_concerns": [
+        "pores",
+        "oil_control",
+        "blackheads"
+      ],
+      "key_ingredients": [
+        "Charcoal",
+        "Kaolin",
+        "BHA"
+      ]
+    },
+    {
+      "id": 198,
+      "category_id": 6,
+      "brand_id": 6,
+      "name": "Tea Tree Calming Sheet Mask Set 198",
+      "slug": "tea-tree-calming-sheet-mask-set-198",
+      "short_description": "Sheet mask bundle for troubled skin days.",
+      "price": 1550,
+      "discount_price": 1330,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-tea-tree-calming-sheet-mask-set-198-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 202,
+      "stock": 15,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "all"
+      ],
+      "skin_concerns": [
+        "acne",
+        "redness",
+        "oil_control"
+      ],
+      "key_ingredients": [
+        "Tea Tree",
+        "Centella",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 104,
+      "category_id": 5,
+      "brand_id": 4,
+      "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+      "slug": "birch-juice-moisturizing-sun-cream-spf50",
+      "short_description": "Hydrating daily Korean sunscreen.",
+      "price": 1950,
+      "discount_price": 1750,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 251,
+      "stock": 22,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "dry",
+        "normal",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "sun_protection",
+        "dryness",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Birch Sap",
+        "Hyaluronic Acid",
+        "Niacinamide"
+      ]
+    }
+  ]
+}

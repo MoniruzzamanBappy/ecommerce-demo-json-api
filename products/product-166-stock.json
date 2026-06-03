@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 166,
+    "stock": 59,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1661,
+        "type": "size",
+        "name": "70 pcs",
+        "sku": "ROUNDLAB-166-70pcs-1",
+        "price": 1480,
+        "stock": 59,
+        "is_default": true
+      },
+      {
+        "id": 1662,
+        "type": "size",
+        "name": "30 pcs",
+        "sku": "ROUNDLAB-166-70pcs-2",
+        "price": 1660,
+        "stock": 56,
+        "is_default": false
+      }
+    ]
+  }
+}

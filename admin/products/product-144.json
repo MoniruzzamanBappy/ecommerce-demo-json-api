@@ -1,0 +1,148 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 144,
+    "category_id": 8,
+    "brand_id": 2,
+    "name": "Honey Lip Sleeping Mask",
+    "slug": "honey-lip-sleeping-mask",
+    "short_description": "Overnight lip mask with honey moisture.",
+    "price": 1750,
+    "discount_price": 1560,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-honey-lip-sleeping-mask-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 279,
+    "stock": 50,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "all"
+    ],
+    "skin_concerns": [
+      "dry_lips",
+      "overnight_care",
+      "glow"
+    ],
+    "key_ingredients": [
+      "Honey Extract",
+      "Shea Butter",
+      "Vitamin C"
+    ],
+    "sku": "BEAUTYOFJOSEON-144-30ml",
+    "description": "Honey Lip Sleeping Mask is part of a Korean beauty routine. An eye care product for hydration, brightness, and early firming support around the eye area. It features Honey Extract, Shea Butter, Vitamin C and is recommended for all skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount around the eye area.",
+      "Tap gently with ring finger until absorbed.",
+      "Use morning and evening."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "30 ml",
+    "images": [
+      {
+        "id": 1441,
+        "image_url": "https://picsum.photos/seed/kbeauty-honey-lip-sleeping-mask-1/800/800",
+        "is_primary": true,
+        "alt": "Honey Lip Sleeping Mask image 1"
+      },
+      {
+        "id": 1442,
+        "image_url": "https://picsum.photos/seed/kbeauty-honey-lip-sleeping-mask-2/800/800",
+        "is_primary": false,
+        "alt": "Honey Lip Sleeping Mask image 2"
+      },
+      {
+        "id": 1443,
+        "image_url": "https://picsum.photos/seed/kbeauty-honey-lip-sleeping-mask-3/800/800",
+        "is_primary": false,
+        "alt": "Honey Lip Sleeping Mask image 3"
+      },
+      {
+        "id": 1444,
+        "image_url": "https://picsum.photos/seed/kbeauty-honey-lip-sleeping-mask-4/800/800",
+        "is_primary": false,
+        "alt": "Honey Lip Sleeping Mask image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1441,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "BEAUTYOFJOSEON-144-30ml-1",
+        "price": 1560,
+        "stock": 50,
+        "is_default": true
+      },
+      {
+        "id": 1442,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "BEAUTYOFJOSEON-144-30ml-2",
+        "price": 1740,
+        "stock": 47,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "All"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dry Lips, Overnight Care, Glow"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Honey Extract, Shea Butter, Vitamin C"
+      },
+      {
+        "name": "Size",
+        "value": "30 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 279,
+      "rating_count": {
+        "5": 175,
+        "4": 69,
+        "3": 25,
+        "2": 8,
+        "1": 2
+      }
+    },
+    "created_at": "2026-05-14T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 8,
+      "name": "Eye & Lip Care",
+      "slug": "eye-lip-care"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

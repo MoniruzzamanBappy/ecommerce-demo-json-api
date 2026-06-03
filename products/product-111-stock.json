@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 111,
+    "stock": 24,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1111,
+        "type": "size",
+        "name": "100 ml",
+        "sku": "ISN-HAGC-100",
+        "price": 1450,
+        "stock": 24,
+        "is_default": true
+      }
+    ]
+  }
+}

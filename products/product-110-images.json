@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1101,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-1/800/800",
+      "is_primary": true,
+      "alt": "Green Tea Seed Hyaluronic Sheet Mask Set image 1"
+    },
+    {
+      "id": 1102,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-2/800/800",
+      "is_primary": false,
+      "alt": "Green Tea Seed Hyaluronic Sheet Mask Set image 2"
+    },
+    {
+      "id": 1103,
+      "image_url": "https://picsum.photos/seed/kbeauty-green-tea-seed-hyaluronic-sheet-mask-set-3/800/800",
+      "is_primary": false,
+      "alt": "Green Tea Seed Hyaluronic Sheet Mask Set image 3"
+    }
+  ]
+}

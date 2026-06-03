@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 161,
+    "stock": 44,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1611,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "INNISFREE-161-300ml-1",
+        "price": 1230,
+        "stock": 44,
+        "is_default": true
+      },
+      {
+        "id": 1612,
+        "type": "size",
+        "name": "200 ml",
+        "sku": "INNISFREE-161-300ml-2",
+        "price": 1410,
+        "stock": 41,
+        "is_default": false
+      }
+    ]
+  }
+}

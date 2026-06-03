@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 116,
+    "stock": 52,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1161,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "ROUNDLAB-116-100ml-1",
+        "price": 860,
+        "stock": 52,
+        "is_default": true
+      },
+      {
+        "id": 1162,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "ROUNDLAB-116-100ml-2",
+        "price": 1040,
+        "stock": 49,
+        "is_default": false
+      }
+    ]
+  }
+}

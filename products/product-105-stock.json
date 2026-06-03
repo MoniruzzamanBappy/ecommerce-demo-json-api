@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 105,
+    "stock": 31,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1051,
+        "type": "size",
+        "name": "55 ml",
+        "sku": "SK1004-MCA-55",
+        "price": 1550,
+        "stock": 31,
+        "is_default": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1141,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Propolis Synergy Toner image 1"
+    },
+    {
+      "id": 1142,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Propolis Synergy Toner image 2"
+    },
+    {
+      "id": 1143,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Propolis Synergy Toner image 3"
+    },
+    {
+      "id": 1144,
+      "image_url": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Propolis Synergy Toner image 4"
+    }
+  ]
+}

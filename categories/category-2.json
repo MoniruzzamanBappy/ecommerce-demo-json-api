@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 2,
+    "parent_id": null,
+    "name": "Toners & Essences",
+    "slug": "toners-essences",
+    "description": "Hydrating toners, calming essences, and first treatment products.",
+    "image_url": "https://picsum.photos/seed/kbeauty-toners-essences/600/400",
+    "status": "active"
+  }
+}

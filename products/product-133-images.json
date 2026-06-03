@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1331,
+      "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Tone-Up Bright Sun Cream SPF50+ image 1"
+    },
+    {
+      "id": 1332,
+      "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Tone-Up Bright Sun Cream SPF50+ image 2"
+    },
+    {
+      "id": 1333,
+      "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Tone-Up Bright Sun Cream SPF50+ image 3"
+    },
+    {
+      "id": 1334,
+      "image_url": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-4/800/800",
+      "is_primary": false,
+      "alt": "Tone-Up Bright Sun Cream SPF50+ image 4"
+    }
+  ]
+}

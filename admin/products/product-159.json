@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 159,
+    "category_id": 7,
+    "brand_id": 7,
+    "name": "Torriden BHA Pore Renewal Liquid",
+    "slug": "torriden-bha-pore-renewal-liquid",
+    "short_description": "Leave-on exfoliant for blackheads and pores.",
+    "price": 2650,
+    "discount_price": 2360,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-thumb/800/800",
+    "rating": 4.6,
+    "total_reviews": 384,
+    "stock": 31,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "oily",
+      "acne_prone",
+      "combination"
+    ],
+    "skin_concerns": [
+      "pores",
+      "blackheads",
+      "texture"
+    ],
+    "key_ingredients": [
+      "BHA",
+      "Willow Bark",
+      "Panthenol"
+    ],
+    "sku": "TORRIDEN-159-25ml",
+    "description": "Torriden BHA Pore Renewal Liquid is part of a Korean beauty routine. A targeted treatment designed to support texture, pores, redness, or spot-care routines. It features BHA, Willow Bark, Panthenol and is recommended for oily, acne_prone, combination skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount to targeted areas.",
+      "Start 2-3 times weekly if using active ingredients.",
+      "Follow with moisturizer and SPF in the morning."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "25 ml",
+    "images": [
+      {
+        "id": 1591,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-1/800/800",
+        "is_primary": true,
+        "alt": "Torriden BHA Pore Renewal Liquid image 1"
+      },
+      {
+        "id": 1592,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-2/800/800",
+        "is_primary": false,
+        "alt": "Torriden BHA Pore Renewal Liquid image 2"
+      },
+      {
+        "id": 1593,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-3/800/800",
+        "is_primary": false,
+        "alt": "Torriden BHA Pore Renewal Liquid image 3"
+      },
+      {
+        "id": 1594,
+        "image_url": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-4/800/800",
+        "is_primary": false,
+        "alt": "Torriden BHA Pore Renewal Liquid image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1591,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "TORRIDEN-159-25ml-1",
+        "price": 2360,
+        "stock": 31,
+        "is_default": true
+      },
+      {
+        "id": 1592,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "TORRIDEN-159-25ml-2",
+        "price": 2540,
+        "stock": 28,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Oily, Acne Prone, Combination"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Pores, Blackheads, Texture"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "BHA, Willow Bark, Panthenol"
+      },
+      {
+        "name": "Size",
+        "value": "25 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.6,
+      "total_reviews": 384,
+      "rating_count": {
+        "5": 240,
+        "4": 96,
+        "3": 34,
+        "2": 11,
+        "1": 3
+      }
+    },
+    "created_at": "2026-05-29T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 7,
+      "name": "Torriden",
+      "slug": "torriden",
+      "logo_url": "https://picsum.photos/seed/kbeauty-torriden/300/300"
+    }
+  }
+}

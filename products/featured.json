@@ -1,204 +1,1249 @@
 {
   "success": true,
   "message": "Featured products fetched successfully",
-  "data": [
-    {
-      "id": 101,
-      "category_id": 1,
-      "brand_id": 1,
-      "name": "Low pH Good Morning Gel Cleanser",
-      "slug": "low-ph-good-morning-gel-cleanser",
-      "short_description": "Gentle low-pH daily gel cleanser.",
-      "price": 1450,
-      "discount_price": 1250,
-      "discount_percentage": 14,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
-      "rating": 4.7,
-      "total_reviews": 214,
-      "stock": 35,
-      "stock_status": "in_stock",
-      "is_wishlist": false,
-      "skin_types": [
-        "oily",
-        "combination",
-        "sensitive"
+  "data": {
+    "items": [
+      {
+        "id": 101,
+        "category_id": 1,
+        "brand_id": 1,
+        "name": "Low pH Good Morning Gel Cleanser",
+        "slug": "low-ph-good-morning-gel-cleanser",
+        "short_description": "Gentle low-pH daily gel cleanser.",
+        "price": 1450,
+        "discount_price": 1250,
+        "discount_percentage": 14,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 214,
+        "stock": 35,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "acne",
+          "oil_control",
+          "pores"
+        ],
+        "key_ingredients": [
+          "Tea Tree Leaf Oil",
+          "Betaine Salicylate",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 102,
+        "category_id": 3,
+        "brand_id": 2,
+        "name": "Glow Deep Serum Rice + Alpha-Arbutin",
+        "slug": "glow-deep-serum-rice-alpha-arbutin",
+        "short_description": "Brightening serum for uneven tone.",
+        "price": 1850,
+        "discount_price": 1650,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 186,
+        "stock": 28,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "dark_spots",
+          "brightening",
+          "dullness"
+        ],
+        "key_ingredients": [
+          "Rice Bran Water",
+          "Alpha-Arbutin",
+          "Niacinamide"
+        ]
+      },
+      {
+        "id": 104,
+        "category_id": 5,
+        "brand_id": 4,
+        "name": "Birch Juice Moisturizing Sun Cream SPF50+",
+        "slug": "birch-juice-moisturizing-sun-cream-spf50",
+        "short_description": "Hydrating daily Korean sunscreen.",
+        "price": 1950,
+        "discount_price": 1750,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 251,
+        "stock": 22,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "dry",
+          "normal",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "dryness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Birch Sap",
+          "Hyaluronic Acid",
+          "Niacinamide"
+        ]
+      },
+      {
+        "id": 105,
+        "category_id": 3,
+        "brand_id": 5,
+        "name": "Madagascar Centella Ampoule",
+        "slug": "madagascar-centella-ampoule",
+        "short_description": "Centella ampoule for calming care.",
+        "price": 1750,
+        "discount_price": 1550,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-madagascar-centella-ampoule-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 198,
+        "stock": 31,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "acne_prone",
+          "combination"
+        ],
+        "skin_concerns": [
+          "redness",
+          "barrier_care",
+          "acne"
+        ],
+        "key_ingredients": [
+          "Centella Asiatica Extract"
+        ]
+      },
+      {
+        "id": 106,
+        "category_id": 5,
+        "brand_id": 2,
+        "name": "Relief Sun Rice + Probiotics SPF50+",
+        "slug": "relief-sun-rice-probiotics-spf50",
+        "short_description": "Creamy sunscreen with rice and probiotics.",
+        "price": 2050,
+        "discount_price": 1850,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 302,
+        "stock": 18,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "brightening",
+          "dryness"
+        ],
+        "key_ingredients": [
+          "Rice Extract",
+          "Probiotics",
+          "Niacinamide"
+        ]
+      },
+      {
+        "id": 109,
+        "category_id": 7,
+        "brand_id": 10,
+        "name": "AHA BHA PHA 30 Days Miracle Toner",
+        "slug": "aha-bha-pha-miracle-toner",
+        "short_description": "Gentle exfoliating toner for texture.",
+        "price": 1900,
+        "discount_price": 1690,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 167,
+        "stock": 20,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination",
+          "acne_prone"
+        ],
+        "skin_concerns": [
+          "acne",
+          "pores",
+          "texture"
+        ],
+        "key_ingredients": [
+          "AHA",
+          "BHA",
+          "PHA"
+        ]
+      },
+      {
+        "id": 112,
+        "category_id": 1,
+        "brand_id": 2,
+        "name": "Ginseng Cleansing Oil",
+        "slug": "ginseng-cleansing-oil",
+        "short_description": "Nourishing first cleanser for makeup and SPF.",
+        "price": 2300,
+        "discount_price": 2100,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 134,
+        "stock": 16,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "blackheads",
+          "dryness"
+        ],
+        "key_ingredients": [
+          "Soybean Oil",
+          "Ginseng Seed Oil"
+        ]
+      },
+      {
+        "id": 113,
+        "category_id": 1,
+        "brand_id": 1,
+        "name": "Rice Water Bright Cleansing Foam",
+        "slug": "rice-water-bright-cleansing-foam",
+        "short_description": "Creamy foam cleanser for clear daily cleansing.",
+        "price": 1300,
+        "discount_price": 1200,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 391,
+        "stock": 55,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "sensitive",
+          "normal"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "dryness",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Rice Extract",
+          "Glycerin",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 117,
+        "category_id": 5,
+        "brand_id": 5,
+        "name": "Cica Mild Sun Cream SPF50+",
+        "slug": "cica-mild-sun-cream-spf50",
+        "short_description": "Daily soothing sunscreen for sensitive skin.",
+        "price": 2150,
+        "discount_price": 1960,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-cica-mild-sun-cream-spf50-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 319,
+        "stock": 30,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "redness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Centella",
+          "Niacinamide",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 121,
+        "category_id": 1,
+        "brand_id": 9,
+        "name": "Green Plum Refreshing Cleanser",
+        "slug": "green-plum-refreshing-cleanser",
+        "short_description": "Mild gel cleanser for morning and night routines.",
+        "price": 2650,
+        "discount_price": 2360,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 157,
+        "stock": 18,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "oily",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "oil_control",
+          "pores",
+          "acne"
+        ],
+        "key_ingredients": [
+          "Green Plum Water",
+          "Mung Bean Extract",
+          "Betaine"
+        ]
+      },
+      {
+        "id": 124,
+        "category_id": 4,
+        "brand_id": 2,
+        "name": "Water Bank Gel Moisturizer",
+        "slug": "water-bank-gel-moisturizer",
+        "short_description": "Light gel cream for fresh hydration.",
+        "price": 2650,
+        "discount_price": 2330,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-water-bank-gel-moisturizer-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 115,
+        "stock": 55,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dehydrated",
+          "sensitive",
+          "normal",
+          "dry"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "oil_control",
+          "plumping"
+        ],
+        "key_ingredients": [
+          "Hyaluronic Acid",
+          "Green Tea",
+          "Betaine"
+        ]
+      },
+      {
+        "id": 125,
+        "category_id": 5,
+        "brand_id": 3,
+        "name": "Aqua Fresh Sun Essence SPF50+",
+        "slug": "aqua-fresh-sun-essence-spf50",
+        "short_description": "Light essence sunscreen with hydrating finish.",
+        "price": 1200,
+        "discount_price": 1100,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aqua-fresh-sun-essence-spf50-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 261,
+        "stock": 63,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "oily"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "dryness",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Hyaluronic Acid",
+          "Aloe Vera",
+          "Green Tea"
+        ]
+      },
+      {
+        "id": 129,
+        "category_id": 1,
+        "brand_id": 7,
+        "name": "Calming Cica Cleansing Balm",
+        "slug": "calming-cica-cleansing-balm",
+        "short_description": "Soft balm cleanser that melts makeup and SPF.",
+        "price": 2100,
+        "discount_price": 1890,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-calming-cica-cleansing-balm-thumb/800/800",
+        "rating": 4.3,
+        "total_reviews": 230,
+        "stock": 42,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "oily",
+          "dry",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "barrier_care",
+          "redness"
+        ],
+        "key_ingredients": [
+          "Centella",
+          "Sunflower Seed Oil",
+          "Shea Butter"
+        ]
+      },
+      {
+        "id": 133,
+        "category_id": 5,
+        "brand_id": 1,
+        "name": "Tone-Up Bright Sun Cream SPF50+",
+        "slug": "tone-up-bright-sun-cream-spf50",
+        "short_description": "Tone-up sunscreen for a fresh bright look.",
+        "price": 1700,
+        "discount_price": 1510,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-tone-up-bright-sun-cream-spf50-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 81,
+        "stock": 12,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "brightening",
+          "dullness"
+        ],
+        "key_ingredients": [
+          "Niacinamide",
+          "Rice Extract",
+          "Vitamin E"
+        ]
+      },
+      {
+        "id": 137,
+        "category_id": 1,
+        "brand_id": 5,
+        "name": "BHA Blackhead Cleansing Gel",
+        "slug": "bha-blackhead-cleansing-gel",
+        "short_description": "Deep cleansing gel for pores and excess oil.",
+        "price": 1550,
+        "discount_price": 1300,
+        "discount_percentage": 16,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-bha-blackhead-cleansing-gel-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 172,
+        "stock": 36,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "dry"
+        ],
+        "skin_concerns": [
+          "blackheads",
+          "pores",
+          "oil_control"
+        ],
+        "key_ingredients": [
+          "BHA",
+          "Tea Tree",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 138,
+        "category_id": 2,
+        "brand_id": 6,
+        "name": "Hyaluronic Acid Toner Plus",
+        "slug": "hyaluronic-acid-toner-plus",
+        "short_description": "Hydrating toner for plump dewy skin.",
+        "price": 1150,
+        "discount_price": 980,
+        "discount_percentage": 15,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-toner-plus-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 166,
+        "stock": 59,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "normal",
+          "dehydrated",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "plumping",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Hyaluronic Acid",
+          "Betaine",
+          "Aloe Vera"
+        ]
+      },
+      {
+        "id": 141,
+        "category_id": 5,
+        "brand_id": 9,
+        "name": "Matte Airy Sun Stick SPF50+",
+        "slug": "matte-airy-sun-stick-spf50",
+        "short_description": "Portable sun stick for reapplication.",
+        "price": 2650,
+        "discount_price": 2440,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-matte-airy-sun-stick-spf50-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 316,
+        "stock": 55,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "normal",
+          "oily",
+          "combination"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "oil_control",
+          "pores"
+        ],
+        "key_ingredients": [
+          "Silica",
+          "Green Tea",
+          "Cotton Extract"
+        ]
+      },
+      {
+        "id": 145,
+        "category_id": 1,
+        "brand_id": 3,
+        "name": "Propolis Honey Foam Cleanser",
+        "slug": "propolis-honey-foam-cleanser",
+        "short_description": "Gentle honey cleanser for smooth hydrated skin.",
+        "price": 1150,
+        "discount_price": 1060,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-propolis-honey-foam-cleanser-thumb/800/800",
+        "rating": 4.6,
+        "total_reviews": 112,
+        "stock": 37,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "barrier_care",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Propolis",
+          "Honey Extract",
+          "Ceramide"
+        ]
+      },
+      {
+        "id": 149,
+        "category_id": 5,
+        "brand_id": 7,
+        "name": "Probiotic Barrier Sun Lotion SPF50+",
+        "slug": "probiotic-barrier-sun-lotion-spf50",
+        "short_description": "Creamy sunscreen for dry and normal skin.",
+        "price": 1100,
+        "discount_price": 1000,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-probiotic-barrier-sun-lotion-spf50-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 111,
+        "stock": 48,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "dryness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Probiotics",
+          "Ceramide",
+          "Rice Extract"
+        ]
+      },
+      {
+        "id": 152,
+        "category_id": 8,
+        "brand_id": 10,
+        "name": "Cooling Eye Gel Patches",
+        "slug": "cooling-eye-gel-patches",
+        "short_description": "Hydrating gel patches for tired eyes.",
+        "price": 1050,
+        "discount_price": 910,
+        "discount_percentage": 13,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-cooling-eye-gel-patches-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 253,
+        "stock": 21,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "normal",
+          "all",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "dullness",
+          "plumping"
+        ],
+        "key_ingredients": [
+          "Hyaluronic Acid",
+          "Caffeine",
+          "Green Tea"
+        ]
+      },
+      {
+        "id": 153,
+        "category_id": 1,
+        "brand_id": 1,
+        "name": "COSRX Rice Water Bright Cleansing Foam",
+        "slug": "cosrx-rice-water-bright-cleansing-foam",
+        "short_description": "Creamy foam cleanser for clear daily cleansing.",
+        "price": 1400,
+        "discount_price": 1250,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-rice-water-bright-cleansing-foam-thumb/800/800",
+        "rating": 4.2,
+        "total_reviews": 215,
+        "stock": 63,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "combination"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "dryness",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Rice Extract",
+          "Glycerin",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 154,
+        "category_id": 2,
+        "brand_id": 2,
+        "name": "Beauty of Joseon Propolis Synergy Toner",
+        "slug": "beauty-of-joseon-propolis-synergy-toner",
+        "short_description": "Nourishing toner for glow and barrier care.",
+        "price": 2250,
+        "discount_price": 2000,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 285,
+        "stock": 25,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "glow",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Propolis Extract",
+          "Honey Extract",
+          "Betaine"
+        ]
+      },
+      {
+        "id": 156,
+        "category_id": 4,
+        "brand_id": 4,
+        "name": "Round Lab Ceramide Barrier Cream",
+        "slug": "round-lab-ceramide-barrier-cream",
+        "short_description": "Rich moisturizer for a stronger skin barrier.",
+        "price": 1150,
+        "discount_price": 1010,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-round-lab-ceramide-barrier-cream-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 104,
+        "stock": 30,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "dehydrated",
+          "combination",
+          "normal"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "barrier_care",
+          "redness"
+        ],
+        "key_ingredients": [
+          "Ceramide NP",
+          "Panthenol",
+          "Shea Butter"
+        ]
+      },
+      {
+        "id": 157,
+        "category_id": 5,
+        "brand_id": 5,
+        "name": "SKIN1004 Cica Mild Sun Cream SPF50+",
+        "slug": "skin1004-cica-mild-sun-cream-spf50",
+        "short_description": "Daily soothing sunscreen for sensitive skin.",
+        "price": 1750,
+        "discount_price": 1580,
+        "discount_percentage": 10,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-cica-mild-sun-cream-spf50-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 418,
+        "stock": 45,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "normal",
+          "oily",
+          "combination"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "redness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "Centella",
+          "Niacinamide",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 161,
+        "category_id": 1,
+        "brand_id": 9,
+        "name": "Innisfree Green Plum Refreshing Cleanser",
+        "slug": "innisfree-green-plum-refreshing-cleanser",
+        "short_description": "Mild gel cleanser for morning and night routines.",
+        "price": 1500,
+        "discount_price": 1230,
+        "discount_percentage": 18,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-green-plum-refreshing-cleanser-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 265,
+        "stock": 44,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "normal",
+          "dry"
+        ],
+        "skin_concerns": [
+          "oil_control",
+          "pores",
+          "acne"
+        ],
+        "key_ingredients": [
+          "Green Plum Water",
+          "Mung Bean Extract",
+          "Betaine"
+        ]
+      },
+      {
+        "id": 165,
+        "category_id": 5,
+        "brand_id": 3,
+        "name": "Anua Aqua Fresh Sun Essence SPF50+",
+        "slug": "anua-aqua-fresh-sun-essence-spf50",
+        "short_description": "Light essence sunscreen with hydrating finish.",
+        "price": 2150,
+        "discount_price": 1830,
+        "discount_percentage": 15,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-anua-aqua-fresh-sun-essence-spf50-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 99,
+        "stock": 33,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "normal"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "dryness",
+          "glow"
+        ],
+        "key_ingredients": [
+          "Hyaluronic Acid",
+          "Aloe Vera",
+          "Green Tea"
+        ]
+      },
+      {
+        "id": 167,
+        "category_id": 7,
+        "brand_id": 5,
+        "name": "SKIN1004 AHA Glow Peeling Gel",
+        "slug": "skin1004-aha-glow-peeling-gel",
+        "short_description": "Gentle peeling gel for dull skin.",
+        "price": 2600,
+        "discount_price": 2180,
+        "discount_percentage": 16,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-aha-glow-peeling-gel-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 325,
+        "stock": 46,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "acne_prone",
+          "combination"
+        ],
+        "skin_concerns": [
+          "texture",
+          "dullness",
+          "brightening"
+        ],
+        "key_ingredients": [
+          "AHA",
+          "Papaya Enzyme",
+          "Rice Extract"
+        ]
+      },
+      {
+        "id": 169,
+        "category_id": 1,
+        "brand_id": 7,
+        "name": "Torriden Calming Cica Cleansing Balm",
+        "slug": "torriden-calming-cica-cleansing-balm",
+        "short_description": "Soft balm cleanser that melts makeup and SPF.",
+        "price": 2350,
+        "discount_price": 2140,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 321,
+        "stock": 53,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "dry",
+          "oily",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "makeup_removal",
+          "barrier_care",
+          "redness"
+        ],
+        "key_ingredients": [
+          "Centella",
+          "Sunflower Seed Oil",
+          "Shea Butter"
+        ]
+      },
+      {
+        "id": 171,
+        "category_id": 3,
+        "brand_id": 9,
+        "name": "Innisfree Hyaluronic Plump Serum",
+        "slug": "innisfree-hyaluronic-plump-serum",
+        "short_description": "Hydrating serum for dehydrated skin.",
+        "price": 1100,
+        "discount_price": 980,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-hyaluronic-plump-serum-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 339,
+        "stock": 61,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "acne_prone",
+          "normal"
+        ],
+        "skin_concerns": [
+          "dryness",
+          "plumping",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "5D Hyaluronic Acid",
+          "Betaine",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 173,
+        "category_id": 5,
+        "brand_id": 1,
+        "name": "COSRX Tone-Up Bright Sun Cream SPF50+",
+        "slug": "cosrx-tone-up-bright-sun-cream-spf50",
+        "short_description": "Tone-up sunscreen for a fresh bright look.",
+        "price": 2150,
+        "discount_price": 1870,
+        "discount_percentage": 13,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-tone-up-bright-sun-cream-spf50-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 318,
+        "stock": 50,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "sensitive",
+          "dry",
+          "oily",
+          "normal"
+        ],
+        "skin_concerns": [
+          "sun_protection",
+          "brightening",
+          "dullness"
+        ],
+        "key_ingredients": [
+          "Niacinamide",
+          "Rice Extract",
+          "Vitamin E"
+        ]
+      },
+      {
+        "id": 177,
+        "category_id": 1,
+        "brand_id": 5,
+        "name": "SKIN1004 BHA Blackhead Cleansing Gel",
+        "slug": "skin1004-bha-blackhead-cleansing-gel",
+        "short_description": "Deep cleansing gel for pores and excess oil.",
+        "price": 1550,
+        "discount_price": 1430,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-bha-blackhead-cleansing-gel-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 103,
+        "stock": 47,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "dry",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "blackheads",
+          "pores",
+          "oil_control"
+        ],
+        "key_ingredients": [
+          "BHA",
+          "Tea Tree",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 179,
+        "category_id": 3,
+        "brand_id": 7,
+        "name": "Torriden Pore Zero Niacinamide Serum",
+        "slug": "torriden-pore-zero-niacinamide-serum",
+        "short_description": "Pore care serum for oily skin.",
+        "price": 1450,
+        "discount_price": 1280,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-thumb/800/800",
+        "rating": 4.9,
+        "total_reviews": 146,
+        "stock": 14,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "normal",
+          "oily",
+          "combination",
+          "dry"
+        ],
+        "skin_concerns": [
+          "pores",
+          "oil_control",
+          "texture"
+        ],
+        "key_ingredients": [
+          "Niacinamide",
+          "Zinc PCA",
+          "Green Tea"
+        ]
+      }
+    ],
+    "filters": {
+      "categories": [
+        {
+          "id": 1,
+          "parent_id": null,
+          "name": "Cleansers",
+          "slug": "cleansers",
+          "description": "Oil, balm, foam, and gel cleansers for double cleansing.",
+          "image_url": "https://picsum.photos/seed/kbeauty-cleansers/600/400",
+          "status": "active"
+        },
+        {
+          "id": 2,
+          "parent_id": null,
+          "name": "Toners & Essences",
+          "slug": "toners-essences",
+          "description": "Hydrating toners, calming essences, and first treatment products.",
+          "image_url": "https://picsum.photos/seed/kbeauty-toners-essences/600/400",
+          "status": "active"
+        },
+        {
+          "id": 3,
+          "parent_id": null,
+          "name": "Serums & Ampoules",
+          "slug": "serums-ampoules",
+          "description": "Targeted treatments for glow, acne, spots, pores, and barrier repair.",
+          "image_url": "https://picsum.photos/seed/kbeauty-serums-ampoules/600/400",
+          "status": "active"
+        },
+        {
+          "id": 4,
+          "parent_id": null,
+          "name": "Moisturizers",
+          "slug": "moisturizers",
+          "description": "Creams, gels, lotions, and sleeping masks for daily hydration.",
+          "image_url": "https://picsum.photos/seed/kbeauty-moisturizers/600/400",
+          "status": "active"
+        },
+        {
+          "id": 5,
+          "parent_id": null,
+          "name": "Sunscreens",
+          "slug": "sunscreens",
+          "description": "Lightweight Korean SPF for daily UV protection.",
+          "image_url": "https://picsum.photos/seed/kbeauty-sunscreens/600/400",
+          "status": "active"
+        },
+        {
+          "id": 6,
+          "parent_id": null,
+          "name": "Masks & Treatments",
+          "slug": "masks-treatments",
+          "description": "Sheet masks, wash-off masks, and overnight treatments.",
+          "image_url": "https://picsum.photos/seed/kbeauty-masks-treatments/600/400",
+          "status": "active"
+        },
+        {
+          "id": 7,
+          "parent_id": null,
+          "name": "Exfoliators",
+          "slug": "exfoliators",
+          "description": "Gentle AHA, BHA, PHA, and peeling gels.",
+          "image_url": "https://picsum.photos/seed/kbeauty-exfoliators/600/400",
+          "status": "active"
+        },
+        {
+          "id": 8,
+          "parent_id": null,
+          "name": "Eye & Lip Care",
+          "slug": "eye-lip-care",
+          "description": "Eye creams, lip masks, and targeted care essentials.",
+          "image_url": "https://picsum.photos/seed/kbeauty-eye-lip-care/600/400",
+          "status": "active"
+        }
       ],
-      "skin_concerns": [
-        "acne",
-        "oil_control",
-        "pores"
+      "brands": [
+        {
+          "id": 1,
+          "name": "COSRX",
+          "slug": "cosrx",
+          "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 2,
+          "name": "Beauty of Joseon",
+          "slug": "beauty-of-joseon",
+          "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 3,
+          "name": "Anua",
+          "slug": "anua",
+          "logo_url": "https://picsum.photos/seed/kbeauty-anua/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 4,
+          "name": "Round Lab",
+          "slug": "round-lab",
+          "logo_url": "https://picsum.photos/seed/kbeauty-round-lab/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 5,
+          "name": "SKIN1004",
+          "slug": "skin1004",
+          "logo_url": "https://picsum.photos/seed/kbeauty-skin1004/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 6,
+          "name": "Isntree",
+          "slug": "isntree",
+          "logo_url": "https://picsum.photos/seed/kbeauty-isntree/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 7,
+          "name": "Torriden",
+          "slug": "torriden",
+          "logo_url": "https://picsum.photos/seed/kbeauty-torriden/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 8,
+          "name": "Laneige",
+          "slug": "laneige",
+          "logo_url": "https://picsum.photos/seed/kbeauty-laneige/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 9,
+          "name": "Innisfree",
+          "slug": "innisfree",
+          "logo_url": "https://picsum.photos/seed/kbeauty-innisfree/300/300",
+          "country": "South Korea",
+          "status": "active"
+        },
+        {
+          "id": 10,
+          "name": "Some By Mi",
+          "slug": "some-by-mi",
+          "logo_url": "https://picsum.photos/seed/kbeauty-some-by-mi/300/300",
+          "country": "South Korea",
+          "status": "active"
+        }
       ],
-      "key_ingredients": [
-        "Tea Tree Leaf Oil",
-        "Betaine Salicylate",
-        "Allantoin"
-      ]
-    },
-    {
-      "id": 102,
-      "category_id": 3,
-      "brand_id": 2,
-      "name": "Glow Deep Serum Rice + Alpha-Arbutin",
-      "slug": "glow-deep-serum-rice-alpha-arbutin",
-      "short_description": "Brightening serum for uneven tone.",
-      "price": 1850,
-      "discount_price": 1650,
-      "discount_percentage": 11,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-thumb/800/800",
-      "rating": 4.8,
-      "total_reviews": 186,
-      "stock": 28,
-      "stock_status": "in_stock",
-      "is_wishlist": true,
       "skin_types": [
         "normal",
         "dry",
-        "combination"
-      ],
-      "skin_concerns": [
-        "dark_spots",
-        "brightening",
-        "dullness"
-      ],
-      "key_ingredients": [
-        "Rice Bran Water",
-        "Alpha-Arbutin",
-        "Niacinamide"
-      ]
-    },
-    {
-      "id": 103,
-      "category_id": 2,
-      "brand_id": 3,
-      "name": "Heartleaf 77 Soothing Toner",
-      "slug": "heartleaf-77-soothing-toner",
-      "short_description": "Calming toner for sensitive skin.",
-      "price": 2100,
-      "discount_price": 1890,
-      "discount_percentage": 10,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-thumb/800/800",
-      "rating": 4.6,
-      "total_reviews": 143,
-      "stock": 40,
-      "stock_status": "in_stock",
-      "is_wishlist": false,
-      "skin_types": [
+        "oily",
+        "combination",
         "sensitive",
-        "oily",
-        "combination"
+        "dehydrated",
+        "acne_prone"
       ],
       "skin_concerns": [
-        "redness",
         "acne",
-        "barrier_care"
-      ],
-      "key_ingredients": [
-        "Heartleaf Extract",
-        "Betaine",
-        "Panthenol"
-      ]
-    },
-    {
-      "id": 104,
-      "category_id": 5,
-      "brand_id": 4,
-      "name": "Birch Juice Moisturizing Sun Cream SPF50+",
-      "slug": "birch-juice-moisturizing-sun-cream-spf50",
-      "short_description": "Hydrating daily Korean sunscreen.",
-      "price": 1950,
-      "discount_price": 1750,
-      "discount_percentage": 10,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-birch-juice-moisturizing-sun-cream-spf50-thumb/800/800",
-      "rating": 4.9,
-      "total_reviews": 251,
-      "stock": 22,
-      "stock_status": "in_stock",
-      "is_wishlist": true,
-      "skin_types": [
-        "dry",
-        "normal",
-        "combination",
-        "sensitive"
-      ],
-      "skin_concerns": [
-        "sun_protection",
+        "dark_spots",
         "dryness",
-        "barrier_care"
-      ],
-      "key_ingredients": [
-        "Birch Sap",
-        "Hyaluronic Acid",
-        "Niacinamide"
-      ]
-    },
-    {
-      "id": 106,
-      "category_id": 5,
-      "brand_id": 2,
-      "name": "Relief Sun Rice + Probiotics SPF50+",
-      "slug": "relief-sun-rice-probiotics-spf50",
-      "short_description": "Creamy sunscreen with rice and probiotics.",
-      "price": 2050,
-      "discount_price": 1850,
-      "discount_percentage": 10,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-thumb/800/800",
-      "rating": 4.9,
-      "total_reviews": 302,
-      "stock": 18,
-      "stock_status": "in_stock",
-      "is_wishlist": false,
-      "skin_types": [
-        "normal",
-        "dry",
-        "combination"
-      ],
-      "skin_concerns": [
-        "sun_protection",
+        "oil_control",
+        "pores",
         "brightening",
-        "dryness"
-      ],
-      "key_ingredients": [
-        "Rice Extract",
-        "Probiotics",
-        "Niacinamide"
+        "redness",
+        "sun_protection",
+        "barrier_care",
+        "texture"
       ]
     },
-    {
-      "id": 112,
-      "category_id": 1,
-      "brand_id": 2,
-      "name": "Ginseng Cleansing Oil",
-      "slug": "ginseng-cleansing-oil",
-      "short_description": "Nourishing first cleanser for makeup and SPF.",
-      "price": 2300,
-      "discount_price": 2100,
-      "discount_percentage": 9,
-      "currency": "BDT",
-      "thumbnail": "https://picsum.photos/seed/kbeauty-ginseng-cleansing-oil-thumb/800/800",
-      "rating": 4.8,
-      "total_reviews": 134,
-      "stock": 16,
-      "stock_status": "in_stock",
-      "is_wishlist": false,
-      "skin_types": [
-        "normal",
-        "dry",
-        "combination"
-      ],
-      "skin_concerns": [
-        "makeup_removal",
-        "blackheads",
-        "dryness"
-      ],
-      "key_ingredients": [
-        "Soybean Oil",
-        "Ginseng Seed Oil"
-      ]
+    "pagination": {
+      "current_page": 1,
+      "per_page": 20,
+      "total": 32,
+      "last_page": 2
     }
-  ]
+  }
 }

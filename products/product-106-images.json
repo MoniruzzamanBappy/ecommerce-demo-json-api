@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1061,
+      "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Relief Sun Rice + Probiotics SPF50+ image 1"
+    },
+    {
+      "id": 1062,
+      "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Relief Sun Rice + Probiotics SPF50+ image 2"
+    },
+    {
+      "id": 1063,
+      "image_url": "https://picsum.photos/seed/kbeauty-relief-sun-rice-probiotics-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Relief Sun Rice + Probiotics SPF50+ image 3"
+    }
+  ]
+}

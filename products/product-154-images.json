@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1541,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Beauty of Joseon Propolis Synergy Toner image 1"
+    },
+    {
+      "id": 1542,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Propolis Synergy Toner image 2"
+    },
+    {
+      "id": 1543,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Propolis Synergy Toner image 3"
+    },
+    {
+      "id": 1544,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Propolis Synergy Toner image 4"
+    }
+  ]
+}

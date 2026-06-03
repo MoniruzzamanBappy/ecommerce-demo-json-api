@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 109,
+    "stock": 20,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1091,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "SBM-ABP-150",
+        "price": 1690,
+        "stock": 20,
+        "is_default": true
+      }
+    ]
+  }
+}

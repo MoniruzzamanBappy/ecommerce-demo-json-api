@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1021,
+      "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-1/800/800",
+      "is_primary": true,
+      "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 1"
+    },
+    {
+      "id": 1022,
+      "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-2/800/800",
+      "is_primary": false,
+      "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 2"
+    },
+    {
+      "id": 1023,
+      "image_url": "https://picsum.photos/seed/kbeauty-glow-deep-serum-rice-alpha-arbutin-3/800/800",
+      "is_primary": false,
+      "alt": "Glow Deep Serum Rice + Alpha-Arbutin image 3"
+    }
+  ]
+}

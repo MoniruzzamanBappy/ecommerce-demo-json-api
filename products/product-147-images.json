@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1471,
+      "image_url": "https://picsum.photos/seed/kbeauty-dark-spot-correcting-serum-1/800/800",
+      "is_primary": true,
+      "alt": "Dark Spot Correcting Serum image 1"
+    },
+    {
+      "id": 1472,
+      "image_url": "https://picsum.photos/seed/kbeauty-dark-spot-correcting-serum-2/800/800",
+      "is_primary": false,
+      "alt": "Dark Spot Correcting Serum image 2"
+    },
+    {
+      "id": 1473,
+      "image_url": "https://picsum.photos/seed/kbeauty-dark-spot-correcting-serum-3/800/800",
+      "is_primary": false,
+      "alt": "Dark Spot Correcting Serum image 3"
+    },
+    {
+      "id": 1474,
+      "image_url": "https://picsum.photos/seed/kbeauty-dark-spot-correcting-serum-4/800/800",
+      "is_primary": false,
+      "alt": "Dark Spot Correcting Serum image 4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1221,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-relief-essence-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Rice Relief Essence Toner image 1"
+    },
+    {
+      "id": 1222,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-relief-essence-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Rice Relief Essence Toner image 2"
+    },
+    {
+      "id": 1223,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-relief-essence-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Rice Relief Essence Toner image 3"
+    },
+    {
+      "id": 1224,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-relief-essence-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Rice Relief Essence Toner image 4"
+    }
+  ]
+}

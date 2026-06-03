@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 112,
+    "stock": 16,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1121,
+        "type": "size",
+        "name": "210 ml",
+        "sku": "BOJ-GCO-210",
+        "price": 2100,
+        "stock": 16,
+        "is_default": true
+      }
+    ]
+  }
+}

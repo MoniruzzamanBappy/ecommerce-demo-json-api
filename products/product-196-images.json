@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1961,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-1/800/800",
+      "is_primary": true,
+      "alt": "Ceramide Barrier Cream 196 image 1"
+    },
+    {
+      "id": 1962,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-2/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Barrier Cream 196 image 2"
+    },
+    {
+      "id": 1963,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-3/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Barrier Cream 196 image 3"
+    },
+    {
+      "id": 1964,
+      "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-4/800/800",
+      "is_primary": false,
+      "alt": "Ceramide Barrier Cream 196 image 4"
+    }
+  ]
+}

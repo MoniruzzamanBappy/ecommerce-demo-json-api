@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 8,
+    "parent_id": null,
+    "name": "Eye & Lip Care",
+    "slug": "eye-lip-care",
+    "description": "Eye creams, lip masks, and targeted care essentials.",
+    "image_url": "https://picsum.photos/seed/kbeauty-eye-lip-care/600/400",
+    "status": "active"
+  }
+}

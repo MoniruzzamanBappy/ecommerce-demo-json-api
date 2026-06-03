@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 172,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1721,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "SOMEBYMI-172-80ml-1",
+        "price": 830,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1722,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "SOMEBYMI-172-80ml-2",
+        "price": 1010,
+        "stock": 24,
+        "is_default": false
+      }
+    ]
+  }
+}

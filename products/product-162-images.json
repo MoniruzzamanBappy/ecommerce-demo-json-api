@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1621,
+      "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-rice-relief-essence-toner-1/800/800",
+      "is_primary": true,
+      "alt": "Some By Mi Rice Relief Essence Toner image 1"
+    },
+    {
+      "id": 1622,
+      "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-rice-relief-essence-toner-2/800/800",
+      "is_primary": false,
+      "alt": "Some By Mi Rice Relief Essence Toner image 2"
+    },
+    {
+      "id": 1623,
+      "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-rice-relief-essence-toner-3/800/800",
+      "is_primary": false,
+      "alt": "Some By Mi Rice Relief Essence Toner image 3"
+    },
+    {
+      "id": 1624,
+      "image_url": "https://picsum.photos/seed/kbeauty-some-by-mi-rice-relief-essence-toner-4/800/800",
+      "is_primary": false,
+      "alt": "Some By Mi Rice Relief Essence Toner image 4"
+    }
+  ]
+}

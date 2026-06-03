@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1501,
+      "image_url": "https://picsum.photos/seed/kbeauty-charcoal-pore-clay-mask-1/800/800",
+      "is_primary": true,
+      "alt": "Charcoal Pore Clay Mask image 1"
+    },
+    {
+      "id": 1502,
+      "image_url": "https://picsum.photos/seed/kbeauty-charcoal-pore-clay-mask-2/800/800",
+      "is_primary": false,
+      "alt": "Charcoal Pore Clay Mask image 2"
+    },
+    {
+      "id": 1503,
+      "image_url": "https://picsum.photos/seed/kbeauty-charcoal-pore-clay-mask-3/800/800",
+      "is_primary": false,
+      "alt": "Charcoal Pore Clay Mask image 3"
+    },
+    {
+      "id": 1504,
+      "image_url": "https://picsum.photos/seed/kbeauty-charcoal-pore-clay-mask-4/800/800",
+      "is_primary": false,
+      "alt": "Charcoal Pore Clay Mask image 4"
+    }
+  ]
+}

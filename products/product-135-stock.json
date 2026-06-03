@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 135,
+    "stock": 44,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1351,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "ANUA-135-25ml-1",
+        "price": 1110,
+        "stock": 44,
+        "is_default": true
+      },
+      {
+        "id": 1352,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "ANUA-135-25ml-2",
+        "price": 1290,
+        "stock": 41,
+        "is_default": false
+      }
+    ]
+  }
+}

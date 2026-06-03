@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1831,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-lha-clarifying-pads-1/800/800",
+      "is_primary": true,
+      "alt": "COSRX LHA Clarifying Pads image 1"
+    },
+    {
+      "id": 1832,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-lha-clarifying-pads-2/800/800",
+      "is_primary": false,
+      "alt": "COSRX LHA Clarifying Pads image 2"
+    },
+    {
+      "id": 1833,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-lha-clarifying-pads-3/800/800",
+      "is_primary": false,
+      "alt": "COSRX LHA Clarifying Pads image 3"
+    },
+    {
+      "id": 1834,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-lha-clarifying-pads-4/800/800",
+      "is_primary": false,
+      "alt": "COSRX LHA Clarifying Pads image 4"
+    }
+  ]
+}

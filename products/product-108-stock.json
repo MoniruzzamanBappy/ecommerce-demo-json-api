@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 108,
+    "stock": 34,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1081,
+        "type": "size",
+        "name": "20 g",
+        "sku": "LAN-LSMB-20",
+        "price": 1590,
+        "stock": 34,
+        "is_default": true
+      }
+    ]
+  }
+}

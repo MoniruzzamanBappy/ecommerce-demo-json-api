@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 186,
+    "stock": 52,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1861,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "ROUNDLAB-186-150ml-1",
+        "price": 2400,
+        "stock": 52,
+        "is_default": true
+      },
+      {
+        "id": 1862,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "ROUNDLAB-186-150ml-2",
+        "price": 2580,
+        "stock": 49,
+        "is_default": false
+      }
+    ]
+  }
+}

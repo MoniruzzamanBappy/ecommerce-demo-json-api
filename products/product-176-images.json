@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1761,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-retinol-eye-serum-1/800/800",
+      "is_primary": true,
+      "alt": "Round Lab Retinol Eye Serum image 1"
+    },
+    {
+      "id": 1762,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-retinol-eye-serum-2/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Retinol Eye Serum image 2"
+    },
+    {
+      "id": 1763,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-retinol-eye-serum-3/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Retinol Eye Serum image 3"
+    },
+    {
+      "id": 1764,
+      "image_url": "https://picsum.photos/seed/kbeauty-round-lab-retinol-eye-serum-4/800/800",
+      "is_primary": false,
+      "alt": "Round Lab Retinol Eye Serum image 4"
+    }
+  ]
+}

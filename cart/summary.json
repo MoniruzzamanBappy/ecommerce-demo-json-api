@@ -2,12 +2,12 @@
   "success": true,
   "message": "Cart summary fetched successfully",
   "data": {
-    "subtotal": 5840,
-    "discount": 250,
+    "subtotal": 31480,
+    "discount": 350,
     "delivery_fee": 80,
     "tax": 0,
-    "total": 5670,
+    "total": 31210,
     "currency": "BDT",
-    "items_count": 4
+    "items_count": 20
   }
 }

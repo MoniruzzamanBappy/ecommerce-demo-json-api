@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1691,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-1/800/800",
+      "is_primary": true,
+      "alt": "Torriden Calming Cica Cleansing Balm image 1"
+    },
+    {
+      "id": 1692,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-2/800/800",
+      "is_primary": false,
+      "alt": "Torriden Calming Cica Cleansing Balm image 2"
+    },
+    {
+      "id": 1693,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-3/800/800",
+      "is_primary": false,
+      "alt": "Torriden Calming Cica Cleansing Balm image 3"
+    },
+    {
+      "id": 1694,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-calming-cica-cleansing-balm-4/800/800",
+      "is_primary": false,
+      "alt": "Torriden Calming Cica Cleansing Balm image 4"
+    }
+  ]
+}

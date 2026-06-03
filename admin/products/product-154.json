@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 154,
+    "category_id": 2,
+    "brand_id": 2,
+    "name": "Beauty of Joseon Propolis Synergy Toner",
+    "slug": "beauty-of-joseon-propolis-synergy-toner",
+    "short_description": "Nourishing toner for glow and barrier care.",
+    "price": 2250,
+    "discount_price": 2000,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-thumb/800/800",
+    "rating": 4.8,
+    "total_reviews": 285,
+    "stock": 25,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "normal",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "glow",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "Propolis Extract",
+      "Honey Extract",
+      "Betaine"
+    ],
+    "sku": "BEAUTYOFJOSEON-154-150ml",
+    "description": "Beauty of Joseon Propolis Synergy Toner is part of a Korean beauty routine. A lightweight toner/essence step made to hydrate, refresh, and prepare skin for serum and cream. It features Propolis Extract, Honey Extract, Betaine and is recommended for normal, sensitive skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "After cleansing, pour a small amount onto palms or cotton pad.",
+      "Pat gently over face and neck until absorbed.",
+      "Follow with serum and moisturizer."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "150 ml",
+    "images": [
+      {
+        "id": 1541,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-1/800/800",
+        "is_primary": true,
+        "alt": "Beauty of Joseon Propolis Synergy Toner image 1"
+      },
+      {
+        "id": 1542,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-2/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Propolis Synergy Toner image 2"
+      },
+      {
+        "id": 1543,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-3/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Propolis Synergy Toner image 3"
+      },
+      {
+        "id": 1544,
+        "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-4/800/800",
+        "is_primary": false,
+        "alt": "Beauty of Joseon Propolis Synergy Toner image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1541,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "BEAUTYOFJOSEON-154-150ml-1",
+        "price": 2000,
+        "stock": 25,
+        "is_default": true
+      },
+      {
+        "id": 1542,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "BEAUTYOFJOSEON-154-150ml-2",
+        "price": 2180,
+        "stock": 22,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Normal, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Glow, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Propolis Extract, Honey Extract, Betaine"
+      },
+      {
+        "name": "Size",
+        "value": "150 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.8,
+      "total_reviews": 285,
+      "rating_count": {
+        "5": 206,
+        "4": 57,
+        "3": 17,
+        "2": 4,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-24T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 2,
+      "name": "Toners & Essences",
+      "slug": "toners-essences"
+    },
+    "brand": {
+      "id": 2,
+      "name": "Beauty of Joseon",
+      "slug": "beauty-of-joseon",
+      "logo_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon/300/300"
+    }
+  }
+}

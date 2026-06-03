@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1251,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-fresh-sun-essence-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Aqua Fresh Sun Essence SPF50+ image 1"
+    },
+    {
+      "id": 1252,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-fresh-sun-essence-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Aqua Fresh Sun Essence SPF50+ image 2"
+    },
+    {
+      "id": 1253,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-fresh-sun-essence-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Aqua Fresh Sun Essence SPF50+ image 3"
+    },
+    {
+      "id": 1254,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-fresh-sun-essence-spf50-4/800/800",
+      "is_primary": false,
+      "alt": "Aqua Fresh Sun Essence SPF50+ image 4"
+    }
+  ]
+}

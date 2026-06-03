@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1131,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-1/800/800",
+      "is_primary": true,
+      "alt": "Rice Water Bright Cleansing Foam image 1"
+    },
+    {
+      "id": 1132,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-2/800/800",
+      "is_primary": false,
+      "alt": "Rice Water Bright Cleansing Foam image 2"
+    },
+    {
+      "id": 1133,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-3/800/800",
+      "is_primary": false,
+      "alt": "Rice Water Bright Cleansing Foam image 3"
+    },
+    {
+      "id": 1134,
+      "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-4/800/800",
+      "is_primary": false,
+      "alt": "Rice Water Bright Cleansing Foam image 4"
+    }
+  ]
+}

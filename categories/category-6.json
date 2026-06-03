@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 6,
+    "parent_id": null,
+    "name": "Masks & Treatments",
+    "slug": "masks-treatments",
+    "description": "Sheet masks, wash-off masks, and overnight treatments.",
+    "image_url": "https://picsum.photos/seed/kbeauty-masks-treatments/600/400",
+    "status": "active"
+  }
+}

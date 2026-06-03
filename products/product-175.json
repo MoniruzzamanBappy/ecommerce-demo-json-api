@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 175,
+    "category_id": 7,
+    "brand_id": 3,
+    "name": "Anua PHA Daily Refining Toner",
+    "slug": "anua-pha-daily-refining-toner",
+    "short_description": "Mild exfoliating toner for sensitive skin.",
+    "price": 1950,
+    "discount_price": 1740,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 260,
+    "stock": 37,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "acne_prone",
+      "combination",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "texture",
+      "redness",
+      "barrier_care"
+    ],
+    "key_ingredients": [
+      "PHA",
+      "Centella",
+      "Allantoin"
+    ],
+    "sku": "ANUA-175-80ml",
+    "description": "Anua PHA Daily Refining Toner is part of a Korean beauty routine. A targeted treatment designed to support texture, pores, redness, or spot-care routines. It features PHA, Centella, Allantoin and is recommended for acne_prone, combination, sensitive skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a small amount to targeted areas.",
+      "Start 2-3 times weekly if using active ingredients.",
+      "Follow with moisturizer and SPF in the morning."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "80 ml",
+    "images": [
+      {
+        "id": 1751,
+        "image_url": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-1/800/800",
+        "is_primary": true,
+        "alt": "Anua PHA Daily Refining Toner image 1"
+      },
+      {
+        "id": 1752,
+        "image_url": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-2/800/800",
+        "is_primary": false,
+        "alt": "Anua PHA Daily Refining Toner image 2"
+      },
+      {
+        "id": 1753,
+        "image_url": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-3/800/800",
+        "is_primary": false,
+        "alt": "Anua PHA Daily Refining Toner image 3"
+      },
+      {
+        "id": 1754,
+        "image_url": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-4/800/800",
+        "is_primary": false,
+        "alt": "Anua PHA Daily Refining Toner image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1751,
+        "type": "size",
+        "name": "25 ml",
+        "sku": "ANUA-175-80ml-1",
+        "price": 1740,
+        "stock": 37,
+        "is_default": true
+      },
+      {
+        "id": 1752,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "ANUA-175-80ml-2",
+        "price": 1920,
+        "stock": 34,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Acne Prone, Combination, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Texture, Redness, Barrier Care"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "PHA, Centella, Allantoin"
+      },
+      {
+        "name": "Size",
+        "value": "80 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 260,
+      "rating_count": {
+        "5": 163,
+        "4": 65,
+        "3": 23,
+        "2": 7,
+        "1": 2
+      }
+    },
+    "created_at": "2026-05-15T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 7,
+      "name": "Exfoliators",
+      "slug": "exfoliators"
+    },
+    "brand": {
+      "id": 3,
+      "name": "Anua",
+      "slug": "anua",
+      "logo_url": "https://picsum.photos/seed/kbeauty-anua/300/300"
+    }
+  }
+}

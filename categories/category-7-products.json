@@ -1,0 +1,417 @@
+{
+  "success": true,
+  "message": "Category products fetched successfully",
+  "data": {
+    "category": {
+      "id": 7,
+      "parent_id": null,
+      "name": "Exfoliators",
+      "slug": "exfoliators",
+      "description": "Gentle AHA, BHA, PHA, and peeling gels.",
+      "image_url": "https://picsum.photos/seed/kbeauty-exfoliators/600/400",
+      "status": "active"
+    },
+    "items": [
+      {
+        "id": 109,
+        "category_id": 7,
+        "brand_id": 10,
+        "name": "AHA BHA PHA 30 Days Miracle Toner",
+        "slug": "aha-bha-pha-miracle-toner",
+        "short_description": "Gentle exfoliating toner for texture.",
+        "price": 1900,
+        "discount_price": 1690,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aha-bha-pha-miracle-toner-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 167,
+        "stock": 20,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination",
+          "acne_prone"
+        ],
+        "skin_concerns": [
+          "acne",
+          "pores",
+          "texture"
+        ],
+        "key_ingredients": [
+          "AHA",
+          "BHA",
+          "PHA"
+        ]
+      },
+      {
+        "id": 119,
+        "category_id": 7,
+        "brand_id": 7,
+        "name": "BHA Pore Renewal Liquid",
+        "slug": "bha-pore-renewal-liquid",
+        "short_description": "Leave-on exfoliant for blackheads and pores.",
+        "price": 1850,
+        "discount_price": 1680,
+        "discount_percentage": 9,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 370,
+        "stock": 62,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination"
+        ],
+        "skin_concerns": [
+          "pores",
+          "blackheads",
+          "texture"
+        ],
+        "key_ingredients": [
+          "BHA",
+          "Willow Bark",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 127,
+        "category_id": 7,
+        "brand_id": 5,
+        "name": "AHA Glow Peeling Gel",
+        "slug": "aha-glow-peeling-gel",
+        "short_description": "Gentle peeling gel for dull skin.",
+        "price": 2650,
+        "discount_price": 2330,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-aha-glow-peeling-gel-thumb/800/800",
+        "rating": 4.3,
+        "total_reviews": 46,
+        "stock": 57,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "acne_prone",
+          "oily",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "texture",
+          "dullness",
+          "brightening"
+        ],
+        "key_ingredients": [
+          "AHA",
+          "Papaya Enzyme",
+          "Rice Extract"
+        ]
+      },
+      {
+        "id": 135,
+        "category_id": 7,
+        "brand_id": 3,
+        "name": "PHA Daily Refining Toner",
+        "slug": "pha-daily-refining-toner",
+        "short_description": "Mild exfoliating toner for sensitive skin.",
+        "price": 1350,
+        "discount_price": 1110,
+        "discount_percentage": 18,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-pha-daily-refining-toner-thumb/800/800",
+        "rating": 4.3,
+        "total_reviews": 94,
+        "stock": 44,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "sensitive",
+          "acne_prone"
+        ],
+        "skin_concerns": [
+          "texture",
+          "redness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "PHA",
+          "Centella",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 143,
+        "category_id": 7,
+        "brand_id": 1,
+        "name": "LHA Clarifying Pads",
+        "slug": "lha-clarifying-pads",
+        "short_description": "Pre-soaked pads for acne-prone skin.",
+        "price": 2750,
+        "discount_price": 2450,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-lha-clarifying-pads-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 334,
+        "stock": 45,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "acne_prone",
+          "sensitive",
+          "combination"
+        ],
+        "skin_concerns": [
+          "acne",
+          "pores",
+          "oil_control"
+        ],
+        "key_ingredients": [
+          "LHA",
+          "Tea Tree",
+          "Niacinamide"
+        ]
+      },
+      {
+        "id": 151,
+        "category_id": 7,
+        "brand_id": 9,
+        "name": "Enzyme Powder Wash",
+        "slug": "enzyme-powder-wash",
+        "short_description": "Powder exfoliating cleanser for smooth texture.",
+        "price": 2650,
+        "discount_price": 2440,
+        "discount_percentage": 8,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-enzyme-powder-wash-thumb/800/800",
+        "rating": 4.2,
+        "total_reviews": 231,
+        "stock": 61,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "combination",
+          "sensitive",
+          "oily"
+        ],
+        "skin_concerns": [
+          "texture",
+          "dullness",
+          "pores"
+        ],
+        "key_ingredients": [
+          "Rice Enzyme",
+          "Papain",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 159,
+        "category_id": 7,
+        "brand_id": 7,
+        "name": "Torriden BHA Pore Renewal Liquid",
+        "slug": "torriden-bha-pore-renewal-liquid",
+        "short_description": "Leave-on exfoliant for blackheads and pores.",
+        "price": 2650,
+        "discount_price": 2360,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-torriden-bha-pore-renewal-liquid-thumb/800/800",
+        "rating": 4.6,
+        "total_reviews": 384,
+        "stock": 31,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "acne_prone",
+          "combination"
+        ],
+        "skin_concerns": [
+          "pores",
+          "blackheads",
+          "texture"
+        ],
+        "key_ingredients": [
+          "BHA",
+          "Willow Bark",
+          "Panthenol"
+        ]
+      },
+      {
+        "id": 167,
+        "category_id": 7,
+        "brand_id": 5,
+        "name": "SKIN1004 AHA Glow Peeling Gel",
+        "slug": "skin1004-aha-glow-peeling-gel",
+        "short_description": "Gentle peeling gel for dull skin.",
+        "price": 2600,
+        "discount_price": 2180,
+        "discount_percentage": 16,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-aha-glow-peeling-gel-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 325,
+        "stock": 46,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "acne_prone",
+          "combination"
+        ],
+        "skin_concerns": [
+          "texture",
+          "dullness",
+          "brightening"
+        ],
+        "key_ingredients": [
+          "AHA",
+          "Papaya Enzyme",
+          "Rice Extract"
+        ]
+      },
+      {
+        "id": 175,
+        "category_id": 7,
+        "brand_id": 3,
+        "name": "Anua PHA Daily Refining Toner",
+        "slug": "anua-pha-daily-refining-toner",
+        "short_description": "Mild exfoliating toner for sensitive skin.",
+        "price": 1950,
+        "discount_price": 1740,
+        "discount_percentage": 11,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-anua-pha-daily-refining-toner-thumb/800/800",
+        "rating": 4.7,
+        "total_reviews": 260,
+        "stock": 37,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "acne_prone",
+          "combination",
+          "sensitive"
+        ],
+        "skin_concerns": [
+          "texture",
+          "redness",
+          "barrier_care"
+        ],
+        "key_ingredients": [
+          "PHA",
+          "Centella",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 183,
+        "category_id": 7,
+        "brand_id": 1,
+        "name": "COSRX LHA Clarifying Pads",
+        "slug": "cosrx-lha-clarifying-pads",
+        "short_description": "Pre-soaked pads for acne-prone skin.",
+        "price": 2800,
+        "discount_price": 2460,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-cosrx-lha-clarifying-pads-thumb/800/800",
+        "rating": 4.8,
+        "total_reviews": 169,
+        "stock": 28,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "oily",
+          "combination"
+        ],
+        "skin_concerns": [
+          "acne",
+          "pores",
+          "oil_control"
+        ],
+        "key_ingredients": [
+          "LHA",
+          "Tea Tree",
+          "Niacinamide"
+        ]
+      },
+      {
+        "id": 191,
+        "category_id": 7,
+        "brand_id": 9,
+        "name": "Innisfree Enzyme Powder Wash",
+        "slug": "innisfree-enzyme-powder-wash",
+        "short_description": "Powder exfoliating cleanser for smooth texture.",
+        "price": 1350,
+        "discount_price": 1150,
+        "discount_percentage": 15,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-innisfree-enzyme-powder-wash-thumb/800/800",
+        "rating": 4.5,
+        "total_reviews": 219,
+        "stock": 14,
+        "stock_status": "in_stock",
+        "is_wishlist": true,
+        "skin_types": [
+          "acne_prone",
+          "combination"
+        ],
+        "skin_concerns": [
+          "texture",
+          "dullness",
+          "pores"
+        ],
+        "key_ingredients": [
+          "Rice Enzyme",
+          "Papain",
+          "Allantoin"
+        ]
+      },
+      {
+        "id": 199,
+        "category_id": 7,
+        "brand_id": 7,
+        "name": "BHA Pore Renewal Liquid 199",
+        "slug": "bha-pore-renewal-liquid-199",
+        "short_description": "Leave-on exfoliant for blackheads and pores.",
+        "price": 2750,
+        "discount_price": 2420,
+        "discount_percentage": 12,
+        "currency": "BDT",
+        "thumbnail": "https://picsum.photos/seed/kbeauty-bha-pore-renewal-liquid-199-thumb/800/800",
+        "rating": 4.4,
+        "total_reviews": 251,
+        "stock": 36,
+        "stock_status": "in_stock",
+        "is_wishlist": false,
+        "skin_types": [
+          "sensitive",
+          "acne_prone"
+        ],
+        "skin_concerns": [
+          "pores",
+          "blackheads",
+          "texture"
+        ],
+        "key_ingredients": [
+          "BHA",
+          "Willow Bark",
+          "Panthenol"
+        ]
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "per_page": 20,
+      "total": 12,
+      "last_page": 1
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 196,
+    "category_id": 4,
+    "brand_id": 4,
+    "name": "Ceramide Barrier Cream 196",
+    "slug": "ceramide-barrier-cream-196",
+    "short_description": "Rich moisturizer for a stronger skin barrier.",
+    "price": 1500,
+    "discount_price": 1260,
+    "discount_percentage": 16,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-thumb/800/800",
+    "rating": 4.5,
+    "total_reviews": 349,
+    "stock": 12,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dry",
+      "dehydrated"
+    ],
+    "skin_concerns": [
+      "dryness",
+      "barrier_care",
+      "redness"
+    ],
+    "key_ingredients": [
+      "Ceramide NP",
+      "Panthenol",
+      "Shea Butter"
+    ],
+    "sku": "ROUNDLAB-196-80ml",
+    "description": "Ceramide Barrier Cream 196 is part of a Korean beauty routine. A moisturizing cream that supports the skin barrier while leaving a comfortable daily finish. It features Ceramide NP, Panthenol, Shea Butter and is recommended for dry, dehydrated skin.",
+    "is_featured": false,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply a moderate amount as the last skincare step.",
+      "Massage gently over face and neck.",
+      "Use daily morning and night."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "80 ml",
+    "images": [
+      {
+        "id": 1961,
+        "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-1/800/800",
+        "is_primary": true,
+        "alt": "Ceramide Barrier Cream 196 image 1"
+      },
+      {
+        "id": 1962,
+        "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-2/800/800",
+        "is_primary": false,
+        "alt": "Ceramide Barrier Cream 196 image 2"
+      },
+      {
+        "id": 1963,
+        "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-3/800/800",
+        "is_primary": false,
+        "alt": "Ceramide Barrier Cream 196 image 3"
+      },
+      {
+        "id": 1964,
+        "image_url": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-4/800/800",
+        "is_primary": false,
+        "alt": "Ceramide Barrier Cream 196 image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1961,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "ROUNDLAB-196-80ml-1",
+        "price": 1260,
+        "stock": 12,
+        "is_default": true
+      },
+      {
+        "id": 1962,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "ROUNDLAB-196-80ml-2",
+        "price": 1440,
+        "stock": 9,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dry, Dehydrated"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dryness, Barrier Care, Redness"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Ceramide NP, Panthenol, Shea Butter"
+      },
+      {
+        "name": "Size",
+        "value": "80 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.5,
+      "total_reviews": 349,
+      "rating_count": {
+        "5": 185,
+        "4": 104,
+        "3": 41,
+        "2": 13,
+        "1": 6
+      }
+    },
+    "created_at": "2026-05-06T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 4,
+      "name": "Moisturizers",
+      "slug": "moisturizers"
+    },
+    "brand": {
+      "id": 4,
+      "name": "Round Lab",
+      "slug": "round-lab",
+      "logo_url": "https://picsum.photos/seed/kbeauty-round-lab/300/300"
+    }
+  }
+}

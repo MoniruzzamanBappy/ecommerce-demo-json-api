@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1891,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 1"
+    },
+    {
+      "id": 1892,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 2"
+    },
+    {
+      "id": 1893,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 3"
+    },
+    {
+      "id": 1894,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-probiotic-barrier-sun-lotion-spf50-4/800/800",
+      "is_primary": false,
+      "alt": "Torriden Probiotic Barrier Sun Lotion SPF50+ image 4"
+    }
+  ]
+}

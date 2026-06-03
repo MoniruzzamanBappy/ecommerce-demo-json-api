@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1631,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-1/800/800",
+      "is_primary": true,
+      "alt": "COSRX Cica Repair Serum image 1"
+    },
+    {
+      "id": 1632,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-2/800/800",
+      "is_primary": false,
+      "alt": "COSRX Cica Repair Serum image 2"
+    },
+    {
+      "id": 1633,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-3/800/800",
+      "is_primary": false,
+      "alt": "COSRX Cica Repair Serum image 3"
+    },
+    {
+      "id": 1634,
+      "image_url": "https://picsum.photos/seed/kbeauty-cosrx-cica-repair-serum-4/800/800",
+      "is_primary": false,
+      "alt": "COSRX Cica Repair Serum image 4"
+    }
+  ]
+}

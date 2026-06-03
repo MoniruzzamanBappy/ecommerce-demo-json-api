@@ -1,0 +1,404 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 107,
+      "category_id": 4,
+      "brand_id": 7,
+      "name": "Dive-In Low Molecular Hyaluronic Acid Cream",
+      "slug": "dive-in-hyaluronic-acid-cream",
+      "short_description": "Moisture barrier cream for dehydrated skin.",
+      "price": 2200,
+      "discount_price": 1990,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-dive-in-hyaluronic-acid-cream-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 124,
+      "stock": 26,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "normal",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "plumping"
+      ],
+      "key_ingredients": [
+        "5D Hyaluronic Acid",
+        "Panthenol",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 111,
+      "category_id": 4,
+      "brand_id": 6,
+      "name": "Hyaluronic Acid Aqua Gel Cream",
+      "slug": "hyaluronic-acid-aqua-gel-cream",
+      "short_description": "Lightweight gel moisturizer.",
+      "price": 1650,
+      "discount_price": 1450,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 102,
+      "stock": 24,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "combination",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "oil_control",
+        "plumping"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Betaine",
+        "Centella"
+      ]
+    },
+    {
+      "id": 116,
+      "category_id": 4,
+      "brand_id": 4,
+      "name": "Ceramide Barrier Cream",
+      "slug": "ceramide-barrier-cream",
+      "short_description": "Rich moisturizer for a stronger skin barrier.",
+      "price": 950,
+      "discount_price": 860,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 217,
+      "stock": 52,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "combination",
+        "sensitive",
+        "dry"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Ceramide NP",
+        "Panthenol",
+        "Shea Butter"
+      ]
+    },
+    {
+      "id": 124,
+      "category_id": 4,
+      "brand_id": 2,
+      "name": "Water Bank Gel Moisturizer",
+      "slug": "water-bank-gel-moisturizer",
+      "short_description": "Light gel cream for fresh hydration.",
+      "price": 2650,
+      "discount_price": 2330,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-water-bank-gel-moisturizer-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 115,
+      "stock": 55,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dehydrated",
+        "sensitive",
+        "normal",
+        "dry"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "oil_control",
+        "plumping"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Green Tea",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 132,
+      "category_id": 4,
+      "brand_id": 10,
+      "name": "Cica Recovery Cream",
+      "slug": "cica-recovery-cream",
+      "short_description": "Calming cream for sensitive and acne-prone skin.",
+      "price": 1600,
+      "discount_price": 1340,
+      "discount_percentage": 16,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cica-recovery-cream-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 309,
+      "stock": 56,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "combination",
+        "sensitive",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "redness",
+        "acne",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 148,
+      "category_id": 4,
+      "brand_id": 6,
+      "name": "Aqua Sleeping Pack",
+      "slug": "aqua-sleeping-pack",
+      "short_description": "Overnight moisture mask for tired skin.",
+      "price": 1400,
+      "discount_price": 1230,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-aqua-sleeping-pack-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 173,
+      "stock": 26,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "combination",
+        "dry",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "overnight_care",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Lavender Water",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 156,
+      "category_id": 4,
+      "brand_id": 4,
+      "name": "Round Lab Ceramide Barrier Cream",
+      "slug": "round-lab-ceramide-barrier-cream",
+      "short_description": "Rich moisturizer for a stronger skin barrier.",
+      "price": 1150,
+      "discount_price": 1010,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-round-lab-ceramide-barrier-cream-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 104,
+      "stock": 30,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "dehydrated",
+        "combination",
+        "normal"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Ceramide NP",
+        "Panthenol",
+        "Shea Butter"
+      ]
+    },
+    {
+      "id": 164,
+      "category_id": 4,
+      "brand_id": 2,
+      "name": "Beauty of Joseon Water Bank Gel Moisturizer",
+      "slug": "beauty-of-joseon-water-bank-gel-moisturizer",
+      "short_description": "Light gel cream for fresh hydration.",
+      "price": 1400,
+      "discount_price": 1290,
+      "discount_percentage": 8,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 367,
+      "stock": 10,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dehydrated",
+        "dry"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "oil_control",
+        "plumping"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Green Tea",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 172,
+      "category_id": 4,
+      "brand_id": 10,
+      "name": "Some By Mi Cica Recovery Cream",
+      "slug": "some-by-mi-cica-recovery-cream",
+      "short_description": "Calming cream for sensitive and acne-prone skin.",
+      "price": 950,
+      "discount_price": 830,
+      "discount_percentage": 13,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-some-by-mi-cica-recovery-cream-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 268,
+      "stock": 27,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dehydrated",
+        "normal",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "redness",
+        "acne",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 180,
+      "category_id": 4,
+      "brand_id": 8,
+      "name": "Laneige Rice Glow Moisture Cream",
+      "slug": "laneige-rice-glow-moisture-cream",
+      "short_description": "Soft cream for radiance and hydration.",
+      "price": 1700,
+      "discount_price": 1550,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-laneige-rice-glow-moisture-cream-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 222,
+      "stock": 52,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "brightening",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Rice Bran Water",
+        "Niacinamide",
+        "Squalane"
+      ]
+    },
+    {
+      "id": 188,
+      "category_id": 4,
+      "brand_id": 6,
+      "name": "Isntree Aqua Sleeping Pack",
+      "slug": "isntree-aqua-sleeping-pack",
+      "short_description": "Overnight moisture mask for tired skin.",
+      "price": 2400,
+      "discount_price": 2110,
+      "discount_percentage": 12,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-isntree-aqua-sleeping-pack-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 106,
+      "stock": 27,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "overnight_care",
+        "dryness",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Lavender Water",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 196,
+      "category_id": 4,
+      "brand_id": 4,
+      "name": "Ceramide Barrier Cream 196",
+      "slug": "ceramide-barrier-cream-196",
+      "short_description": "Rich moisturizer for a stronger skin barrier.",
+      "price": 1500,
+      "discount_price": 1260,
+      "discount_percentage": 16,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-ceramide-barrier-cream-196-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 349,
+      "stock": 12,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "barrier_care",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Ceramide NP",
+        "Panthenol",
+        "Shea Butter"
+      ]
+    }
+  ]
+}

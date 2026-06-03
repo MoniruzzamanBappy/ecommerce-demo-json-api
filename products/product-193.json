@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 193,
+    "category_id": 1,
+    "brand_id": 1,
+    "name": "Rice Water Bright Cleansing Foam 193",
+    "slug": "rice-water-bright-cleansing-foam-193",
+    "short_description": "Creamy foam cleanser for clear daily cleansing.",
+    "price": 1400,
+    "discount_price": 1150,
+    "discount_percentage": 18,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-thumb/800/800",
+    "rating": 4.6,
+    "total_reviews": 258,
+    "stock": 27,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "dry",
+      "normal"
+    ],
+    "skin_concerns": [
+      "makeup_removal",
+      "dryness",
+      "glow"
+    ],
+    "key_ingredients": [
+      "Rice Extract",
+      "Glycerin",
+      "Panthenol"
+    ],
+    "sku": "COSRX-193-200ml",
+    "description": "Rice Water Bright Cleansing Foam 193 is part of a Korean beauty routine. A gentle cleansing formula designed for Korean double cleansing routines and daily barrier-friendly use. It features Rice Extract, Glycerin, Panthenol and is recommended for dry, normal skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply to damp skin and gently massage into a light lather.",
+      "Rinse thoroughly with lukewarm water.",
+      "Use morning and evening as the cleansing step."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "200 ml",
+    "images": [
+      {
+        "id": 1931,
+        "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-1/800/800",
+        "is_primary": true,
+        "alt": "Rice Water Bright Cleansing Foam 193 image 1"
+      },
+      {
+        "id": 1932,
+        "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-2/800/800",
+        "is_primary": false,
+        "alt": "Rice Water Bright Cleansing Foam 193 image 2"
+      },
+      {
+        "id": 1933,
+        "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-3/800/800",
+        "is_primary": false,
+        "alt": "Rice Water Bright Cleansing Foam 193 image 3"
+      },
+      {
+        "id": 1934,
+        "image_url": "https://picsum.photos/seed/kbeauty-rice-water-bright-cleansing-foam-193-4/800/800",
+        "is_primary": false,
+        "alt": "Rice Water Bright Cleansing Foam 193 image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1931,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "COSRX-193-200ml-1",
+        "price": 1150,
+        "stock": 27,
+        "is_default": true
+      },
+      {
+        "id": 1932,
+        "type": "size",
+        "name": "200 ml",
+        "sku": "COSRX-193-200ml-2",
+        "price": 1330,
+        "stock": 24,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Dry, Normal"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Makeup Removal, Dryness, Glow"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Rice Extract, Glycerin, Panthenol"
+      },
+      {
+        "name": "Size",
+        "value": "200 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.6,
+      "total_reviews": 258,
+      "rating_count": {
+        "5": 162,
+        "4": 64,
+        "3": 23,
+        "2": 7,
+        "1": 2
+      }
+    },
+    "created_at": "2026-05-03T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 1,
+      "name": "Cleansers",
+      "slug": "cleansers"
+    },
+    "brand": {
+      "id": 1,
+      "name": "COSRX",
+      "slug": "cosrx",
+      "logo_url": "https://picsum.photos/seed/kbeauty-cosrx/300/300"
+    }
+  }
+}

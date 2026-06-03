@@ -1,0 +1,401 @@
+{
+  "success": true,
+  "message": "Related products fetched successfully",
+  "data": [
+    {
+      "id": 103,
+      "category_id": 2,
+      "brand_id": 3,
+      "name": "Heartleaf 77 Soothing Toner",
+      "slug": "heartleaf-77-soothing-toner",
+      "short_description": "Calming toner for sensitive skin.",
+      "price": 2100,
+      "discount_price": 1890,
+      "discount_percentage": 10,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-heartleaf-77-soothing-toner-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 143,
+      "stock": 40,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "oily",
+        "combination"
+      ],
+      "skin_concerns": [
+        "redness",
+        "acne",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Heartleaf Extract",
+        "Betaine",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 114,
+      "category_id": 2,
+      "brand_id": 2,
+      "name": "Propolis Synergy Toner",
+      "slug": "propolis-synergy-toner",
+      "short_description": "Nourishing toner for glow and barrier care.",
+      "price": 2650,
+      "discount_price": 2410,
+      "discount_percentage": 9,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 303,
+      "stock": 45,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "dehydrated",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "glow",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Propolis Extract",
+        "Honey Extract",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 122,
+      "category_id": 2,
+      "brand_id": 10,
+      "name": "Rice Relief Essence Toner",
+      "slug": "rice-relief-essence-toner",
+      "short_description": "Watery toner for bright and calm skin.",
+      "price": 1100,
+      "discount_price": 980,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-rice-relief-essence-toner-thumb/800/800",
+      "rating": 4.4,
+      "total_reviews": 153,
+      "stock": 60,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "brightening",
+        "dullness",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Rice Water",
+        "Niacinamide",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 130,
+      "category_id": 2,
+      "brand_id": 8,
+      "name": "Cica Calming Essence",
+      "slug": "cica-calming-essence",
+      "short_description": "Light essence for stressed and sensitive skin.",
+      "price": 1900,
+      "discount_price": 1690,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-cica-calming-essence-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 293,
+      "stock": 11,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dehydrated",
+        "normal"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 138,
+      "category_id": 2,
+      "brand_id": 6,
+      "name": "Hyaluronic Acid Toner Plus",
+      "slug": "hyaluronic-acid-toner-plus",
+      "short_description": "Hydrating toner for plump dewy skin.",
+      "price": 1150,
+      "discount_price": 980,
+      "discount_percentage": 15,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-toner-plus-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 166,
+      "stock": 59,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "normal",
+        "dehydrated",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "plumping",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Betaine",
+        "Aloe Vera"
+      ]
+    },
+    {
+      "id": 154,
+      "category_id": 2,
+      "brand_id": 2,
+      "name": "Beauty of Joseon Propolis Synergy Toner",
+      "slug": "beauty-of-joseon-propolis-synergy-toner",
+      "short_description": "Nourishing toner for glow and barrier care.",
+      "price": 2250,
+      "discount_price": 2000,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-propolis-synergy-toner-thumb/800/800",
+      "rating": 4.8,
+      "total_reviews": 285,
+      "stock": 25,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "normal",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "glow",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Propolis Extract",
+        "Honey Extract",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 162,
+      "category_id": 2,
+      "brand_id": 10,
+      "name": "Some By Mi Rice Relief Essence Toner",
+      "slug": "some-by-mi-rice-relief-essence-toner",
+      "short_description": "Watery toner for bright and calm skin.",
+      "price": 2850,
+      "discount_price": 2480,
+      "discount_percentage": 13,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-some-by-mi-rice-relief-essence-toner-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 131,
+      "stock": 37,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "dry",
+        "combination"
+      ],
+      "skin_concerns": [
+        "brightening",
+        "dullness",
+        "redness"
+      ],
+      "key_ingredients": [
+        "Rice Water",
+        "Niacinamide",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 170,
+      "category_id": 2,
+      "brand_id": 8,
+      "name": "Laneige Cica Calming Essence",
+      "slug": "laneige-cica-calming-essence",
+      "short_description": "Light essence for stressed and sensitive skin.",
+      "price": 1400,
+      "discount_price": 1250,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-laneige-cica-calming-essence-thumb/800/800",
+      "rating": 4.5,
+      "total_reviews": 322,
+      "stock": 32,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "dry",
+        "dehydrated",
+        "normal",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "redness",
+        "barrier_care",
+        "acne"
+      ],
+      "key_ingredients": [
+        "Centella",
+        "Madecassoside",
+        "Allantoin"
+      ]
+    },
+    {
+      "id": 178,
+      "category_id": 2,
+      "brand_id": 6,
+      "name": "Isntree Hyaluronic Acid Toner Plus",
+      "slug": "isntree-hyaluronic-acid-toner-plus",
+      "short_description": "Hydrating toner for plump dewy skin.",
+      "price": 1600,
+      "discount_price": 1360,
+      "discount_percentage": 15,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-isntree-hyaluronic-acid-toner-plus-thumb/800/800",
+      "rating": 4.6,
+      "total_reviews": 412,
+      "stock": 52,
+      "stock_status": "in_stock",
+      "is_wishlist": true,
+      "skin_types": [
+        "combination",
+        "dry",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "plumping",
+        "glow"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Betaine",
+        "Aloe Vera"
+      ]
+    },
+    {
+      "id": 186,
+      "category_id": 2,
+      "brand_id": 4,
+      "name": "Round Lab Green Tea Balancing Toner",
+      "slug": "round-lab-green-tea-balancing-toner",
+      "short_description": "Refreshing toner for oily and combination skin.",
+      "price": 2700,
+      "discount_price": 2400,
+      "discount_percentage": 11,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-round-lab-green-tea-balancing-toner-thumb/800/800",
+      "rating": 4.3,
+      "total_reviews": 158,
+      "stock": 52,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "dehydrated",
+        "normal"
+      ],
+      "skin_concerns": [
+        "oil_control",
+        "pores",
+        "texture"
+      ],
+      "key_ingredients": [
+        "Green Tea",
+        "Willow Bark",
+        "Panthenol"
+      ]
+    },
+    {
+      "id": 194,
+      "category_id": 2,
+      "brand_id": 2,
+      "name": "Propolis Synergy Toner 194",
+      "slug": "propolis-synergy-toner-194",
+      "short_description": "Nourishing toner for glow and barrier care.",
+      "price": 1650,
+      "discount_price": 1390,
+      "discount_percentage": 16,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-propolis-synergy-toner-194-thumb/800/800",
+      "rating": 4.9,
+      "total_reviews": 201,
+      "stock": 32,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "sensitive",
+        "combination",
+        "dehydrated"
+      ],
+      "skin_concerns": [
+        "dryness",
+        "glow",
+        "barrier_care"
+      ],
+      "key_ingredients": [
+        "Propolis Extract",
+        "Honey Extract",
+        "Betaine"
+      ]
+    },
+    {
+      "id": 101,
+      "category_id": 1,
+      "brand_id": 1,
+      "name": "Low pH Good Morning Gel Cleanser",
+      "slug": "low-ph-good-morning-gel-cleanser",
+      "short_description": "Gentle low-pH daily gel cleanser.",
+      "price": 1450,
+      "discount_price": 1250,
+      "discount_percentage": 14,
+      "currency": "BDT",
+      "thumbnail": "https://picsum.photos/seed/kbeauty-low-ph-good-morning-gel-cleanser-thumb/800/800",
+      "rating": 4.7,
+      "total_reviews": 214,
+      "stock": 35,
+      "stock_status": "in_stock",
+      "is_wishlist": false,
+      "skin_types": [
+        "oily",
+        "combination",
+        "sensitive"
+      ],
+      "skin_concerns": [
+        "acne",
+        "oil_control",
+        "pores"
+      ],
+      "key_ingredients": [
+        "Tea Tree Leaf Oil",
+        "Betaine Salicylate",
+        "Allantoin"
+      ]
+    }
+  ]
+}

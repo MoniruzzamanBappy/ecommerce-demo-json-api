@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 168,
+    "stock": 36,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1681,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "ISNTREE-168-30ml-1",
+        "price": 1230,
+        "stock": 36,
+        "is_default": true
+      },
+      {
+        "id": 1682,
+        "type": "size",
+        "name": "40 ml",
+        "sku": "ISNTREE-168-30ml-2",
+        "price": 1410,
+        "stock": 33,
+        "is_default": false
+      }
+    ]
+  }
+}

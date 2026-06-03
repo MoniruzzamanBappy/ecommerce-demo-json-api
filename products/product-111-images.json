@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1111,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-1/800/800",
+      "is_primary": true,
+      "alt": "Hyaluronic Acid Aqua Gel Cream image 1"
+    },
+    {
+      "id": 1112,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-2/800/800",
+      "is_primary": false,
+      "alt": "Hyaluronic Acid Aqua Gel Cream image 2"
+    },
+    {
+      "id": 1113,
+      "image_url": "https://picsum.photos/seed/kbeauty-hyaluronic-acid-aqua-gel-cream-3/800/800",
+      "is_primary": false,
+      "alt": "Hyaluronic Acid Aqua Gel Cream image 3"
+    }
+  ]
+}

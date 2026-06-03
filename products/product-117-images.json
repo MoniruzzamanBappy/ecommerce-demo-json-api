@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1171,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-mild-sun-cream-spf50-1/800/800",
+      "is_primary": true,
+      "alt": "Cica Mild Sun Cream SPF50+ image 1"
+    },
+    {
+      "id": 1172,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-mild-sun-cream-spf50-2/800/800",
+      "is_primary": false,
+      "alt": "Cica Mild Sun Cream SPF50+ image 2"
+    },
+    {
+      "id": 1173,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-mild-sun-cream-spf50-3/800/800",
+      "is_primary": false,
+      "alt": "Cica Mild Sun Cream SPF50+ image 3"
+    },
+    {
+      "id": 1174,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-mild-sun-cream-spf50-4/800/800",
+      "is_primary": false,
+      "alt": "Cica Mild Sun Cream SPF50+ image 4"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 110,
+    "stock": 55,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1101,
+        "type": "size",
+        "name": "10 sheets",
+        "sku": "INN-GTSM-10",
+        "price": 850,
+        "stock": 55,
+        "is_default": true
+      }
+    ]
+  }
+}

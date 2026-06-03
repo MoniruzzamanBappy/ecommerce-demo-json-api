@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1321,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-recovery-cream-1/800/800",
+      "is_primary": true,
+      "alt": "Cica Recovery Cream image 1"
+    },
+    {
+      "id": 1322,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-recovery-cream-2/800/800",
+      "is_primary": false,
+      "alt": "Cica Recovery Cream image 2"
+    },
+    {
+      "id": 1323,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-recovery-cream-3/800/800",
+      "is_primary": false,
+      "alt": "Cica Recovery Cream image 3"
+    },
+    {
+      "id": 1324,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-recovery-cream-4/800/800",
+      "is_primary": false,
+      "alt": "Cica Recovery Cream image 4"
+    }
+  ]
+}

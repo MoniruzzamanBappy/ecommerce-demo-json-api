@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1641,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-1/800/800",
+      "is_primary": true,
+      "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 1"
+    },
+    {
+      "id": 1642,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-2/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 2"
+    },
+    {
+      "id": 1643,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-3/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 3"
+    },
+    {
+      "id": 1644,
+      "image_url": "https://picsum.photos/seed/kbeauty-beauty-of-joseon-water-bank-gel-moisturizer-4/800/800",
+      "is_primary": false,
+      "alt": "Beauty of Joseon Water Bank Gel Moisturizer image 4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1271,
+      "image_url": "https://picsum.photos/seed/kbeauty-aha-glow-peeling-gel-1/800/800",
+      "is_primary": true,
+      "alt": "AHA Glow Peeling Gel image 1"
+    },
+    {
+      "id": 1272,
+      "image_url": "https://picsum.photos/seed/kbeauty-aha-glow-peeling-gel-2/800/800",
+      "is_primary": false,
+      "alt": "AHA Glow Peeling Gel image 2"
+    },
+    {
+      "id": 1273,
+      "image_url": "https://picsum.photos/seed/kbeauty-aha-glow-peeling-gel-3/800/800",
+      "is_primary": false,
+      "alt": "AHA Glow Peeling Gel image 3"
+    },
+    {
+      "id": 1274,
+      "image_url": "https://picsum.photos/seed/kbeauty-aha-glow-peeling-gel-4/800/800",
+      "is_primary": false,
+      "alt": "AHA Glow Peeling Gel image 4"
+    }
+  ]
+}

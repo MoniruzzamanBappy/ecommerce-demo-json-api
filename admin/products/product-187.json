@@ -1,0 +1,151 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 187,
+    "category_id": 3,
+    "brand_id": 5,
+    "name": "SKIN1004 Dark Spot Correcting Serum",
+    "slug": "skin1004-dark-spot-correcting-serum",
+    "short_description": "Tone-evening serum for post-acne marks.",
+    "price": 1700,
+    "discount_price": 1500,
+    "discount_percentage": 12,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-thumb/800/800",
+    "rating": 4.9,
+    "total_reviews": 326,
+    "stock": 50,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "oily",
+      "combination",
+      "sensitive",
+      "dry"
+    ],
+    "skin_concerns": [
+      "dark_spots",
+      "brightening",
+      "acne"
+    ],
+    "key_ingredients": [
+      "Alpha-Arbutin",
+      "Tranexamic Acid",
+      "Niacinamide"
+    ],
+    "sku": "SKIN1004-187-50ml",
+    "description": "SKIN1004 Dark Spot Correcting Serum is part of a Korean beauty routine. A concentrated serum or ampoule that targets visible skin concerns with Korean skincare actives. It features Alpha-Arbutin, Tranexamic Acid, Niacinamide and is recommended for oily, combination, sensitive skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": true,
+    "status": "active",
+    "how_to_use": [
+      "Apply 2-3 drops after toner.",
+      "Gently spread over face and pat until absorbed.",
+      "Use sunscreen in the morning routine."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "50 ml",
+    "images": [
+      {
+        "id": 1871,
+        "image_url": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-1/800/800",
+        "is_primary": true,
+        "alt": "SKIN1004 Dark Spot Correcting Serum image 1"
+      },
+      {
+        "id": 1872,
+        "image_url": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-2/800/800",
+        "is_primary": false,
+        "alt": "SKIN1004 Dark Spot Correcting Serum image 2"
+      },
+      {
+        "id": 1873,
+        "image_url": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-3/800/800",
+        "is_primary": false,
+        "alt": "SKIN1004 Dark Spot Correcting Serum image 3"
+      },
+      {
+        "id": 1874,
+        "image_url": "https://picsum.photos/seed/kbeauty-skin1004-dark-spot-correcting-serum-4/800/800",
+        "is_primary": false,
+        "alt": "SKIN1004 Dark Spot Correcting Serum image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1871,
+        "type": "size",
+        "name": "30 ml",
+        "sku": "SKIN1004-187-50ml-1",
+        "price": 1500,
+        "stock": 50,
+        "is_default": true
+      },
+      {
+        "id": 1872,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "SKIN1004-187-50ml-2",
+        "price": 1680,
+        "stock": 47,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Oily, Combination, Sensitive, Dry"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Dark Spots, Brightening, Acne"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Alpha-Arbutin, Tranexamic Acid, Niacinamide"
+      },
+      {
+        "name": "Size",
+        "value": "50 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.9,
+      "total_reviews": 326,
+      "rating_count": {
+        "5": 237,
+        "4": 65,
+        "3": 19,
+        "2": 4,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-27T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 3,
+      "name": "Serums & Ampoules",
+      "slug": "serums-ampoules"
+    },
+    "brand": {
+      "id": 5,
+      "name": "SKIN1004",
+      "slug": "skin1004",
+      "logo_url": "https://picsum.photos/seed/kbeauty-skin1004/300/300"
+    }
+  }
+}

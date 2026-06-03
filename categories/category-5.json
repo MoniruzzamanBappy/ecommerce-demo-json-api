@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "message": "Category details fetched successfully",
+  "data": {
+    "id": 5,
+    "parent_id": null,
+    "name": "Sunscreens",
+    "slug": "sunscreens",
+    "description": "Lightweight Korean SPF for daily UV protection.",
+    "image_url": "https://picsum.photos/seed/kbeauty-sunscreens/600/400",
+    "status": "active"
+  }
+}

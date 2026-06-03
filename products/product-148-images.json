@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1481,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-sleeping-pack-1/800/800",
+      "is_primary": true,
+      "alt": "Aqua Sleeping Pack image 1"
+    },
+    {
+      "id": 1482,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-sleeping-pack-2/800/800",
+      "is_primary": false,
+      "alt": "Aqua Sleeping Pack image 2"
+    },
+    {
+      "id": 1483,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-sleeping-pack-3/800/800",
+      "is_primary": false,
+      "alt": "Aqua Sleeping Pack image 3"
+    },
+    {
+      "id": 1484,
+      "image_url": "https://picsum.photos/seed/kbeauty-aqua-sleeping-pack-4/800/800",
+      "is_primary": false,
+      "alt": "Aqua Sleeping Pack image 4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1341,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-sleeping-mask-1/800/800",
+      "is_primary": true,
+      "alt": "Cica Sleeping Mask image 1"
+    },
+    {
+      "id": 1342,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-sleeping-mask-2/800/800",
+      "is_primary": false,
+      "alt": "Cica Sleeping Mask image 2"
+    },
+    {
+      "id": 1343,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-sleeping-mask-3/800/800",
+      "is_primary": false,
+      "alt": "Cica Sleeping Mask image 3"
+    },
+    {
+      "id": 1344,
+      "image_url": "https://picsum.photos/seed/kbeauty-cica-sleeping-mask-4/800/800",
+      "is_primary": false,
+      "alt": "Cica Sleeping Mask image 4"
+    }
+  ]
+}

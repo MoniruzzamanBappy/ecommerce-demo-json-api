@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 170,
+    "stock": 32,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1701,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "LANEIGE-170-150ml-1",
+        "price": 1250,
+        "stock": 32,
+        "is_default": true
+      },
+      {
+        "id": 1702,
+        "type": "size",
+        "name": "250 ml",
+        "sku": "LANEIGE-170-150ml-2",
+        "price": 1430,
+        "stock": 29,
+        "is_default": false
+      }
+    ]
+  }
+}

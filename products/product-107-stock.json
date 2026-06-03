@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 107,
+    "stock": 26,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1071,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "TOR-DIHA-80",
+        "price": 1990,
+        "stock": 26,
+        "is_default": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "success": true,
+  "message": "Product details fetched successfully",
+  "data": {
+    "id": 121,
+    "category_id": 1,
+    "brand_id": 9,
+    "name": "Green Plum Refreshing Cleanser",
+    "slug": "green-plum-refreshing-cleanser",
+    "short_description": "Mild gel cleanser for morning and night routines.",
+    "price": 2650,
+    "discount_price": 2360,
+    "discount_percentage": 11,
+    "currency": "BDT",
+    "thumbnail": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-thumb/800/800",
+    "rating": 4.7,
+    "total_reviews": 157,
+    "stock": 18,
+    "stock_status": "in_stock",
+    "is_wishlist": false,
+    "skin_types": [
+      "combination",
+      "oily",
+      "sensitive"
+    ],
+    "skin_concerns": [
+      "oil_control",
+      "pores",
+      "acne"
+    ],
+    "key_ingredients": [
+      "Green Plum Water",
+      "Mung Bean Extract",
+      "Betaine"
+    ],
+    "sku": "INNISFREE-121-200ml",
+    "description": "Green Plum Refreshing Cleanser is part of a Korean beauty routine. A gentle cleansing formula designed for Korean double cleansing routines and daily barrier-friendly use. It features Green Plum Water, Mung Bean Extract, Betaine and is recommended for combination, oily, sensitive skin.",
+    "is_featured": true,
+    "is_best_selling": true,
+    "is_new_arrival": false,
+    "status": "active",
+    "how_to_use": [
+      "Apply to damp skin and gently massage into a light lather.",
+      "Rinse thoroughly with lukewarm water.",
+      "Use morning and evening as the cleansing step."
+    ],
+    "warnings": [
+      "Patch test before first use.",
+      "Avoid direct contact with eyes.",
+      "Discontinue use if irritation occurs."
+    ],
+    "size": "200 ml",
+    "images": [
+      {
+        "id": 1211,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-1/800/800",
+        "is_primary": true,
+        "alt": "Green Plum Refreshing Cleanser image 1"
+      },
+      {
+        "id": 1212,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-2/800/800",
+        "is_primary": false,
+        "alt": "Green Plum Refreshing Cleanser image 2"
+      },
+      {
+        "id": 1213,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-3/800/800",
+        "is_primary": false,
+        "alt": "Green Plum Refreshing Cleanser image 3"
+      },
+      {
+        "id": 1214,
+        "image_url": "https://picsum.photos/seed/kbeauty-green-plum-refreshing-cleanser-4/800/800",
+        "is_primary": false,
+        "alt": "Green Plum Refreshing Cleanser image 4"
+      }
+    ],
+    "variants": [
+      {
+        "id": 1211,
+        "type": "size",
+        "name": "150 ml",
+        "sku": "INNISFREE-121-200ml-1",
+        "price": 2360,
+        "stock": 18,
+        "is_default": true
+      },
+      {
+        "id": 1212,
+        "type": "size",
+        "name": "200 ml",
+        "sku": "INNISFREE-121-200ml-2",
+        "price": 2540,
+        "stock": 15,
+        "is_default": false
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Origin",
+        "value": "South Korea"
+      },
+      {
+        "name": "Skin Type",
+        "value": "Combination, Oily, Sensitive"
+      },
+      {
+        "name": "Main Concerns",
+        "value": "Oil Control, Pores, Acne"
+      },
+      {
+        "name": "Key Ingredients",
+        "value": "Green Plum Water, Mung Bean Extract, Betaine"
+      },
+      {
+        "name": "Size",
+        "value": "200 ml"
+      },
+      {
+        "name": "PAO",
+        "value": "12M after opening"
+      }
+    ],
+    "review_summary": {
+      "average_rating": 4.7,
+      "total_reviews": 157,
+      "rating_count": {
+        "5": 99,
+        "4": 39,
+        "3": 14,
+        "2": 4,
+        "1": 1
+      }
+    },
+    "created_at": "2026-05-21T08:30:00.000Z",
+    "updated_at": "2026-06-03T00:00:00.000Z",
+    "category": {
+      "id": 1,
+      "name": "Cleansers",
+      "slug": "cleansers"
+    },
+    "brand": {
+      "id": 9,
+      "name": "Innisfree",
+      "slug": "innisfree",
+      "logo_url": "https://picsum.photos/seed/kbeauty-innisfree/300/300"
+    }
+  }
+}

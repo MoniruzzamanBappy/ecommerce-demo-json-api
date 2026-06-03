@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1201,
+      "image_url": "https://picsum.photos/seed/kbeauty-peptide-eye-cream-1/800/800",
+      "is_primary": true,
+      "alt": "Peptide Eye Cream image 1"
+    },
+    {
+      "id": 1202,
+      "image_url": "https://picsum.photos/seed/kbeauty-peptide-eye-cream-2/800/800",
+      "is_primary": false,
+      "alt": "Peptide Eye Cream image 2"
+    },
+    {
+      "id": 1203,
+      "image_url": "https://picsum.photos/seed/kbeauty-peptide-eye-cream-3/800/800",
+      "is_primary": false,
+      "alt": "Peptide Eye Cream image 3"
+    },
+    {
+      "id": 1204,
+      "image_url": "https://picsum.photos/seed/kbeauty-peptide-eye-cream-4/800/800",
+      "is_primary": false,
+      "alt": "Peptide Eye Cream image 4"
+    }
+  ]
+}

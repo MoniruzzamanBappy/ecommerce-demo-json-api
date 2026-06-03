@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "message": "Product images fetched successfully",
+  "data": [
+    {
+      "id": 1791,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-1/800/800",
+      "is_primary": true,
+      "alt": "Torriden Pore Zero Niacinamide Serum image 1"
+    },
+    {
+      "id": 1792,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-2/800/800",
+      "is_primary": false,
+      "alt": "Torriden Pore Zero Niacinamide Serum image 2"
+    },
+    {
+      "id": 1793,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-3/800/800",
+      "is_primary": false,
+      "alt": "Torriden Pore Zero Niacinamide Serum image 3"
+    },
+    {
+      "id": 1794,
+      "image_url": "https://picsum.photos/seed/kbeauty-torriden-pore-zero-niacinamide-serum-4/800/800",
+      "is_primary": false,
+      "alt": "Torriden Pore Zero Niacinamide Serum image 4"
+    }
+  ]
+}

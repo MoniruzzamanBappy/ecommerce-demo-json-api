@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "Product stock fetched successfully",
+  "data": {
+    "product_id": 180,
+    "stock": 52,
+    "stock_status": "in_stock",
+    "variants": [
+      {
+        "id": 1801,
+        "type": "size",
+        "name": "50 ml",
+        "sku": "LANEIGE-180-50ml-1",
+        "price": 1550,
+        "stock": 52,
+        "is_default": true
+      },
+      {
+        "id": 1802,
+        "type": "size",
+        "name": "80 ml",
+        "sku": "LANEIGE-180-50ml-2",
+        "price": 1730,
+        "stock": 49,
+        "is_default": false
+      }
+    ]
+  }
+}
